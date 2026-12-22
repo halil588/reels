@@ -18,9 +18,12 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Araclar
+        timeout-minutes: 8
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q -r gereksinim.txt
+          # apt sunuculari takilabildigi icin ffmpeg pip paketinden gelir
+          mkdir -p "$HOME/bin"; ln -sf "$(python -c 'import imageio_ffmpeg as i; print(i.get_ffmpeg_exe())')" "$HOME/bin/ffmpeg"
+          echo "$HOME/bin" >> "$GITHUB_PATH"; "$HOME/bin/ffmpeg" -version | head -1
           google-chrome --version
       - name: Eksik videolari uret
         env:
