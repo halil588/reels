@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-29-0800-kevser",
+ "tur": "meal",
+ "durum": "onaylandi",
+ "yayin": "2026-12-29T08:00",
+ "sure": 108,
+ "baslik": "Kevser Suresi",
+ "altbaslik": "Üç ayet, büyük bir müjde",
+ "kanca": "Kur’an’ın en kısa suresi",
+ "giris_oku": "Kevser Suresi. Türkçe meali.",
+ "hiz": 0.8,
+ "kaynak": "Elmalılı M. Hamdi Yazır mealinden sadeleştirilmiştir",
+ "ayetler": [
+  {
+   "no": 1,
+   "arapca": "إِنَّآ أَعۡطَيۡنَٰكَ ٱلۡكَوۡثَرَ",
+   "meal": "Biz sana Kevser’i verdik.",
+   "oku": "Biz sana Kevser'i verdik.",
+   "aciklama": ""
+  },
+  {
+   "no": 2,
+   "arapca": "فَصَلِّ لِرَبِّكَ وَٱنۡحَرۡ",
+   "meal": "Öyleyse Rabbin için namaz kıl ve kurban kes.",
+   "oku": "Öyleyse Rabbin için namaz kıl ve kurban kes.",
+   "aciklama": ""
+  },
+  {
+   "no": 3,
+   "arapca": "إِنَّ شَانِئَكَ هُوَ ٱلۡأَبۡتَرُ",
+   "meal": "Asıl soyu kesik olan, sana kin besleyendir.",
+   "oku": "Asıl soyu kesik olan, sana kin besleyendir.",
+   "aciklama": ""
+  }
+ ],
+ "paylasim": "Kur'an'ın en kısa suresi 💧\nKevser Suresi, 108:1-3\nElmalılı M. Hamdi Yazır mealinden sadeleştirilmiştir\nBu kısa sureyi bilmeyen birine gönder.\n#kuran #kevsersuresi #meal #ayet #dua"
+}
