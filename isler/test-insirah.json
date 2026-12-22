@@ -11,36 +11,36 @@
   {
    "no": 1,
    "arapca": "أَلَمۡ نَشۡرَحۡ لَكَ صَدۡرَكَ",
-   "meal": "Şerh etmedik mi senin için bağrını?",
-   "oku": "Şerh etmedik mi, senin için bağrını?",
-   "aciklama": "şerh etmek: açmak, genişletmek"
+   "meal": "Senin göğsünü açıp genişletmedik mi?",
+   "oku": "Senin göğsünü açıp genişletmedik mi?",
+   "aciklama": ""
   },
   {
    "no": 2,
    "arapca": "وَوَضَعۡنَا عَنكَ وِزۡرَكَ",
-   "meal": "Ve indirmedik mi senden o bârını?",
-   "oku": "Ve indirmedik mi, senden o bârını?",
-   "aciklama": "bâr: yük"
+   "meal": "Yükünü üzerinden indirmedik mi?",
+   "oku": "Yükünü üzerinden indirmedik mi?",
+   "aciklama": ""
   },
   {
    "no": 3,
    "arapca": "ٱلَّذِيٓ أَنقَضَ ظَهۡرَكَ",
-   "meal": "Ki zâr etmişti bütün zahrını?",
-   "oku": "Ki zâr etmişti, bütün zahrını?",
-   "aciklama": "zahr: sırt"
+   "meal": "O yük ki, sırtını ezmişti.",
+   "oku": "O yük ki, sırtını ezmişti.",
+   "aciklama": ""
   },
   {
    "no": 4,
    "arapca": "وَرَفَعۡنَا لَكَ ذِكۡرَكَ",
-   "meal": "Ve yükseltmedik mi senin zikrini?",
-   "oku": "Ve yükseltmedik mi, senin zikrini?",
-   "aciklama": "zikr: anılma, şan"
+   "meal": "Senin adını ve şanını yüceltmedik mi?",
+   "oku": "Senin adını ve şanını yüceltmedik mi?",
+   "aciklama": ""
   },
   {
    "no": 5,
    "arapca": "فَإِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرًا",
    "meal": "Demek ki zorlukla beraber bir kolaylık var.",
-   "oku": "Demek ki, zorlukla beraber bir kolaylık var.",
+   "oku": "Demek ki zorlukla beraber bir kolaylık var.",
    "aciklama": ""
   },
   {
@@ -53,18 +53,19 @@
   {
    "no": 7,
    "arapca": "فَإِذَا فَرَغۡتَ فَٱنصَبۡ",
-   "meal": "O halde boşaldın mı yine kalk yorul.",
-   "oku": "O halde, boşaldın mı, yine kalk yorul.",
-   "aciklama": "boşalmak: işi bitirmek"
+   "meal": "O halde bir işi bitirince, hemen başka bir işe koyul.",
+   "oku": "O halde bir işi bitirince, hemen başka bir işe koyul.",
+   "aciklama": ""
   },
   {
    "no": 8,
    "arapca": "وَإِلَىٰ رَبِّكَ فَٱرۡغَب",
-   "meal": "Ve ancak Rabb’ine rağbet et, hep O’na doğrul.",
-   "oku": "Ve ancak Rabbine rağbet et, hep ona doğrul.",
-   "aciklama": "rağbet etmek: yönelmek"
+   "meal": "Ve yalnız Rabb’ine yönel.",
+   "oku": "Ve yalnız Rabbine yönel.",
+   "aciklama": ""
   }
  ],
- "paylasim": "İçin daraldığında bunu dinle 🤲\nDemek ki zorlukla beraber bir kolaylık var.\nİnşirah Suresi, 94:1-8\nMeal: Elmalılı M. Hamdi Yazır\nBu ayete bugün kimin ihtiyacı var? Ona gönder.\n#kuran #inşirahsuresi #meal #ayet #dua",
- "kanca": "İçin daraldığında bunu dinle"
+ "paylasim": "İçin daraldığında bunu dinle 🤲\nDemek ki zorlukla beraber bir kolaylık var.\nİnşirah Suresi, 94:1-8\nElmalılı M. Hamdi Yazır mealinden sadeleştirilmiştir\nBu ayete bugün kimin ihtiyacı var? Ona gönder.\n#kuran #inşirahsuresi #meal #ayet #dua",
+ "kanca": "İçin daraldığında bunu dinle",
+ "kaynak": "Elmalılı M. Hamdi Yazır mealinden sadeleştirilmiştir"
 }
