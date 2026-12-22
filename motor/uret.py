@@ -1,0 +1,21 @@
+"""isler/*.json -> cikti/<id>.mp4. Kullanım: python motor/uret.py [--sessiz] is.json ..."""
+import sys, json, subprocess, pathlib, soundfile as sf, numpy as np
+sys.path.insert(0, str(pathlib.Path(__file__).parent)); import ses
+SESSIZ = "--sessiz" in sys.argv
+if SESSIZ:  # anahtarsız deneme: konuşma yerine süre kadar düşük ses
+    ses.ses_bul = lambda: "x"; ses.oku = lambda m, s, h=.9: np.random.default_rng(1).normal(size=int(len(m) * .075 * ses.SR)) * .01
+kok = pathlib.Path(__file__).resolve().parent.parent; (kok / "cikti").mkdir(exist_ok=True)
+for yol in [a for a in sys.argv[1:] if not a.startswith("--")]:
+    x = json.load(open(yol, encoding="utf8")); ad = x["id"]; c = kok / "cikti"
+    if x["tur"] == "meal":
+        import meal
+        P = [(x["giris_oku"], 1.3)] + [(a.get("oku") or a["meal"], 1.35) for a in x["ayetler"]]
+        o, S, D = ses.diz(P, hiz=x.get("hiz", .9)); meal.hazirla(x, S, D); meal.video(c / "v.mp4")
+    else: raise SystemExit("Bilinmeyen tür: " + x["tur"])
+    sf.write(c / "ses.wav", o, ses.SR); w, r = ses.ruzgar(D); sf.write(c / "ruzgar.wav", w, r)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", c / "v.mp4", "-i", c / "ses.wav", "-i", c / "ruzgar.wav", "-filter_complex",
+        "[1:a]aresample=48000,highpass=f=70,equalizer=f=170:t=q:w=1:g=1.5,acompressor=threshold=0.12:ratio=2.5:attack=8:release=120,pan=stereo|c0=c0|c1=c0[v];[2:a]aresample=48000[w];[v][w]amix=2:normalize=0:duration=longest,loudnorm=I=-15:TP=-1.5,aresample=48000[a]",
+        "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", str(D), "-movflags", "+faststart", c / f"{ad}.mp4"], check=True)
+    json.dump({"id": ad, "sure": D, "zaman": S, "metin": [p[0] for p in P]}, open(c / f"{ad}.json", "w"), ensure_ascii=False)
+    for g in ("v.mp4", "ses.wav", "ruzgar.wav"): (c / g).unlink()
+    print("Hazır:", ad, D, "saniye")

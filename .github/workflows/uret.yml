@@ -1,0 +1,46 @@
+name: Video uret
+on:
+  push:
+    branches: [main]
+    paths: ["isler/*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: uret
+  cancel-in-progress: false
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Araclar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -r gereksinim.txt
+          google-chrome --version
+      - name: Eksik videolari uret
+        env:
+          CARTESIA_API_KEY: ${{ secrets.CARTESIA_API_KEY }}
+        run: |
+          set -o pipefail
+          git fetch -q origin videolar:videolar 2>/dev/null || true
+          mkdir -p cikti; : > cikti/son-calisma.txt; HATA=0
+          if [ -z "$CARTESIA_API_KEY" ]; then echo "CARTESIA_API_KEY secret bulunamadi" | tee cikti/son-calisma.txt; HATA=1
+          else for f in $(python motor/bekleyen.py); do
+            echo "== $f" | tee -a cikti/son-calisma.txt
+            python motor/uret.py "$f" 2>&1 | tail -n 15 | tee -a cikti/son-calisma.txt || HATA=1
+          done; fi
+          echo "HATA=$HATA" >> "$GITHUB_ENV"
+      - name: Videolari kaydet
+        run: |
+          git config user.name "reels-otomasyon"; git config user.email "actions@users.noreply.github.com"
+          rm -rf /tmp/v; if git rev-parse -q --verify videolar; then git worktree add -q /tmp/v videolar; else git worktree add -q --detach /tmp/v; (cd /tmp/v && git checkout -q --orphan videolar && git rm -rfq .); fi
+          cp cikti/* /tmp/v/; cd /tmp/v
+          # gecmisi buyutmemek icin dal her seferinde tek kayit olarak yazilir; 21 gunden eski videolar silinir
+          python "$GITHUB_WORKSPACE/motor/temizle.py" /tmp/v
+          git add -A; T=$(git write-tree); C=$(git commit-tree "$T" -m "Videolar"); git push -q -f origin "$C:refs/heads/videolar"
+          exit $HATA

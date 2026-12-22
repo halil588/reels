@@ -1,0 +1,69 @@
+{
+ "id": "test-insirah",
+ "tur": "meal",
+ "durum": "test",
+ "sure": 94,
+ "baslik": "İnşirah Suresi",
+ "altbaslik": "Zorlukla beraber bir kolaylık var",
+ "giris_oku": "İnşirah Suresi. Türkçe meali.",
+ "hiz": 0.9,
+ "ayetler": [
+  {
+   "no": 1,
+   "arapca": "أَلَمۡ نَشۡرَحۡ لَكَ صَدۡرَكَ",
+   "meal": "Şerh etmedik mi senin için bağrını?",
+   "oku": "Şerh etmedik mi, senin için bağrını?",
+   "aciklama": "şerh etmek: açmak, genişletmek"
+  },
+  {
+   "no": 2,
+   "arapca": "وَوَضَعۡنَا عَنكَ وِزۡرَكَ",
+   "meal": "Ve indirmedik mi senden o bârını?",
+   "oku": "Ve indirmedik mi, senden o bârını?",
+   "aciklama": "bâr: yük"
+  },
+  {
+   "no": 3,
+   "arapca": "ٱلَّذِيٓ أَنقَضَ ظَهۡرَكَ",
+   "meal": "Ki zâr etmişti bütün zahrını?",
+   "oku": "Ki zâr etmişti, bütün zahrını?",
+   "aciklama": "zahr: sırt"
+  },
+  {
+   "no": 4,
+   "arapca": "وَرَفَعۡنَا لَكَ ذِكۡرَكَ",
+   "meal": "Ve yükseltmedik mi senin zikrini?",
+   "oku": "Ve yükseltmedik mi, senin zikrini?",
+   "aciklama": "zikr: anılma, şan"
+  },
+  {
+   "no": 5,
+   "arapca": "فَإِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرًا",
+   "meal": "Demek ki zorlukla beraber bir kolaylık var.",
+   "oku": "Demek ki, zorlukla beraber bir kolaylık var.",
+   "aciklama": ""
+  },
+  {
+   "no": 6,
+   "arapca": "إِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرࣰا",
+   "meal": "Evet, o zorlukla beraber bir kolaylık var.",
+   "oku": "Evet, o zorlukla beraber bir kolaylık var.",
+   "aciklama": ""
+  },
+  {
+   "no": 7,
+   "arapca": "فَإِذَا فَرَغۡتَ فَٱنصَبۡ",
+   "meal": "O halde boşaldın mı yine kalk yorul.",
+   "oku": "O halde, boşaldın mı, yine kalk yorul.",
+   "aciklama": "boşalmak: işi bitirmek"
+  },
+  {
+   "no": 8,
+   "arapca": "وَإِلَىٰ رَبِّكَ فَٱرۡغَب",
+   "meal": "Ve ancak Rabb’ine rağbet et, hep O’na doğrul.",
+   "oku": "Ve ancak Rabbine rağbet et, hep ona doğrul.",
+   "aciklama": "rağbet etmek: yönelmek"
+  }
+ ],
+ "paylasim": "Demek ki zorlukla beraber bir kolaylık var. 🤲\nİnşirah Suresi, 94:1-8\nMeal: Elmalılı M. Hamdi Yazır\nBu ayete bugün kimin ihtiyacı var? Ona gönder.\n#kuran #inşirahsuresi #meal #ayet #dua"
+}
