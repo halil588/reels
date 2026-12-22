@@ -11,6 +11,12 @@ for yol in [a for a in sys.argv[1:] if not a.startswith("--")]:
         import meal
         P = [(x["giris_oku"], 1.3)] + [(a.get("oku") or a["meal"], 1.35) for a in x["ayetler"]]
         o, S, D = ses.diz(P, hiz=x.get("hiz", .9)); meal.hazirla(x, S, D); meal.video(c / "v.mp4")
+    elif x["tur"] in ("hikaye", "bilgi"):
+        import hikaye
+        P = [(a["oku"], a.get("ara", .8)) for a in x["cumleler"]]
+        o, S, D = ses.diz(P, bas=.6, son=3.2, hiz=x.get("hiz", .9))
+        if "--onizle" in sys.argv: hikaye.onizleme(x, S, D, c / f"{ad}.jpg"); continue
+        hikaye.video(x, S, D, c / "v.mp4")
     else: raise SystemExit("Bilinmeyen tür: " + x["tur"])
     sf.write(c / "ses.wav", o, ses.SR); w, r = ses.ruzgar(D); sf.write(c / "ruzgar.wav", w, r)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", c / "v.mp4", "-i", c / "ses.wav", "-i", c / "ruzgar.wav", "-filter_complex",

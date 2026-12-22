@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-23-1200-meryem",
+ "tur": "bilgi",
+ "durum": "onaylandi",
+ "yayin": "2026-12-23T12:00",
+ "sahne": "meryem",
+ "hiz": 0.9,
+ "kanca": "Kur'an'da sadece bir kadının adı geçer",
+ "ust": "Dini ilginç bilgi",
+ "bitis": [
+  "Bunu biliyor muydun?",
+  "Bilmeyen birine gönder"
+ ],
+ "kaynak": "Meryem Suresi, 19. sure",
+ "cumleler": [
+  {
+   "oku": "Kur'an'da birçok kadın anlatılır. Ama sadece birinin adı verilir.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Kim olduğunu biliyor musun?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Firavun'un karısı anlatılır, adı söylenmez.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Musa'nın annesi anlatılır, adı söylenmez.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Adı geçen tek kadın, Hazreti Meryem'dir.",
+   "yazi": "Adı geçen tek kadın Hz. Meryem’dir.",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Hem de tam otuz dört kez.",
+   "yazi": "Hem de tam 34 kez.",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Üstelik bir sureye de onun adı verilmiştir.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ],
+ "paylasim": "Kur'an'da sadece bir kadının adı geçer. Kim olduğunu biliyor muydun? 👇\nHz. Meryem'in adı Kur'an'da tam 34 kez geçiyor.\nBilmeyen birine gönder.\n#kuran #hzmeryem #dinibilgiler #islam #ilginçbilgiler"
+}
