@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-26-1200-karinca",
+ "tur": "bilgi",
+ "durum": "onaylandi",
+ "yayin": "2026-12-26T12:00",
+ "sahne": "karinca",
+ "hiz": 0.9,
+ "kanca": "Bir karıncanın sözü Kur'an'a girdi",
+ "ust": "Dini ilginç bilgi",
+ "bitis": [
+  "Bunu biliyor muydun?",
+  "Bilmeyen birine gönder"
+ ],
+ "kaynak": "Neml Suresi 27:18-19",
+ "cumleler": [
+  {
+   "oku": "Hazreti Süleyman, ordusuyla karınca vadisine geldi.",
+   "yazi": "",
+   "ayet": "Neml 27:18",
+   "ara": 0.8
+  },
+  {
+   "oku": "Bir karınca diğerlerine seslendi.",
+   "yazi": "Bir karınca diğerlerine seslendi:",
+   "ayet": "",
+   "ara": 0.6
+  },
+  {
+   "oku": "Yuvalarınıza girin! Süleyman ve ordusu, farkında olmadan sizi ezmesin.",
+   "yazi": "“Yuvalarınıza girin! Süleyman ve ordusu farkında olmadan sizi ezmesin.”",
+   "ayet": "Neml 27:18",
+   "ara": 1.1
+  },
+  {
+   "oku": "Hazreti Süleyman bu sözü duydu ve gülümsedi.",
+   "yazi": "Hz. Süleyman bu sözü duydu ve gülümsedi.",
+   "ayet": "Neml 27:19",
+   "ara": 0.8
+  },
+  {
+   "oku": "Sonra Rabbine şükretti.",
+   "yazi": "",
+   "ayet": "Neml 27:19",
+   "ara": 1.2
+  },
+  {
+   "oku": "Bu olayın geçtiği surenin adı da Neml, yani Karınca'dır.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ],
+ "paylasim": "Bir karıncanın sözü Kur'an'a girdi. 🐜\nHz. Süleyman onu duydu ve gülümsedi.\nNeml Suresi 27:18-19\nBilmeyen birine gönder.\n#kuran #hzsüleyman #nemlsuresi #dinibilgiler #islam"
+}

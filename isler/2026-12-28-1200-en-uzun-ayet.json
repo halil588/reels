@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-28-1200-en-uzun-ayet",
+ "tur": "bilgi",
+ "durum": "onaylandi",
+ "yayin": "2026-12-28T12:00",
+ "sahne": "borc",
+ "hiz": 0.9,
+ "kanca": "Kur'an'ın en uzun ayeti neyi anlatır?",
+ "ust": "Dini ilginç bilgi",
+ "bitis": [
+  "Bunu biliyor muydun?",
+  "Bilmeyen birine gönder"
+ ],
+ "kaynak": "Bakara Suresi 2:282",
+ "cumleler": [
+  {
+   "oku": "Kur'an'ın en uzun ayeti neyi anlatır dersin?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Cenneti mi? Kıyameti mi? Hayır.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Borcu anlatır.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Bakara Suresi'nin iki yüz seksen ikinci ayeti, borç alıp verirken bunu yazmayı ve şahit tutmayı ister.",
+   "yazi": "Bakara Suresi’nin 282. ayeti, borç alıp verirken bunu yazmayı ve şahit tutmayı ister.",
+   "ayet": "Bakara 2:282",
+   "ara": 1
+  },
+  {
+   "oku": "Yani en uzun ayet, kul hakkını korumak içindir.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ],
+ "paylasim": "Kur'an'ın en uzun ayeti neyi anlatır? 🤔\nCenneti değil, kıyameti de değil. Cevap videoda.\nBakara Suresi 2:282\nBilmeyen birine gönder.\n#kuran #bakarasuresi #kulhakkı #dinibilgiler #islam"
+}

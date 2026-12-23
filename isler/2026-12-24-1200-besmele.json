@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-24-1200-besmele",
+ "tur": "bilgi",
+ "durum": "onaylandi",
+ "yayin": "2026-12-24T12:00",
+ "sahne": "besmele",
+ "hiz": 0.9,
+ "kanca": "Kur'an'daki kayıp besmele nerede?",
+ "ust": "Dini ilginç bilgi",
+ "bitis": [
+  "Bunu biliyor muydun?",
+  "Bilmeyen birine gönder"
+ ],
+ "kaynak": "Neml Suresi 27:30",
+ "cumleler": [
+  {
+   "oku": "Kur'an'da yüz on dört sure var.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Ama bir tanesi besmeleyle başlamaz. Tevbe Suresi.",
+   "yazi": "Ama bir tanesi besmeleyle başlamaz: Tevbe Suresi.",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Peki bir besmele eksik mi? Hayır.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Çünkü Neml Suresi'nde besmele iki kez geçer.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Biri surenin başında, diğeri Hazreti Süleyman'ın Sebe melikesine yazdığı mektupta.",
+   "yazi": "Biri surenin başında, diğeri Hz. Süleyman’ın Sebe melikesine yazdığı mektupta.",
+   "ayet": "Neml 27:30",
+   "ara": 1.1
+  },
+  {
+   "oku": "Böylece Kur'an'da yine yüz on dört besmele olur.",
+   "yazi": "Böylece Kur’an’da yine 114 besmele olur.",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ],
+ "paylasim": "Kur'an'daki kayıp besmele nerede? 🤔\nTevbe Suresi besmeleyle başlamaz. Ama Kur'an'da yine 114 besmele var. Nasıl mı? Videoda.\nBilmeyen birine gönder.\n#kuran #besmele #dinibilgiler #islam #ilginçbilgiler"
+}

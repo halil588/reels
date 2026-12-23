@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-29-1200-ilk-emir",
+ "tur": "bilgi",
+ "durum": "onaylandi",
+ "yayin": "2026-12-29T12:00",
+ "sahne": "oku",
+ "hiz": 0.9,
+ "kanca": "İlk gelen ayetler neyi emretti?",
+ "ust": "Dini ilginç bilgi",
+ "bitis": [
+  "Bunu biliyor muydun?",
+  "Bilmeyen birine gönder"
+ ],
+ "kaynak": "Alak Suresi 96:1-5",
+ "cumleler": [
+  {
+   "oku": "İslam âlimlerinin çoğuna göre, Kur'an'ın ilk inen ayetleri Alak Suresi'nin başındadır.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Peki ilk söz neydi? Oku.",
+   "yazi": "Peki ilk söz neydi? “Oku.”",
+   "ayet": "Alak 96:1",
+   "ara": 1.3
+  },
+  {
+   "oku": "Yaratan Rabbinin adıyla oku.",
+   "yazi": "",
+   "ayet": "Alak 96:1",
+   "ara": 1
+  },
+  {
+   "oku": "O, kalemle yazmayı öğretendir.",
+   "yazi": "",
+   "ayet": "Alak 96:4",
+   "ara": 0.8
+  },
+  {
+   "oku": "İnsana bilmediğini öğretendir.",
+   "yazi": "",
+   "ayet": "Alak 96:5",
+   "ara": 1
+  },
+  {
+   "oku": "Yani her şey okumakla başladı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ],
+ "paylasim": "İlk gelen ayetler neyi emretti? 📖\nTek bir kelimeyle başladı.\nAlak Suresi 96:1-5\nBilmeyen birine gönder.\n#kuran #oku #alaksuresi #dinibilgiler #islam"
+}
