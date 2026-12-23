@@ -1,7 +1,7 @@
 {
  "id": "2026-12-23-1200-meryem",
  "tur": "bilgi",
- "durum": "onaylandi",
+ "durum": "paylasildi",
  "yayin": "2026-12-23T12:00",
  "sahne": "meryem",
  "hiz": 0.9,
@@ -57,5 +57,7 @@
   }
  ],
  "paylasim": "Kur'an'da sadece bir kadının adı geçer. Kim olduğunu biliyor muydun? 👇\nHz. Meryem'in adı Kur'an'da tam 34 kez geçiyor.\nBilmeyen birine gönder.\n#kuran #hzmeryem #dinibilgiler #islam #ilginçbilgiler",
- "kontrol": "tamam"
+ "kontrol": "tamam",
+ "paylasildi": "2026-12-23T12:00",
+ "instagram_id": "18124706131976105"
 }
