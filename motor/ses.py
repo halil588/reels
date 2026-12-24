@@ -2,7 +2,7 @@
 import os, io, time, json, urllib.request, urllib.parse, urllib.error
 import numpy as np, soundfile as sf
 API = "https://api.cartesia.ai"; SR = 44100
-AD = os.environ.get("CARTESIA_SES_ADI", "Alsancak")
+AD = os.environ.get("CARTESIA_SES_ADI", "Halil ibrahim Alsancak")  # 24 Aralık 2026'da seçilen yeni klon ses
 
 def _istek(yol, govde=None):
     h = {"Authorization": "Bearer " + os.environ["CARTESIA_API_KEY"].strip(), "Cartesia-Version": "2026-08-14",
@@ -19,13 +19,15 @@ def _istek(yol, govde=None):
 def ses_bul():
     v = json.loads(_istek("/voices?is_owner=true&limit=100"))["data"]
     if not v: raise SystemExit("Bu Cartesia hesabında klon ses bulunamadı.")
-    u = [x for x in v if AD.lower() in x["name"].lower().replace("i̇", "i")]
+    sade = lambda a: "".join(c for c in a.lower().replace("i̇", "i").replace("ı", "i") if c.isalnum())
+    u = [x for x in v if sade(AD) in sade(x["name"])]; u.sort(key=lambda x: x.get("created_at") or "", reverse=True)  # aynı adda en yenisi
+    if not u: u = [x for x in v if "alsancak" in sade(x["name"])]  # yeni ad bulunamazsa yayın aksamasın
     if not u and len(v) > 1: raise SystemExit(f"Adında '{AD}' geçen klon ses yok; hesapta {len(v)} ses var.")
     print("Klon ses bulundu:", (u or v)[0]["name"]); return (u or v)[0]["id"]
 
-def oku(metin, sesid, hiz=0.9):
+def oku(metin, sesid, hiz=0.8):
     b = _istek("/tts/bytes", {"model_id": "sonic-3.6", "transcript": metin, "voice": {"id": sesid}, "language": "tr",
-        "output_format": {"container": "wav", "encoding": "pcm_s16le", "sample_rate": SR}, "generation_config": {"speed": hiz, "volume": 1.0}})
+        "output_format": {"container": "wav", "encoding": "pcm_s16le", "sample_rate": SR}, "generation_config": {"speed": hiz, "volume": 1.2}})
     # akışla gelen WAV başlığında uzunluk yanlış olabilir: ham veriyi oku
     i = b.find(b"data"); y = np.frombuffer(b[i + 8:][: (len(b) - i - 8) // 2 * 2], "<i2").astype(np.float64) / 32768
     e = np.convolve(np.abs(y), np.ones(882) / 882, "same"); k = np.where(e > 0.006)[0]
@@ -34,7 +36,7 @@ def oku(metin, sesid, hiz=0.9):
     y[:f] *= np.linspace(0, 1, f); y[-f:] *= np.linspace(1, 0, f)
     return y / np.sqrt((y[np.abs(y) > .02] ** 2).mean()) * .11
 
-def diz(parcalar, bas=.9, son=2.0, hiz=.9):
+def diz(parcalar, bas=.9, son=2.0, hiz=.8):
     """parcalar: [(metin, sonraki_bosluk)] -> (dalga, [[bas, bit]], sure)"""
     sid = ses_bul(); t = bas; P = []; S = []
     for m, b in parcalar:

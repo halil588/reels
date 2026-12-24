@@ -1,0 +1,74 @@
+{
+ "id": "uzun-ince",
+ "sahne": "veysel",
+ "kanca": "Gözlerini çiçek aldı, eşini başkası",
+ "ust": "Türkülerin Hikâyeleri · 4",
+ "alt": "Uzun İnce Bir Yoldayım",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Türkünün Esma'yla bağı rivayettir",
+ "turku": 20,
+ "cumleler": [
+  {
+   "oku": "",
+   "yazi": " "
+  },
+  {
+   "oku": "Sivas'ın Sivrialan köyünde bir çocuk çiçek hastalığına yakalandı."
+  },
+  {
+   "oku": "Bir gözü söndü."
+  },
+  {
+   "oku": "Birkaç yıl sonra bir kazada öteki gözünü de kaybetti."
+  },
+  {
+   "oku": "Babası oyalansın diye eline bir saz verdi."
+  },
+  {
+   "oku": "O çocuk, Âşık Veysel'di."
+  },
+  {
+   "oku": "Büyüdü, Esma ile evlendi."
+  },
+  {
+   "oku": "İlk çocukları on günlükken öldü."
+  },
+  {
+   "oku": "Ardından anasını, sekiz ay arayla da babasını toprağa verdi."
+  },
+  {
+   "oku": "Derken Esma, başka bir adamla gitti."
+  },
+  {
+   "oku": "Geride altı aylık bir bebek bıraktı."
+  },
+  {
+   "oku": "O bebek de yaşamadı."
+  },
+  {
+   "oku": "Veysel bir süre sazına dokunmadı."
+  },
+  {
+   "oku": "Sonra bir arkadaşının koluna girdi, köy köy yollara düştü."
+  },
+  {
+   "oku": "Rivayet edilir ki bu türkü, o gidişin acısından doğdu."
+  },
+  {
+   "oku": "Kimine göre de bütün bir ömrü anlatır: doğumdan ölüme yürüyen insanı."
+  },
+  {
+   "oku": "Yolu gözleriyle hiç görmedi."
+  },
+  {
+   "oku": "Ama o yolu ondan iyi anlatan da çıkmadı."
+  }
+ ],
+ "tur": "hikaye",
+ "durum": "turku-bekliyor",
+ "hiz": 0.8,
+ "ses_notu": "Sesi kullanıcı Cartesia'da kendisi üretti, video elle birleştirildi; türkü 1:00-1:19 arasına eklenecek"
+}

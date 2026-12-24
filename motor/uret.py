@@ -10,11 +10,11 @@ for yol in [a for a in sys.argv[1:] if not a.startswith("--")]:
     if x["tur"] == "meal":
         import meal
         P = [(x["giris_oku"], 1.3)] + [(a.get("oku") or a["meal"], 1.35) for a in x["ayetler"]]
-        o, S, D = ses.diz(P, hiz=x.get("hiz", .9)); meal.hazirla(x, S, D); meal.video(c / "v.mp4")
+        o, S, D = ses.diz(P, hiz=x.get("hiz", .8)); meal.hazirla(x, S, D); meal.video(c / "v.mp4")
     elif x["tur"] in ("hikaye", "bilgi"):
         import hikaye
         P = [(a["oku"], a.get("ara", .8)) for a in x["cumleler"]]
-        o, S, D = ses.diz(P, bas=.6, son=x.get("turku", 0) + 3.2, hiz=x.get("hiz", .9))
+        o, S, D = ses.diz(P, bas=.6, son=x.get("turku", 0) + 3.2, hiz=x.get("hiz", .8))
         if "--onizle" in sys.argv: hikaye.onizleme(x, S, D, c / f"{ad}.jpg"); continue
         hikaye.video(x, S, D, c / "v.mp4")
     else: raise SystemExit("Bilinmeyen tür: " + x["tur"])
