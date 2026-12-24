@@ -1,7 +1,7 @@
 {
  "id": "selanik",
  "tur": "hikaye",
- "durum": "turku-bekliyor",
+ "durum": "onaylandi",
  "sahne": "selanik",
  "hiz": 0.8,
  "turku": 20,
@@ -86,5 +86,9 @@
    "ayet": "",
    "ara": 0.8
   }
- ]
+ ],
+ "yayin": "2027-01-08T17:00",
+ "paylasim": "Düğüne bir hafta kala mezar kazdı… 💔\nÇeyiz dizilmiş, davulcular tutulmuştu. Sonra şehre kolera geldi.\n\nSelanik Türküsü'nün halk arasında anlatılan hikâyesi.\nBalkan kökenli bir dostuna gönder 👇\n\n#selanik #rumeli #rumelitürküleri #balkan #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
+ "kontrol": "tamam",
+ "turku_eklendi": true
 }

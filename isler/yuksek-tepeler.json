@@ -1,7 +1,7 @@
 {
  "id": "yuksek-tepeler",
  "tur": "hikaye",
- "durum": "turku-bekliyor",
+ "durum": "onaylandi",
  "sahne": "yuksek_tepeler",
  "hiz": 0.8,
  "turku": 20,
@@ -98,5 +98,9 @@
    "ayet": "",
    "ara": 0.8
   }
- ]
+ ],
+ "yayin": "2027-01-05T17:00",
+ "paylasim": "Kınada söylenen bu türkü bir ölüm hikâyesi… 💔\nZeynep yedi yıl boyunca anasını babasını göremedi.\n\nYüksek Yüksek Tepelere türküsünün Malkara'da geçen rivayeti.\nKınada bu türküde ağlayan birini etiketle 👇\n\n#yüksekyüksektepelere #kınagecesi #malkara #tekirdağ #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
+ "kontrol": "tamam",
+ "turku_eklendi": true
 }

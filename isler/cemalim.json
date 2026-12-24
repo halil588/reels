@@ -1,7 +1,7 @@
 {
  "id": "cemalim",
  "tur": "hikaye",
- "durum": "turku-bekliyor",
+ "durum": "onaylandi",
  "sahne": "cemalim",
  "hiz": 0.8,
  "turku": 20,
@@ -104,5 +104,9 @@
    "ayet": "",
    "ara": 0.8
   }
- ]
+ ],
+ "yayin": "2027-01-02T17:00",
+ "paylasim": "Kır atı onu ölüme götürdü… 💔\nŞerife bu türküyü her duyduğunda ağladı. Doksan yaşını geçti, Cemal'i unutmadı.\n\nCemalım türküsünün Ürgüp'te anlatılan hikâyesi.\nBu türküyü en güzel kim söyler? 👇\n\n#cemalım #ürgüp #nevşehir #kapadokya #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
+ "kontrol": "tamam",
+ "turku_eklendi": true
 }

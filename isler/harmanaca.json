@@ -1,7 +1,7 @@
 {
  "id": "harmanaca",
  "tur": "hikaye",
- "durum": "turku-bekliyor",
+ "durum": "onaylandi",
  "sahne": "harmanaca",
  "hiz": 0.8,
  "turku": 20,
@@ -110,5 +110,9 @@
    "ayet": "",
    "ara": 0.8
   }
- ]
+ ],
+ "yayin": "2026-12-31T17:00",
+ "paylasim": "Oğlu yerine künyesi geldi… 💔\nAnası onu harman yerine kadar geçirdi. Bir daha hiç göremedi.\n\nHarmanaca Savuşturdum, Şarkışla'dan derlenen bir ağıt.\nYolunu gözleyen bir ana tanıyorsan ona gönder.\n\n#harmanaca #sivas #şarkışla #asker #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
+ "kontrol": "tamam",
+ "turku_eklendi": true
 }

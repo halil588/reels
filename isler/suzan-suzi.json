@@ -1,7 +1,7 @@
 {
  "id": "suzan-suzi",
  "tur": "hikaye",
- "durum": "turku-bekliyor",
+ "durum": "onaylandi",
  "sahne": "suzan_suzi",
  "hiz": 0.8,
  "turku": 20,
@@ -92,5 +92,9 @@
    "ayet": "",
    "ara": 0.8
   }
- ]
+ ],
+ "yayin": "2027-01-06T17:00",
+ "paylasim": "Dilekle geldi, Dicle aldı… 💔\nSuzan ile Adil gizli gizli Kırklar Dağı'nda buluşurdu.\n\nSuzan Suzi türküsünün halk arasında anlatılan hikâyesi.\nSence asıl suç kimdeydi? 👇\n\n#suzansuzi #diyarbakır #dicle #ongözlüköprü #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
+ "kontrol": "tamam",
+ "turku_eklendi": true
 }
