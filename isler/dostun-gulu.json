@@ -1,0 +1,108 @@
+{
+ "id": "dostun-gulu",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "dostun_gulu",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Atılan taşlar değil, bir gül yaraladı",
+ "ust": "Türkülerin Hikâyeleri · 7",
+ "alt": "Dostun Gülü",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "cumleler": [
+  {
+   "oku": "Atılan taşlar değil, bir gül yaraladı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Sivas'ın Banaz köyünde bir ozan yaşardı: Pir Sultan Abdal.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Rivayete göre Hızır adında bir genç kapısına geldi, yıllarca yanında kaldı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Sonra İstanbul'a gitti ve yükseldi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Döndüğünde artık Sivas valisi Hızır Paşa'ydı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Bir zamanlar hizmet ettiği adamla karşı karşıya geldiler.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Pir Sultan sözünden dönmedi. Paşa, idamına karar verdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Giderken halka emredildi: Herkes taş atacak!",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Taşlar yağdı, Pir Sultan ses etmedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Kalabalıkta en yakın dostu Ali Baba da vardı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Taş atmaya eli varmadı, atmamaya da korktu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Bir gül attı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Pir Sultan işte o zaman yaralandı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Elin taşı ona değmemişti. Dostun gülü değdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Düşmandan gelen acı geçer. Peki ya dosttan gelen?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ]
+}

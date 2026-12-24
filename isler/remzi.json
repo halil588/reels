@@ -1,0 +1,108 @@
+{
+ "id": "remzi",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "remzi",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Tavşanın peşinden gitti, dönmedi",
+ "ust": "Türkülerin Hikâyeleri · 8",
+ "alt": "Remzi'nin Türküsü",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Kaynak: Başkent Üniversitesi tezi, 2019",
+ "cumleler": [
+  {
+   "oku": "Tavşanın peşinden gitti, dönmedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Remzi anasız babasız büyüdü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Şarkışla'nın Cemel köyünde ona yengesi analık etti.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Yemeğini yedirdi, okula gönderdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Remzi çalışkandı, okumayı severdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Gönlünde bir de kız vardı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Yetim çocuk artık hayata tutunuyordu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Bir gün tüfeğini aldı, ava çıktı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Dere kenarında önüne bir tavşan fırladı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.6
+  },
+  {
+   "oku": "Remzi peşinden koştu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.6
+  },
+  {
+   "oku": "Ayağı kaydı, düştü. Elindeki tüfek ateş aldı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.1
+  },
+  {
+   "oku": "Remzi, o derenin kenarında can verdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Ne okulu bitti, ne sevdiğine kavuştu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Haberi alan yengesi ağıdını yaktı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Onu doğurmamıştı. Ama o ağıdı dinleyen herkes, bir ananın sesini duyar.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ]
+}

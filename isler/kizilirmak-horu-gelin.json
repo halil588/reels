@@ -1,0 +1,108 @@
+{
+ "id": "kizilirmak-horu-gelin",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "kizilirmak_horu_gelin",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Kızılırmak o gün gelini geri vermedi",
+ "ust": "Türkülerin Hikâyeleri · 6",
+ "alt": "Kızılırmak (Hörü Gelin)",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Şarkışla'da derlenmiş ağıttan",
+ "cumleler": [
+  {
+   "oku": "Kızılırmak o gün gelini geri vermedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Mart ayının sonu. Karlar eriyor, Kızılırmak kabarmış akıyor.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Şarkışla'da bir düğün alayı yola çıkıyor.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Atın üstünde al duvaklı bir gelin var: Hörü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Ağıt, arkasında üç yüz atlı olduğunu söyler.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Üç köy öteye gidecekler. Oğlan evinde herkes yola bakıyor.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Alay köprüye giriyor.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.6
+  },
+  {
+   "oku": "Köprü eski, su azgın, yük ağır.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Tam ortada köprü çöküyor.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Atlılar da gelin de bir anda suyun içinde.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Kızılırmak o gün Hörü'yü geri vermedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Düğün evi, yas evine döndü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Geride kalanlar ırmağa tek bir soru sordu: Allı gelini ne yaptın?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Bu acının benzeri Kızılırmak boyunda birçok yerde anlatılır.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Ama Şarkışlalılar o gelinin adını bilir: Hörü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ]
+}

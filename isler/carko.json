@@ -1,0 +1,114 @@
+{
+ "id": "carko",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "carko",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Tek oğlu onu evden kovdu",
+ "ust": "Türkülerin Hikâyeleri · 9",
+ "alt": "Çarko'nun Türküsü",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Kaynak: Başkent Üniversitesi tezi, 2019",
+ "cumleler": [
+  {
+   "oku": "Tek oğlu onu evden kovdu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Asıl adı Fadime'ydi, ona Çarko derlerdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Şarkışla'da genç yaşta dul kaldı. Bütün dünyası tek oğluydu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Yemedi yedirdi, büyüttü, evlendirdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Gelin onu evde istemedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Bir süre sonra oğlu da karısına uydu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Çarko, kendi büyüttüğü çocuğun kapısından kovuldu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Akrabaların yanında kaldı, ahırda yattı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Ölmeden önce oğluna sitemini türküyle söyledi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Ve bir gün, orada öldü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Cenazesinde bile yüzü gülmedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Ama o günden sonra oğlunun içine bir ateş düştü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Kimseye anlatamadı, içkiye vurdu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Anasının üzerinden kırk gün geçmeden, o da öldü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.1
+  },
+  {
+   "oku": "Ananız hayattaysa bugün arayın.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Çünkü bazı türküler, geç kalanlar için yakılır.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ]
+}

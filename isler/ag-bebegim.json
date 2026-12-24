@@ -1,0 +1,108 @@
+{
+ "id": "ag-bebegim",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "ag_bebegim",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Bu ninniyi anne değil, baba yaktı",
+ "ust": "Türkülerin Hikâyeleri · 11",
+ "alt": "Uyandım Ki Ağ Bebeğim Ağlıyor",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Kaynak: Başkent Üniversitesi tezi, 2019",
+ "cumleler": [
+  {
+   "oku": "Bu ninniyi anne değil, baba yaktı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Mustafa, Şarkışla'nın köklü bir ailesinin oğluydu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Tonus köyünden bir kıza gönül verdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Ailesi istemedi, o vazgeçmedi, evlendi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Kayınvalide gelini hiç kabullenmedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Bir kız bebek doğdu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Bu kez de oğlan doğuramıyor dedi, gelini evden gönderdi.",
+   "yazi": "Bu kez de “Oğlan doğuramıyor” dedi, gelini evden gönderdi.",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Mustafa'ya başka kızlar buldular. Hiçbirini istemedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Gözü de gönlü de gidendeydi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Geceleri bebek uyanıyor, anasını arıyordu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Baba, kundağı kucağına alıyor, susturamıyordu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Kendi de susamıyordu ki.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Bu türkü öyle bir gecede söylendi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Beşiğin başında bir anne değil, çaresiz bir baba vardı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Ağlayan iki kişiydi, birinin sesi duyuluyordu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "umus",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "umus",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Üç kez kaçtı, üçünde de kavuşamadı",
+ "ust": "Türkülerin Hikâyeleri · 10",
+ "alt": "Ümüs'ün Ağıdı",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Kaynak: Başkent Üniversitesi tezi, 2019",
+ "cumleler": [
+  {
+   "oku": "Üç kez kaçtı, üçünde de kavuşamadı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Adı Ümmü Gülsüm'dü, köyde Ümüs derlerdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Sevdiği genç Haydar'dı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Ümüs bir gün her şeyi göze aldı, Haydar'a kaçtı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Haydar'ın ailesi bu evliliği istemedi. Ümüs geri döndü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Yine kaçtı, yine olmadı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Üç kez kaçtı, üç kez kavuşamadı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Sonunda Yozgat'ın Mamalı köyünden bir talip çıktı, verdiler.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Gelin alayı yola düştü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Haydar duramadı. Atına atladı, alayın önünü kesti.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Ümüs ona baktı ve artık geri dön dedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Dönmeyeceksen önce beni vur!",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.1
+  },
+  {
+   "oku": "Haydar ağladı. Atını çevirdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Ümüs de Mamalı'ya varana kadar yol boyu ağladı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Bir sevda, o yolun ortasında ikiye bölündü. Geriye bu ağıt kaldı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ]
+}
