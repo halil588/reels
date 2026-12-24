@@ -4,7 +4,7 @@ from playwright.sync_api import sync_playwright
 import meal
 K = pathlib.Path(__file__).parent / "sahne"
 def _sayfa(p, x, S, D):
-    ep = {"sahne": x["sahne"], "kanca": x["kanca"], "ust": x["ust"], "bitis": x["bitis"], "kaynak": x.get("kaynak", ""), "turku": x.get("turku", 0), "alt": x.get("alt", ""), "s": S, "D": D,
+    ep = {"sahne": x["sahne"], "kanca": x["kanca"], "ust": x["ust"], "bitis": x["bitis"], "kaynak": x.get("kaynak", ""), "turku": x.get("turku", 0), "alt": x.get("alt", ""), "simge": x.get("simge", ""), "s": S, "D": D,
           "cap": [[c.get("yazi") or c["oku"], c.get("ayet", "")] for c in x["cumleler"]]}
     h = "".join(f.read_text(encoding="utf8") for f in sorted(K.glob("*.js"))).replace("/*EP*/", json.dumps(ep, ensure_ascii=False)).replace("<style>", "<style>" + meal.FONT, 1)
     b = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox", "--disable-background-networking"]); pg = b.new_page(viewport={"width": 1080, "height": 1920}); hata = []

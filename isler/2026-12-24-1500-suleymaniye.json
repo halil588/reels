@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-24-1500-suleymaniye",
+ "tur": "hikaye",
+ "durum": "onaylandi",
+ "yayin": "2026-12-24T15:00",
+ "sahne": "ruya",
+ "hiz": 0.85,
+ "kanca": "Aynı rüyayı iki kişi gördü",
+ "ust": "Osmanlı Kıssaları · 1",
+ "alt": "",
+ "bitis": [
+  "Osmanlı Kıssaları",
+  "Takip et, devamı yarın"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "cumleler": [
+  {
+   "oku": "Aynı rüyayı iki kişi gördü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Rivayet edilir ki, Kanuni Sultan Süleyman büyük bir cami yaptırmak istiyordu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Bir gece rüyasında, Peygamber Efendimizi gördü.",
+   "yazi": "Bir gece rüyasında Peygamber Efendimizi (s.a.v.) gördü.",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Efendimiz ona boş bir tepeyi gösterdi, caminin nasıl olacağını anlattı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Kanuni sabah hemen Mimar Sinan'ı çağırdı, o tepeye götürdü. Rüyasından hiç söz etmedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Ama Sinan anlatmaya başladı: Sultanım, mihrabı burada, minberi burada olsun.",
+   "yazi": "Ama Sinan anlatmaya başladı: “Sultanım, mihrabı burada, minberi burada olsun…”",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Kanuni donup kaldı. Sinan'ın anlattığı, rüyasındaki caminin ta kendisiydi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Mimarbaşı, sanki planı önceden hazırlamışsın, dedi.",
+   "yazi": "“Mimarbaşı, sanki planı önceden hazırlamışsın” dedi.",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Sinan başını eğdi: Evet Sultanım. Efendimiz size tarif ederken, ben de arkanızdaydım.",
+   "yazi": "Sinan başını eğdi: “Evet Sultanım, Efendimiz size tarif ederken ben de arkanızdaydım.”",
+   "ayet": "",
+   "ara": 1.6
+  },
+  {
+   "oku": "O tepede bugün Süleymaniye yükseliyor.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  }
+ ],
+ "paylasim": "Aynı rüyayı iki kişi gördü… 🤍\nKanuni rüyasını anlatmadı. Mimar Sinan zaten biliyordu.\n\nSüleymaniye Camii'nin yapılışıyla ilgili halk arasında anlatılan bir rivayet.\nSüleymaniye'yi gördün mü? Yorumlara yaz 👇\n\n#süleymaniye #mimarsinan #kanunisultansüleyman #osmanlı #osmanlıkıssaları #istanbul #kıssa",
+ "simge": "cami"
+}
