@@ -1,0 +1,91 @@
+{
+ "id": "celal-oglan",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "celaloglan",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Düğününe kavuşamayan Celal Oğlan",
+ "ust": "Sivas Türküleri · 1",
+ "alt": "İpek Mendil türküsünün hikâyesi",
+ "bitis": [
+  "Sivas Türkülerinin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Kaynak: Milliyet / İHA, 10 Ekim 2023",
+ "cumleler": [
+  {
+   "oku": "Düğününe kavuşamayan Celal Oğlan.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bin dokuz yüz kırklı yıllar. Sivas'ın Deliilyas beldesi.",
+   "yazi": "1940'lı yıllar… Sivas'ın Deliilyas beldesi.",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Celal ile Döndü nişanlıydı. Düğünlerine az kalmıştı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Celal, nikâh işlemleri için Şarkışla'nın yolunu tuttu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Kardeşinin anlattığına göre, dönüşte bir ırmakta yıkandı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Yolda terledi, teri üstünde soğudu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Eve geldiğinde hastaydı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.1
+  },
+  {
+   "oku": "Düğün evi umutla bekledi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Ama Celal bir daha ayağa kalkamadı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.8
+  },
+  {
+   "oku": "Döndü'nün acısı söze döküldü. Celal'in ardından tam yüz dört kıta ağıt yaktı.",
+   "yazi": "Döndü'nün acısı söze döküldü. Celal'in ardından tam 104 kıta ağıt yaktı.",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "O ağıt dilden dile dolaştı, türkü oldu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bugün hâlâ söyleniyor: Celal Oğlan.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ],
+ "paylasim": "Düğününe kavuşamadı, adı türkü oldu. 💔\nİpek Mendil (Celal Oğlan) türküsünün Sivas'ta anlatılan hikâyesi.\nSen bu türküyü kimden dinlemeyi seversin? 👇\nKaynak: Milliyet / İHA\n#sivas #celaloğlan #ipekmendil #türkü #türkühikayeleri #şarkışla #altınyayla #halkmüziği"
+}

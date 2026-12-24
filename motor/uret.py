@@ -14,13 +14,13 @@ for yol in [a for a in sys.argv[1:] if not a.startswith("--")]:
     elif x["tur"] in ("hikaye", "bilgi"):
         import hikaye
         P = [(a["oku"], a.get("ara", .8)) for a in x["cumleler"]]
-        o, S, D = ses.diz(P, bas=.6, son=3.2, hiz=x.get("hiz", .9))
+        o, S, D = ses.diz(P, bas=.6, son=x.get("turku", 0) + 3.2, hiz=x.get("hiz", .9))
         if "--onizle" in sys.argv: hikaye.onizleme(x, S, D, c / f"{ad}.jpg"); continue
         hikaye.video(x, S, D, c / "v.mp4")
     else: raise SystemExit("Bilinmeyen tür: " + x["tur"])
-    sf.write(c / "ses.wav", o, ses.SR); w, r = ses.ruzgar(D); sf.write(c / "ruzgar.wav", w, r)
+    sf.write(c / "ses.wav", o, ses.SR); w, r = ses.ruzgar(S[-1][1] + 1.5 if x.get("turku") else D); sf.write(c / "ruzgar.wav", w, r)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", c / "v.mp4", "-i", c / "ses.wav", "-i", c / "ruzgar.wav", "-filter_complex",
-        "[1:a]aresample=48000,highpass=f=70,equalizer=f=170:t=q:w=1:g=1.5,acompressor=threshold=0.12:ratio=2.5:attack=8:release=120,pan=stereo|c0=c0|c1=c0[v];[2:a]aresample=48000[w];[v][w]amix=2:normalize=0:duration=longest,loudnorm=I=-15:TP=-1.5,aresample=48000[a]",
+        "[1:a]aresample=48000,highpass=f=70,equalizer=f=170:t=q:w=1:g=1.5,acompressor=threshold=0.12:ratio=2.5:attack=8:release=120,pan=stereo|c0=c0|c1=c0[v];[2:a]aresample=48000[w];[v][w]amix=2:normalize=0:duration=longest,loudnorm=I=-15:TP=-1.5,aresample=48000" + (f",afade=t=out:st={S[-1][1] + .5}:d=1,apad" if x.get("turku") else "") + "[a]",
         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", str(D), "-movflags", "+faststart", c / f"{ad}.mp4"], check=True)
     json.dump({"id": ad, "sure": D, "zaman": S, "metin": [p[0] for p in P]}, open(c / f"{ad}.json", "w"), ensure_ascii=False)
     for g in ("v.mp4", "ses.wav", "ruzgar.wav"): (c / g).unlink()
