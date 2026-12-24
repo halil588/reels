@@ -1,0 +1,91 @@
+{
+ "id": "bedir-geliyor",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "bedir",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Sevdiğinin düğününü uzaktan izledi",
+ "ust": "Türkülerin Hikâyeleri · 2",
+ "alt": "Bedir Geliyor türküsünün hikâyesi",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "cumleler": [
+  {
+   "oku": "Sevdiğinin düğününü uzaktan izledi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Şarkışla'da güzelliğiyle bilinen bir kız vardı: Bedriye. Herkes ona Bedir derdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Ömer, küçük yaştan beri onların yanında çalışıyordu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Birlikte büyüdüler, birbirlerine sevdalandılar.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Bir yaz, yaylada Ömer sonunda içini döktü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Dünürcü gönderdi. Ama Bedir'in annesi Gürcü Hatun, fakir deyip kabul etmedi.",
+   "yazi": "Dünürcü gönderdi. Ama Bedir'in annesi Gürcü Hatun, “Fakir” deyip kabul etmedi.",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Bedir'i yaşlı ve zengin Şevki'ye verdiler.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Ömer, gelin alayına uzaktan baktı. Türküsü orada doğdu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.4
+  },
+  {
+   "oku": "Yıllar geçti, Bedir dul kaldı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Köylü araya girdi, ama Bedir, olmaz, dedi.",
+   "yazi": "Köylü araya girdi, ama Bedir “olmaz” dedi.",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Nedenini kimse bilmedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Anlatılır ki, o türküyü hep gizli gizli söyledi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ],
+ "paylasim": "Sevdiği kız gelin oldu, o uzaktan baktı… 💔\nÖmer fakirdi, Bedir'i vermediler. O gün yaktığı türküyü bugün hâlâ söylüyoruz: Bedir Geliyor.\n\nŞarkışla'da anlatılan rivayete göre Bedir ile Ömer'in hikâyesi.\nSence Bedir yıllar sonra neden \"olmaz\" dedi? 👇\n\n#bedir #bedirgeliyor #sivas #şarkışla #türkü #türkühikayeleri #halkmüziği"
+}

@@ -50,7 +50,7 @@ function kisi(x,y,s,t,o={}){g.save();g.translate(x,y);g.scale(s,s);const ten=(o.
   if(!o.kadin){g.fillStyle='#d8c070';for(let i=0;i<3;i++)el(-20+d*8,om+128+i*24,3.6,3.6,'#d8c070')}g.restore()}
  if(o.kusak){g.save();g.clip(b);g.fillStyle=o.kusak;g.fillRect(-100,kal-26,200,48);g.fillStyle='rgba(0,0,0,.18)';for(let i=0;i<3;i++)g.fillRect(-100,kal-16+i*14,200,3);g.restore()}
  if(o.kadin){g.strokeStyle='#e6b448';g.lineWidth=5;g.beginPath();g.arc(d*6,om-6,36,.25,Math.PI-.25);g.stroke();for(let i=0;i<5;i++)el(d*6+(i-2)*15,om+27-Math.abs(i-2)*4,6,6,'#f2c95a');if(o.orgu)for(const k of[-1,1]){for(let i=0;i<7;i++)el(k*58+3*Math.sin(t*1.3+i*.4),om+34+i*17,9,11,SAC);el(k*58,om+154,8,8,'#c8323c')}}
- g.save();g.translate(d*7,om-88);g.rotate(o.basr||0);yuz(o,t);g.restore();
+ g.save();g.translate(d*7,om-88);g.rotate(o.basr||0);if(o.kb)g.scale(o.kb,o.kb);yuz(o,t);if(o.bas)o.bas(d*15);g.restore();
  if(o.on)o.on(om);
  if(arka<=0&&arka!==-1)cizL();if(arka<=0)cizR();if(arka===1)cizL();
  g.restore();g.restore()}
