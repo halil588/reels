@@ -1,7 +1,7 @@
 {
  "id": "hacel-obasi",
  "tur": "hikaye",
- "durum": "test",
+ "durum": "paylasildi",
  "sahne": "hacel",
  "hiz": 0.8,
  "turku": 20,
@@ -111,5 +111,7 @@
    "ara": 0.8
   }
  ],
- "paylasim": "Teğmen gelince sevdiğini unuttu… 💔\nMustafa kavga etmedi, içindeki sitemi türküye döktü. Hacel Obası işte o sitem.\n\nŞarkışla'da anlatılan rivayete göre Ayşe ile Mustafa'nın hikâyesi.\nSence Ayşe mi istedi, annesi mi aklını çeldi? 👇\n\n#hacelobası #sivas #şarkışla #türkü #türkühikayeleri #halkmüziği"
+ "paylasim": "Teğmen gelince sevdiğini unuttu… 💔\nMustafa kavga etmedi, içindeki sitemi türküye döktü. Hacel Obası işte o sitem.\n\nŞarkışla'da anlatılan rivayete göre Ayşe ile Mustafa'nın hikâyesi.\nSence Ayşe mi istedi, annesi mi aklını çeldi? 👇\n\n#hacelobası #sivas #şarkışla #türkü #türkühikayeleri #halkmüziği",
+ "kontrol": "tamam",
+ "paylasildi": "2026-12-24T02:31"
 }
