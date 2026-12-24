@@ -1,0 +1,90 @@
+{
+ "id": "selanik",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "selanik",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Düğüne bir hafta kala mezar kazdı",
+ "ust": "Türkülerin Hikâyeleri · 20",
+ "alt": "Selanik Türküsü",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "cumleler": [
+  {
+   "oku": "Düğüne bir hafta kala mezar kazdı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Selanik'te Rüstem Ağa'nın kumaş dükkânında Mehmet adında bir genç çalışırdı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Ağanın kızı Fitnat'ı sevdi. Fitnat da onu sevdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Bu kez aile de razı oldu, düğün hazırlığı başladı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Çeyiz dizildi, davulcular tutuldu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Düğüne bir hafta kalmıştı. O günlerde Selanik'e bir misafir geldi: kolera.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Fitnat yatağa düştü. Birkaç gün içinde öldü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.1
+  },
+  {
+   "oku": "Gelinliği bekliyordu, kefen giydi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Rivayete göre Mehmet, sevdiğinin mezarını kimseye kazdırmadı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Kendi eliyle kazdı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Düğün için başladığı türküyü de o mezarın başında bitirdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Davullar yine çaldı. Ama bu defa düğün için değil.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ]
+}

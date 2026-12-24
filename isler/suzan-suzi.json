@@ -1,0 +1,96 @@
+{
+ "id": "suzan-suzi",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "suzan_suzi",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Dilekle geldi, Dicle aldı",
+ "ust": "Türkülerin Hikâyeleri · 18",
+ "alt": "Suzan Suzi",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "cumleler": [
+  {
+   "oku": "Dilekle geldi, Dicle aldı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Diyarbakır'da zengin bir Süryani ailenin çocuğu olmuyordu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Kırklar Ziyareti'ne gidip dilek dilediler.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Bir kızları oldu, adını Suzan koydular.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Suzan büyüdü, dillere destan bir güzel oldu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Komşuları Adil'e gönül verdi. Adil Müslümandı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "İki aile de bu sevdaya izin vermezdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Gizli gizli Kırklar Dağı'nda buluştular.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Rivayete göre bir gün fırtına koptu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Suzan, On Gözlü Köprü'nün altından akan Dicle'ye düştü, boğuldu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.1
+  },
+  {
+   "oku": "Halk, ziyaret onları çarptı dedi.",
+   "yazi": "Halk, “Ziyaret onları çarptı” dedi.",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Kimi de asıl suçu, iki genci gizlenmeye mecbur edenlerde buldu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Suzan bir dilekle gelmişti. Aynı yerin eteğinde gitti.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ]
+}

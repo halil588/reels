@@ -1,0 +1,96 @@
+{
+ "id": "hey-onbesli",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "hey_onbesli",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Onbeşli, on beş kişi demek değil",
+ "ust": "Türkülerin Hikâyeleri · 22",
+ "alt": "Hey Onbeşli",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Kişi adları rivayettir",
+ "cumleler": [
+  {
+   "oku": "Onbeşli, on beş kişi demek değil.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Bu türküyü neşeyle söyleyenler var. Oysa cepheye giden çocukların ağıdıdır.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Birinci Dünya Savaşı'nda asker yetmedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Sıra bin üç yüz on beş doğumlulara geldi.",
+   "yazi": "Sıra 1315 doğumlulara geldi.",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Bugünkü takvimle bin sekiz yüz doksan dokuz ve bin dokuz yüz yılının çocukları.",
+   "yazi": "Bugünkü takvimle 1899 ve 1900 yılının çocukları.",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Türkü onlara kısaca onbeşli der. Kiminin bıyığı bile terlememişti.",
+   "yazi": "Türkü onlara kısaca “onbeşli” der. Kiminin bıyığı bile terlememişti.",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Tokat'ta yola dizildiler.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Anlatılana göre içlerinde Hüseyin de vardı. Geride nişanlısı Hediye kaldı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Analar evlatlarının peşinden yürüdü, kızlar pencerelerden baktı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Gidenlerin çoğu dönmedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.1
+  },
+  {
+   "oku": "Hediye gibi nicesi bekledi, bekledi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Bu türkü bir oyun havası gibi başlar.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Ama kulak verirseniz, taş yolda uzaklaşan çocukların ayak sesini duyarsınız.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "id": "bitliste-bes-minare",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "bitliste_bes_minare",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Anlatılan hikâye doğru mu?",
+ "ust": "Türkülerin Hikâyeleri · 21",
+ "alt": "Bitlis'te Beş Minare",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Araştırmacı görüşü: Habertürk",
+ "cumleler": [
+  {
+   "oku": "Anlatılan hikâye doğru mu?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Birinci Dünya Savaşı. Bitlis işgal edilmiş, halk göç yoluna düşmüş.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Bir baba ile oğul yıllar sonra şehre döner.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Dideban Dağı'nın eteğinde dururlar.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Baba, şehri harabe görmeye dayanamaz, oğlunu gönderir.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Oğul dönüp gelir: Baba, şehirden geriye beş minare kalmış, der.",
+   "yazi": "Oğul dönüp gelir: “Baba, şehirden geriye beş minare kalmış.”",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Baba yıkılır ve oğluna seslenir.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Bu hikâyeyi hepimiz biliriz. Ama Bitlisli araştırmacı Mehmet Törehan Serdar itiraz ediyor.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Ona göre o gün şehirde dört minare vardı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Beşincisi bin dokuz yüz yirmi dörtte yapıldı.",
+   "yazi": "Beşincisi 1924'te yapıldı.",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Yani hikâye büyük ihtimalle sonradan kuruldu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Ama yıkım gerçekti, göç gerçekti.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Belki minarenin sayısı yanlıştı. Ama acının hesabı doğruydu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ]
+}

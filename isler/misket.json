@@ -1,0 +1,102 @@
+{
+ "id": "misket",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "misket",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Bu oyun havasının altında bir ölüm var",
+ "ust": "Türkülerin Hikâyeleri · 19",
+ "alt": "Misket",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "cumleler": [
+  {
+   "oku": "Bu oyun havasının altında bir ölüm var.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Düğünlerde çalınca herkes oynar. Ama Misket, aslında bir ağıttır.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Ankara'da Huriye adında bir kız vardı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Evlerinin önünde bir misket elması ağacı yükselirdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Huriye dalına çıkar, sevdiği Osman Efe'nin yolunu gözlerdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Huriye'yi Kır Ağa da istiyordu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "İki yiğit karşı karşıya geldi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Kır Ağa, Osman Efe'nin mertliğini görünce geri çekildi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Kavuşmalarına engel kalmamıştı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "O gün Huriye yine ağaçtaydı. Uzaktan bir atlı göründü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Gelen Kır Ağa'ydı, Huriye onu Osman Efe sandı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "O telaşla dengesini kaybetti, düştü, öldü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Osman Efe için artık çok geçti. Bu türkü onun feryadıdır.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Bir daha oynarken, bir de sözlerini dinleyin.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "yuksek-tepeler",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "yuksek_tepeler",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Kınada söylenen bu türkü bir ölüm hikâyesi",
+ "ust": "Türkülerin Hikâyeleri · 17",
+ "alt": "Yüksek Yüksek Tepelere",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "cumleler": [
+  {
+   "oku": "Kınada söylenen bu türkü bir ölüm hikâyesi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Bugün kına gecelerinde söylenir, gelinler ağlatılır.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Peki neden bu kadar acı?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Rivayete göre Zeynep, Malkara'nın bir köyünden güzel bir kızdı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Üç gün uzaklıktaki bir köye gelin gitti.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "O zaman üç günlük yol, başka bir dünya demekti.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Tam yedi yıl geçti. Anasını babasını bir kez bile göremedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Kocası da ondan soğudu, hor gördü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Evi köyün en yüksek yerindeydi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.6
+  },
+  {
+   "oku": "Oraya çıkar, memleketine doğru bakar, söylerdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Sonunda yatağa düştü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Anasına babasına haber gitti.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.6
+  },
+  {
+   "oku": "Yetiştiklerinde Zeynep son nefesindeydi, dudağında bu türkü vardı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.1
+  },
+  {
+   "oku": "Kına gecesinde ağlayan her gelin, aslında biraz da Zeynep'e ağlar.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ]
+}
