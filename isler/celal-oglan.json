@@ -1,7 +1,7 @@
 {
  "id": "celal-oglan",
  "tur": "hikaye",
- "durum": "test",
+ "durum": "paylasildi",
  "sahne": "celaloglan",
  "hiz": 0.8,
  "turku": 20,
@@ -87,5 +87,7 @@
    "ara": 0.8
   }
  ],
- "paylasim": "Düğününe kavuşamadı, adı türkü oldu. 💔\nİpek Mendil (Celal Oğlan) türküsünün Sivas'ta anlatılan hikâyesi.\nSen bu türküyü kimden dinlemeyi seversin? 👇\nKaynak: Milliyet / İHA\n#sivas #celaloğlan #ipekmendil #türkü #türkühikayeleri #şarkışla #altınyayla #halkmüziği"
+ "paylasim": "Düğün günü beklenirken ağıdı yakıldı… 💔\nNişanlısı Döndü, Celal'in ardından tam 104 kıta söyledi. Hepimizin bildiği \"İpek Mendil\" işte o ağıttan doğdu.\n\nSivas'ın Deliilyas beldesinde anlatılan Celal Oğlan'ın hikâyesi.\nBu türküyü en güzel kim söyler? Yorumlara yaz 👇\n\nKaynak: Milliyet / İHA\n#sivas #celaloğlan #ipekmendil #türkü #türkühikayeleri #şarkışla #altınyayla #halkmüziği",
+ "kontrol": "tamam",
+ "paylasildi": "2026-12-24T01:50"
 }
