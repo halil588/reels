@@ -1,0 +1,114 @@
+{
+ "id": "harmanaca",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "harmanaca",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Oğlu yerine künyesi geldi",
+ "ust": "Türkülerin Hikâyeleri · 12",
+ "alt": "Harmanaca Savuşturdum",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Kaynak: Başkent Üniversitesi tezi, 2019",
+ "cumleler": [
+  {
+   "oku": "Oğlu yerine künyesi geldi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Evin tek oğluydu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Anası ona büyük bir düğün yaptı, bütün köy oynadı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Kına daha solmadan askere çağrıldı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Anası onu harman yerine kadar geçirdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Oğul yürüdü, ana arkasından baktı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Gözden kaybolana kadar oradan ayrılmadı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Günler geçti. Bir gün kapı çalındı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Gelen oğlu değildi, künyesiydi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Bir ananın bütün ömrü, avucunun içine sığdı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Genç gelin bir süre bekledi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Sonra yalnızlığa dayanamadı, başkasıyla evlendi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Evde bir ana, bir de teyze kaldı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "İkisi oturdu, bu ağıdı yaktı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Şarkışla'da yıllar sonra bile çocuklar bu türküyü duyarak büyüdü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Bazı vedalar harman yerinde biter.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ]
+}

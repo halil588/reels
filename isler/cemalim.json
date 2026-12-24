@@ -1,0 +1,108 @@
+{
+ "id": "cemalim",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "cemalim",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Kır atı onu ölüme götürdü",
+ "ust": "Türkülerin Hikâyeleri · 14",
+ "alt": "Cemalım",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Aile anlatımına dayanır",
+ "cumleler": [
+  {
+   "oku": "Kır atı onu ölüme götürdü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Cemal, Ürgüp'ün Karlık köyünden varlıklı bir ailenin oğluydu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Herkes sever, sayardı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Şerife ile evlendi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Küçük bir oğulları oldu, adını Mustafa koydular.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Bir gün Cemal kır atına bindi, Ürgüp'ten köyüne doğru yola çıktı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Yolda pusu kurmuşlardı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Cemal vuruldu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.1
+  },
+  {
+   "oku": "Şerife gencecik yaşta dul kaldı, ağıdını yaktı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Birkaç yıl sonra oğlu Mustafa'yı da kaybetti. Harman zamanı bir at tepmişti.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Şerife sonra yeniden evlendi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Ama bu türkü her çaldığında gözünden yaş aktı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "İkinci kocası da bunu hep anlayışla karşıladı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Şerife doksan yılı aşkın yaşadı, bin dokuz yüz doksan üçte öldü.",
+   "yazi": "Şerife doksan yılı aşkın yaşadı, 1993'te öldü.",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Cemal'i ise hiç unutmadı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ]
+}

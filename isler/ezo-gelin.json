@@ -1,0 +1,108 @@
+{
+ "id": "ezo-gelin",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "ezo_gelin",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Gurbete bir çuval toprakla gitti",
+ "ust": "Türkülerin Hikâyeleri · 13",
+ "alt": "Ezo Gelin",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Kaynak: Metin Özarslan, 2012",
+ "cumleler": [
+  {
+   "oku": "Gurbete bir çuval toprakla gitti.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Asıl adı Zöhre'ydi. Bin dokuz yüz dokuzda Gaziantep'in Uruş köyünde doğdu.",
+   "yazi": "Asıl adı Zöhre'ydi. 1909'da Gaziantep'in Uruş köyünde doğdu.",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Güzelliği dilden dile dolaştı, herkes ona Ezo dedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "İlk evliliği on yedi ay sürdü, baba evine döndü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Yıllar sonra Suriye'deki bir akrabasına gelin gitti.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Bin dokuz yüz otuz altı baharında, akşam karanlığında sınırı geçti.",
+   "yazi": "1936 baharında, akşam karanlığında sınırı geçti.",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Yanında bir çuval memleket toprağı vardı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Sonra sınıra mayın döşendi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Köyü karşıdaydı, ama gidemiyordu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Hasretle yaşadı, vereme yakalandı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Son isteği şuydu: Beni Türkiye'yi gören bir tepeye gömün.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Bin dokuz yüz elli altıda öldü.",
+   "yazi": "1956'da öldü.",
+   "ayet": "",
+   "ara": 1.1
+  },
+  {
+   "oku": "Dediğini yaptılar. Tam kırk üç yıl oradan memleketine baktı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Bin dokuz yüz doksan dokuzda mezarı köyüne taşındı.",
+   "yazi": "1999'da mezarı köyüne taşındı.",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Ezo Gelin, sonunda evine döndü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ]
+}

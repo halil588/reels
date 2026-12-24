@@ -57,13 +57,13 @@
    "ara": 0.7
   },
   {
-   "oku": "İçinde bir miktar para, yanında da bir not vardı.",
+   "oku": "İçinde on para, yanında da bir not vardı.",
    "yazi": "",
    "ayet": "",
    "ara": 0.9
   },
   {
-   "oku": "Veysel şöyle demişti: Bu para sana helal olsun.",
+   "oku": "Notta şöyle diyordu: Bu para sana helal olsun.",
    "yazi": "",
    "ayet": "",
    "ara": 0.6
@@ -72,7 +72,13 @@
    "oku": "Gittiğin yerde sefillik çekme, kendini ezdirme.",
    "yazi": "",
    "ayet": "",
-   "ara": 1.1
+   "ara": 0.7
+  },
+  {
+   "oku": "Ha, bir de unutma: Güzelliğin on para etmez.",
+   "yazi": "Ha, bir de unutma: Güzelliğin on par'etmez.",
+   "ayet": "",
+   "ara": 1.2
   },
   {
    "oku": "Meğer gideceğini biliyormuş. Onu durdurmamış.",
@@ -87,8 +93,8 @@
    "ara": 1
   },
   {
-   "oku": "Halk, Güzelliğin On Para Etmez türküsünü de o geceye bağlar.",
-   "yazi": "Halk, Güzelliğin On Par'etmez türküsünü de o geceye bağlar.",
+   "oku": "Halk, türkünün işte o nottan doğduğunu anlatır.",
+   "yazi": "",
    "ayet": "",
    "ara": 0.7
   },

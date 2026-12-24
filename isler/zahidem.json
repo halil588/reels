@@ -1,0 +1,90 @@
+{
+ "id": "zahidem",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "zahidem",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Ağanın kızını sevdi, söyleyemedi",
+ "ust": "Türkülerin Hikâyeleri · 16",
+ "alt": "Zahidem",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Âşık Arap Mustafa'nın şiiri",
+ "cumleler": [
+  {
+   "oku": "Ağanın kızını sevdi, söyleyemedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Âşık Arap Mustafa, bin dokuz yüz birde Çiçekdağı'nın Orta Hacı Ahmetli köyünde doğdu.",
+   "yazi": "Âşık Arap Mustafa, 1901'de Çiçekdağı'nın Orta Hacı Ahmetli köyünde doğdu.",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Yoksuldu, bir ağanın yanında çalışıyordu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Ağanın bir kızı vardı: Zahide.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Mustafa ona sevdalandı. Ama kime söylesin?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Bir yanda ağa kızı, öte yanda kapıdaki yanaşma.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Sevdasını içine gömdü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Bir gün haberi geldi. Zahide'yi başkasına vermişlerdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Mustafa'nın elinden bir şey gelmedi. Ne kavga etti, ne kaçırdı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Sadece söyledi. İçinde ne biriktiyse şiire döktü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "O sözler köyden köye geçti, bütün Türkiye'nin türküsü oldu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Zahide'ye bir türlü söyleyemediğini, sonunda bütün memleket duydu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ]
+}

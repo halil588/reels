@@ -1,0 +1,102 @@
+{
+ "id": "hekimoglu",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "hekimoglu",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Onu yıllarca aynalı tüfeği korudu",
+ "ust": "Türkülerin Hikâyeleri · 15",
+ "alt": "Hekimoğlu",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Ayrıntılar kaynaktan kaynağa değişir",
+ "cumleler": [
+  {
+   "oku": "Onu yıllarca aynalı tüfeği korudu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Hekimoğlu İbrahim, Fatsa'nın Yassıtaş köyündendi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Bir kıza gönül verdi. Kız, yörenin güçlü beyiyle nişanlıydı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Bey durumu öğrendi, Hekimoğlu'nu evine çağırdı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Konuşma silaha döndü. Beyin yeğeni vuruldu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1
+  },
+  {
+   "oku": "Artık geri dönüş yoktu: Hekimoğlu dağa çıktı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Elinde meşhur aynalı martini vardı.",
+   "yazi": "Elinde meşhur “aynalı martin”i vardı.",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Defalarca sarıldı, her defasında çemberden kurtuldu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Halk onu haksızlığa boyun eğmeyen adam olarak bildi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.7
+  },
+  {
+   "oku": "Zenginden alıp fakire verdiği anlatıldı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Sonunda pusuya düşürüldü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Kimi köyün muhtarı ihbar etti der, kimi çemberi yarıp yaralarından öldü der.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Nasıl öldüğü tartışılır. Ama yüz yıl sonra bile Karadeniz'de adı söylenir.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Onu öldürdüler, türküsünü öldüremediler.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ]
+}
