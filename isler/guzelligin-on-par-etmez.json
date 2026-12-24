@@ -1,7 +1,7 @@
 {
  "id": "guzelligin-on-par-etmez",
  "tur": "hikaye",
- "durum": "turku-bekliyor",
+ "durum": "paylasildi",
  "sahne": "veysel2",
  "hiz": 0.8,
  "turku": 20,
@@ -110,5 +110,8 @@
    "ayet": "",
    "ara": 0.8
   }
- ]
+ ],
+ "kontrol": "tamam",
+ "paylasildi": "2026-12-24T17:11",
+ "instagram_id": "18423643756089890"
 }
