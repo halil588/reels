@@ -577,8 +577,305 @@ class Autumn:
                 a,b,q,o=P[i];y=(b*2100+t*(90+110*q))%2100-60;x=(a*1300+80*math.sin(t*(.7+q)+i)-t*40)%1300-60;f=abs(math.cos(t*(1.4+2*q)+i));k=K[i%4];v=.65+.35*f
                 c.set_source_rgba(k[0]*v,k[1]*v,k[2]*v,1);S=8+13*o;c.save();c.translate(x,y);c.rotate(t*(q-.5)*3+i);c.scale(S,S*(.25+.75*f)*.62);c.move_to(-1.2,0);c.curve_to(-.4,-1.1,.6,-.9,1.3,0);c.curve_to(.6,.9,-.4,1.1,-1.2,0);c.fill();c.restore()
         return over(img,cam(layer(lv),1))
+def disc(c,x,y,r,k0,k1):
+    g=C.RadialGradient(x,y,0,x,y,r);g.add_color_stop_rgba(0,*k0);g.add_color_stop_rgba(1,*k1);c.set_source(g);c.arc(x,y,r,0,7);c.fill()
+DK=hexc('05060b')
+class Cay: # ince belli cay bardaklari, masa
+    def __init__(s,p=0):
+        s.sky=grad([(0,'0c0810'),(.4,'2a1520'),(.62,'5a2a20'),(1,'0e0709')])
+        def bk(c):
+            r=random.Random(2)
+            for i in range(26): x,y,q=r.random()*CW,r.uniform(200,900),r.uniform(25,75);disc(c,x,y,q,(1,.6+.2*r.random(),.3,.22),(1,.6,.3,.10))
+        s.bk=layer(bk)
+        def gl(c,x,y,S,full):
+            c.save();c.translate(x,y);c.scale(S,S)
+            c.set_source_rgba(0,0,0,.45);ell(c,0,8,120,24);c.set_source_rgba(.86,.82,.78,1);ell(c,0,0,112,24);c.set_source_rgba(.62,.2,.16,1);c.set_line_width(4);c.save();c.scale(1,.2);c.arc(0,0,98,0,7);c.restore();c.stroke();c.set_source_rgba(.7,.66,.62,1);ell(c,0,-3,60,12)
+            def p():
+                c.new_path();c.move_to(-46,-14);c.curve_to(-66,-60,-34,-92,-38,-130);c.curve_to(-42,-168,-58,-190,-58,-226);c.line_to(58,-226);c.curve_to(58,-190,42,-168,38,-130);c.curve_to(34,-92,66,-60,46,-14);c.close_path()
+            if full:
+                c.save();p();c.clip();g=C.LinearGradient(-60,0,60,0);g.add_color_stop_rgba(0,*hexc('5a1206'));g.add_color_stop_rgba(.45,*hexc('d9481a'));g.add_color_stop_rgba(1,*hexc('4a0e05'));c.set_source(g);c.rectangle(-80,-196,160,190);c.fill();c.set_source_rgba(1,.62,.3,.8);ell(c,0,-196,54,8);c.restore()
+            p();c.set_source_rgba(1,1,1,.10);c.fill_preserve();c.set_source_rgba(1,.95,.88,.75);c.set_line_width(3);c.stroke();c.set_source_rgba(1,1,1,.5);c.set_line_width(5);c.move_to(-46,-206);c.curve_to(-42,-160,-28,-150,-28,-120);c.stroke();c.set_source_rgba(1,.95,.85,.9);c.set_line_width(4);c.save();c.scale(1,.15);c.arc(0,-226/.15,58,0,7);c.restore();c.stroke();c.restore()
+        def fr(c):
+            g=C.LinearGradient(0,1100,0,1500);g.add_color_stop_rgba(0,*hexc('5e3018'));g.add_color_stop_rgba(.3,*hexc('3a1c0e'));g.add_color_stop_rgba(1,*hexc('0c0604'));c.set_source(g);c.rectangle(0,1100,CW,1100);c.fill()
+            c.set_source_rgba(1,.75,.5,.35);c.rectangle(0,1098,CW,4);c.fill();r=random.Random(4);c.set_line_width(2)
+            for i in range(26):
+                y=1110+r.random()**1.6*500;c.set_source_rgba(0,0,0,.25);c.move_to(0,y);c.curve_to(400,y+r.uniform(-14,14),800,y+r.uniform(-14,14),CW,y+r.uniform(-9,9));c.stroke()
+            gl(c,390,1290,1.55,True);gl(c,850,1215,1.2,False)
+        s.fr=layer(fr)
+    def draw(s,t,u):
+        z=1.02+.12*u;dx=-50+100*u;img=over(cam(s.sky,z),cam(s.bk,1+.02*u,dx*.3));e=env(t);glow(img,540,900,800,(40,90,190),.22+.14*e);img=over(img,cam(s.fr,z,dx*.6))
+        x0=W/2+z*(390-CW/2-dx*.6);y0=H/2+z*(935-CH/2);k=1-.7*u
+        for i in range(34):
+            f=(t*.32+i/34)%1;glow(img,x0+34*math.sin(f*5+i*2.1+t*.5)*(.3+f),y0-430*f,26+70*f,(210,205,200),.12*k*math.sin(math.pi*min(1,f*1.05)),1.6)
+        return img
+class Firtina: # firtinali deniz, kucuk kayik, simsek
+    def __init__(s,p=0):
+        s.sky=grad([(0,'05070d'),(.4,'141c2c'),(.6,'2c3c52'),(1,'05080e')])
+        s.cl=np.clip(noise(1500,1000,[(340,1),(160,.6),(70,.35),(30,.18)])*1.5-.35,0,1).astype(np.float32)*np.linspace(1,0,1000)[:,None].astype(np.float32)**.6
+    def bolt(s,seed,x):
+        def f(c):
+            r=random.Random(seed)
+            def b(x,y,w,n):
+                c.set_line_width(w);c.move_to(x,y)
+                for _ in range(n):
+                    x+=r.uniform(-46,46);y+=r.uniform(30,62);c.line_to(x,y)
+                    if y>990:break
+                c.stroke();return x,y
+            c.set_line_cap(C.LINE_CAP_ROUND);c.set_line_join(C.LINE_JOIN_ROUND);c.set_source_rgba(.92,.95,1,1);b(x,120,7,24);r=random.Random(seed+1);b(x+10,420,3,7);b(x-20,560,3,6)
+        return layer(f)
+    def draw(s,t,u):
+        img=cam(s.sky,1.02);e=env(t);fl=0;a,b=s.ab;n=int((t-a)/2.7);ph=(t-a)-n*2.7-1.0
+        if 0<ph<.55: fl=math.exp(-ph*7)+.6*(ph>.16)*math.exp(-(ph-.16)*9)
+        M=np.float32([[1,0,-(t-a)*12-20],[0,1,0]]);m=cv2.warpAffine(s.cl,M,(W,H))*255
+        img=cv2.add(img,cv2.merge([cv2.convertScaleAbs(m,alpha=k*(.34+.75*fl)) for k in(1,.88,.8)]))
+        if fl>.05:
+            key=('b',n)
+            if key not in _t:_t[key]=s.bolt(n*7+3,250+(n*367)%700)
+            B=cam(_t[key],1.02);g=cv2.resize(cv2.GaussianBlur(cv2.resize(B,None,fx=.25,fy=.25),(0,0),5),(W,H));img=cv2.add(img,cv2.convertScaleAbs(g[:,:,:3],alpha=1.8*fl));img=over(img,B,min(1,fl*1.3))
+        wv=lambda k,x:1060+k*92+(26+15*k)*math.sin(x/(150+26*k)+t*(1.0+.12*k)*(1 if k%2 else -1)+k*1.9)+(9+4*k)*math.sin(x/57+t*1.9+k)
+        cols=['22344a','1b2b40','142234','0d1826','070e18']
+        bx=600+40*math.sin(t*.4);by=wv(1,bx);an=math.atan((wv(1,bx+50)-wv(1,bx-50))/100)*.9
+        def L(c):
+            for k in range(5):
+                if k==2:
+                    c.save();c.translate(bx,by-8);c.rotate(an)
+                    for q,o in((hexc('b8cce4'),-4),(DK,0)):
+                        c.set_source_rgba(*q);c.move_to(-120,-34+o);c.curve_to(-60,-8+o,60,-8+o,120,-40+o);c.curve_to(96,30,60,44,0,44);c.curve_to(-60,44,-96,30,-120,-34+o);c.fill()
+                    def man(c):
+                        poly(c,[(-26,0),(26,0),(32,-60),(18,-104),(-14,-108),(-32,-60)]);ell(c,-6,-128,20,23);ell(c,-4,-135,22,20);limb(c,[(18,-90),(48,-56),(20,-26)],17);limb(c,[(-22,-90),(-46,-52),(-24,-24)],17)
+                    fig(c,man,-6,-14,1,DK,hexc('b8cce4'),(3,-3));c.set_source_rgba(*DK);limb(c,[(34,-30),(96,34)],7);limb(c,[(-34,-28),(-98,36)],7);c.restore()
+                y0=wv(k,0);c.move_to(0,CH)
+                for x in range(0,CW+12,12):c.line_to(x,wv(k,x))
+                c.line_to(CW,CH);c.close_path();g=C.LinearGradient(0,1020+k*92,0,1200+k*92);h=hexc(cols[k]);g.add_color_stop_rgba(0,*[min(1,v*(1.35+1.5*fl)) for v in h[:3]],1);g.add_color_stop_rgba(1,*h);c.set_source(g);c.fill()
+                c.set_source_rgba(.8,.88,1,.28+.4*fl);c.set_line_width(3)
+                for x in range(0,CW+12,12):(c.line_to if x else c.move_to)(x,wv(k,x))
+                c.stroke()
+        img=over(img,cam(layer(L),1.02+.07*u));return rain(img,t,230,.42,-.32)
+class Sokak: # dar sokak, tek lamba, yuruyen adam ve golgesi
+    def __init__(s,warm=0):
+        s.w=warm;s.sky=grad([(0,'0a0810'),(.4,'1c1622'),(.6,'33262a'),(1,'08060a')] if warm else [(0,'05080f'),(.4,'111b2a'),(.6,'20303f'),(1,'05080d')])
+        vx,vy=600,960
+        def bg(c):
+            r=random.Random(12)
+            for sd in(-1,1):
+                xs=[640,430,285,185,115,65]
+                for i in range(5):
+                    x0,x1=vx+sd*xs[i],vx+sd*xs[i+1];h=lambda x:abs(x-vx)*1.45+40+(i*37)%60;f=lambda x:vy+abs(x-vx)*.72
+                    v=.05+.028*i;c.set_source_rgba(v*(1.15 if warm else .8),v,v*(1 if warm else 1.45),1);c.move_to(x0,f(x0));c.line_to(x0,vy-h(x0));c.line_to(x1,vy-h(x0)*.86);c.line_to(x1,f(x1));c.fill()
+                    for a in range(2):
+                        for b in range(3):
+                            q0,q1=.2+a*.42,.42+a*.42;xa,xb=x0+(x1-x0)*q0,x0+(x1-x0)*q1;T=lambda x,q:f(x)-(f(x)-vy+h(x0)*.86)*q;lit=r.random()<.22
+                            c.set_source_rgba(*((1,.72,.36,.85) if lit else (0,0,0,.4)));p=.3+b*.22;c.move_to(xa,T(xa,p));c.line_to(xb,T(xb,p));c.line_to(xb,T(xb,p+.12));c.line_to(xa,T(xa,p+.12));c.fill()
+            g=C.LinearGradient(0,vy,0,1700);g.add_color_stop_rgba(0,*hexc('2b2a33'));g.add_color_stop_rgba(1,*hexc('07070b'));c.set_source(g);c.move_to(vx-65,vy+47);c.line_to(vx+65,vy+47);c.line_to(vx+640,vy+461);c.line_to(1500,CH);c.line_to(-300,CH);c.line_to(vx-640,vy+461);c.fill()
+            c.set_source_rgba(1,1,1,.05);c.set_line_width(2)
+            for i in range(17):
+                y=vy+50+i**2*3.1;w=65+(y-vy-47)*1.39
+                for j in range(-9,10):c.save();c.translate(vx+j*w/9+(i%2)*w/18,y);c.scale(1,.3);c.arc(0,0,w/19,3.3,6.1);c.restore();c.stroke()
+        s.bg=layer(bg)
+        def lamp(c):
+            c.set_source_rgba(*DK);c.rectangle(238,560,13,800);c.fill();c.rectangle(225,1300,39,70);c.fill();limb(c,[(244,566),(300,530),(352,552)],9);c.move_to(326,556);c.line_to(378,556);c.line_to(366,612);c.line_to(338,612);c.fill()
+        s.lamp=layer(lamp)
+    def draw(s,t,u):
+        z=1.03+.07*u;img=over(cam(s.sky,z),cam(s.bg,z));e=env(t);pr=lambda x,y:(W/2+z*(x-CW/2),H/2+z*(y-CH/2));X,Y=pr(352,600);fl=1-.35*(random.Random(int(t*13)).random()<.09)
+        def cone(c):
+            g=C.LinearGradient(0,600,0,1400);g.add_color_stop_rgba(0,1,.8,.45,.42*fl);g.add_color_stop_rgba(1,1,.7,.35,0);c.set_source(g);c.move_to(340,610);c.line_to(364,610);c.line_to(640,1420);c.line_to(60,1420);c.fill();c.save();c.translate(350,1370);c.scale(1,.24);disc(c,0,0,330,(1,.75,.4,.40*fl),(1,.7,.35,0));c.restore()
+        img=over(img,cam(layer(cone),z));glow(img,X,Y,420,(80,150,235),(.34+.1*e)*fl);fog(img,t,860,420,(90,110,150) if s.w else (165,145,120),.28)
+        img=over(img,cam(s.lamp,z));glow(img,X,Y,46,(190,230,255),fl,1)
+        mx=470+190*u;my=1400;ph=t*4.0
+        def w(c): # yandan yuruyen, elleri cepte
+            S=math.sin(ph);Cc=math.cos(ph)
+            for sg,k in((-1,max(0,-Cc)),(1,max(0,Cc))):
+                f=sg*S*44;limb(c,[(0,-168),(f*.5+7,-88-6*k),(f,-9-17*k)],31);limb(c,[(f,-7-17*k),(f+21,-5-14*k)],17)
+            poly(c,[(-34,-150),(32,-150),(37,-230),(34,-300),(10,-326),(-18,-320),(-38,-280),(-40,-215)]);limb(c,[(0,-298),(-13,-228),(17,-180)],27);limb(c,[(3,-318),(9,-340)],26);ell(c,14,-364,25,30,.15);ell(c,7,-374,29,25,.1);ell(c,39,-358,5,4)
+        def L(c):
+            c.save();c.translate(mx,my);c.transform(C.Matrix(1,0,-1.15,.36,0,0) if 0 else C.Matrix(1.05,0,-.95-.5*u,-.42,0,0));c.set_source_rgba(0,0,0,.5);w(c);c.restore()
+            fig(c,w,mx,my+3*abs(math.sin(ph)),1.0,DK,hexc('ffc27a'),(-4,-3))
+        return over(img,cam(layer(L),z))
+class Ayna: # aynada catlayan yansima
+    def __init__(s,p=0):
+        s.sky=grad([(0,'0b0a12'),(.5,'221c30'),(1,'08070c')]);s.cx,s.cy=600,760
+        def refl(c):
+            g=C.LinearGradient(0,330,0,1200)
+            for p,k in((0,'33486a'),(.6,'8aa0b8'),(1,'2a3448')):g.add_color_stop_rgba(p,*hexc(k))
+            c.set_source(g);c.paint();disc(c,600,560,420,(1,.95,.85,.40),(1,1,1,0))
+            def face(c): # onden bust
+                poly(c,[(-190,470),(-176,300),(-120,250),(-44,226),(44,226),(120,250),(176,300),(190,470)]);limb(c,[(0,190),(0,260)],84);ell(c,0,96,82,108);ell(c,0,50,90,78);ell(c,-84,104,12,22);ell(c,84,104,12,22)
+            fig(c,face,600,600,1.0,hexc('0d111c'),hexc('dfe9f5'),(4,-4))
+        s.rf=layer(refl)
+        r=random.Random(31);P0=(560,690);A=sorted(r.uniform(0,6.283) for _ in range(13));s.sh=[]
+        for i in range(13):
+            a,b=A[i],A[(i+1)%13]+(6.283 if i==12 else 0);m=r.uniform(130,260);p=lambda a,R:(P0[0]+R*math.cos(a),P0[1]+R*math.sin(a))
+            s.sh+=[([P0,p(a,m),p(b,m*r.uniform(.8,1.2))],r.uniform(-1,1),r.uniform(-1,1)),([p(a,m),p(a,900),p((a+b)/2,1000),p(b,900),p(b,m)],r.uniform(-1,1),r.uniform(-1,1))]
+        def fr(c):
+            for R,k in((40,'1a120c'),(30,'8a6230'),(18,'d6a85a'),(8,'5a3c1a')):
+                c.save();c.translate(s.cx,s.cy);c.scale(1,1.36);c.arc(0,0,330,0,7);c.restore();c.set_source_rgba(*hexc(k));c.set_line_width(R);c.stroke()
+            fig(c,man_back,600,1720,1.75,DK,hexc('c8d4e8'),(4,-4))
+        s.fr=layer(fr)
+    def draw(s,t,u):
+        z=1.0+.10*u;img=cam(s.sky,z);e=env(t);glow(img,540,680,760,(210,170,150),.18+.10*e);k=sm(u,.30,.36)*(6+30*max(0,u-.33)) ;R=C.ImageSurface.create_for_data(memoryview(bytearray(s.rf.tobytes())),C.FORMAT_ARGB32,CW,CH) if 'R' not in s.__dict__ else s.R;s.R=R
+        def L(c):
+            c.save();c.translate(s.cx,s.cy);c.scale(1,1.36);c.arc(0,0,330,0,7);c.restore();c.clip();b=-2.0*math.sin(t*1.5)
+            if k<.3:c.set_source_surface(R,0,b);c.paint();return
+            c.set_source_rgba(.03,.03,.05,1);c.paint()
+            for pts,a,d in s.sh:
+                c.save();c.translate(a*k,d*k);c.move_to(*pts[0]);[c.line_to(*p) for p in pts[1:]];c.close_path();c.save();c.clip_preserve();c.save();c.translate(560,690);c.rotate(a*.006*k);c.translate(-560,-690);c.set_source_surface(R,d*k*.8,b);c.paint();c.restore();c.set_source_rgba(1,1,1,.05*(1+a));c.paint();c.restore();c.set_source_rgba(1,1,1,.75);c.set_line_width(2);c.stroke();c.restore()
+        img=over(img,cam(layer(L),z));return over(img,cam(s.fr,z*1.02,0,-1.5*math.sin(t*1.5)))
+class Yildiz: # yildiz yagmuru, golde yansima
+    def __init__(s,p=0):
+        s.p=p;s.sky=grad([(0,'040616'),(.3,'0f1440'),(.5,'3b2f78'),(.58,'8a5a98'),(.581,'141238'),(1,'05060f')])
+        def bk(c):
+            stars(c,420,1200,1);r=random.Random(6)
+            for i in range(900):
+                q=r.random();x=q*1500-150+r.gauss(0,60);y=1000-q*900+r.gauss(0,90);c.set_source_rgba(.85,.85,1,r.random()**2*.7);c.arc(x,y,r.uniform(.5,1.9),0,7);c.fill()
+        s.bk=layer(bk)
+        def m(c):
+            c.set_source_rgba(*hexc('1b1840'));c.move_to(0,1220)
+            for x,y in((0,1120),(160,1060),(300,1130),(470,1010),(620,1110),(800,1040),(960,1120),(1100,1060),(1200,1110),(1200,1220)):c.line_to(x,y)
+            c.fill()
+        s.m=layer(m)
+        def fr(c):
+            hill(c,1420,14,13,'070714','030308')
+            if p==1: # anne, baba nur; ortada ogul
+                fig(c,man_back,600,1432,.72,DK,hexc('b8b0f0'),(3,-3))
+            else: fig(c,man_back,600,1432,.72,DK,hexc('b8b0f0'),(3,-3))
+        s.fr=layer(fr)
+        if p==1:
+            s.gh=layer(lambda c:(fig(c,man_back,455,1432,.74,(1,.9,.72,1)),fig(c,anne,745,1432,.72,(1,.9,.72,1))));g=cv2.GaussianBlur(cv2.resize(s.gh,None,fx=.25,fy=.25),(0,0),7);s.gb=cv2.resize(g,(CW,CH))
+    def draw(s,t,u):
+        z=1.02+.07*u;sky=cv2.add(cam(s.sky,z),cam(s.bk,z,0,-20*u)[:,:,:3]);e=env(t);img=sky
+        for i in range(16):
+            a,b,q,o=P[i+20];per=3.2+3*q;f=((t+b*9)%per)/.95
+            if f<1:
+                x=a*1300-60-420*f;y=60+o*620+360*f;br=math.sin(math.pi*f)
+                for j in range(18):glow(img,x+j*9,y-j*7.7,7-j*.3,(255,235,215),br*(1-j/18)*.8,1)
+                glow(img,x,y,26,(255,240,225),br*.8)
+        img=over(img,cam(s.m,z));hy=int(H/2+z*(1220-CH/2));n=min(H-hy,330);rf=cv2.flip(img[hy-n:hy],0);yy=np.arange(n)[:,None];mx=(np.arange(W)[None]+ (2+yy*.03)*np.sin(yy/7.+t*2.2)).astype(np.float32);my=np.repeat(yy,W,1).astype(np.float32);rf=cv2.remap(rf,mx,my,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE);img[hy:hy+n]=cv2.convertScaleAbs(rf,alpha=.62)
+        fog(img,t,1040,260,(190,150,150),.22);glow(img,540,hy-30,700,(200,130,160),.16+.1*e)
+        if s.p==1:
+            a=sm(u,.12,.3);img=cv2.add(img,cam(cv2.convertScaleAbs(s.gb[:,:,:3],alpha=.8*a),z));img=over(img,cam(s.gh,z,0,-2*math.sin(t)),a*.6)
+        return over(img,cam(s.fr,z,0,-1.2*math.sin(t*1.5)))
+def anne(c): # basortulu, uzun elbise
+    poly(c,[(-28,-318),(28,-318),(56,-280),(60,-200),(66,-90),(74,-8),(0,2),(-74,-8),(-66,-90),(-60,-200),(-56,-280)]);limb(c,[(-46,-280),(-62,-215),(-24,-176)],24);limb(c,[(46,-280),(62,-215),(24,-176)],24);ell(c,0,-346,30,36);poly(c,[(-31,-356),(0,-386),(31,-356),(40,-306),(52,-262),(0,-240),(-52,-262),(-40,-306)])
+class Gul: # cam fanusta yaprak doken gul
+    def __init__(s,p=0):
+        s.sky=grad([(0,'08060d'),(.5,'241026'),(1,'09050a')]);s.cx=600
+        def rose(c):
+            c.set_line_cap(C.LINE_CAP_ROUND);c.set_source_rgba(*hexc('1f3a22'));c.set_line_width(13);c.move_to(600,1230);c.curve_to(590,1080,625,980,602,820);c.stroke()
+            for x,y,a,S in((606,930,-.45,1),(606,880,3.55,.9)):
+                c.save();c.translate(x,y);c.rotate(a);c.scale(S,S);c.set_source_rgba(*hexc('2c5230'));c.move_to(0,0);c.curve_to(40,-46,90,-36,122,0);c.curve_to(90,30,40,34,0,0);c.fill();c.set_source_rgba(0,0,0,.3);c.set_line_width(2);c.move_to(0,0);c.line_to(112,0);c.stroke();c.restore()
+            for a,R,w,k in[(i*1.257+.3,52,58,'6e0c18') for i in range(5)]+[(i*1.257+.9,36,48,'971423') for i in range(5)]+[(i*1.571,20,36,'b81f30') for i in range(4)]+[(i*2.09,9,23,'d63a48') for i in range(3)]:
+                x,y=602+R*math.cos(a),770+R*.8*math.sin(a);g=C.RadialGradient(x,y,2,x,y,w);g.add_color_stop_rgba(0,*hexc(k));h=hexc(k);g.add_color_stop_rgba(.8,h[0]*.72,h[1]*.7,h[2]*.7,1);g.add_color_stop_rgba(1,h[0]*.4,h[1]*.4,h[2]*.4,1);c.set_source(g);ell(c,x,y,w,w*.84,a)
+            c.set_source_rgba(.35,.03,.08,.9);c.set_line_width(4);c.move_to(590,772);c.curve_to(592,752,618,756,612,774);c.curve_to(606,790,586,786,582,768);c.stroke()
+        s.rose=layer(rose)
+        def base(c):
+            g=C.LinearGradient(0,1235,0,1500);g.add_color_stop_rgba(0,*hexc('4a2c1c'));g.add_color_stop_rgba(1,*hexc('0c0605'));c.set_source(g);c.rectangle(0,1235,CW,1000);c.fill();c.set_source_rgba(1,.75,.6,.3);c.rectangle(0,1233,CW,4);c.fill();c.set_source_rgba(0,0,0,.4);ell(c,610,1292,150,18)
+            r=random.Random(5)
+            for i in range(8):c.set_source_rgba(*hexc(r.choice(['7a0e1c','971423','5a0a14'])));ell(c,600+r.choice((-1,1))*r.uniform(130,400),1290+r.uniform(-30,60),r.uniform(18,29),r.uniform(7,11),r.uniform(-.5,.5))
+        s.base=layer(base)
+        def dome(c): # vazo
+            def p():c.new_path();c.move_to(546,1290);c.curve_to(500,1220,500,1120,566,1040);c.curve_to(574,1010,566,986,552,968);c.line_to(652,968);c.curve_to(638,986,630,1010,638,1040);c.curve_to(704,1120,704,1220,658,1290);c.close_path()
+            p();c.save();c.clip();c.set_source_rgba(.55,.72,.95,.20);c.rectangle(400,1120,400,200);c.fill();c.set_source_rgba(.8,.9,1,.55);ell(c,602,1120,86,8);c.restore();p();c.set_source_rgba(.75,.85,1,.12);c.fill_preserve();c.set_source_rgba(.85,.92,1,.7);c.set_line_width(4);c.stroke();c.set_source_rgba(1,1,1,.4);c.set_line_width(9);c.set_line_cap(C.LINE_CAP_ROUND);c.move_to(532,1230);c.curve_to(520,1180,532,1130,560,1090);c.stroke()
+        s.dome=layer(dome)
+    def draw(s,t,u):
+        z=1.0+.13*u;img=cam(s.sky,z);e=env(t);glow(img,540,740,720,(120,60,190),.34+.16*e);glow(img,540,1180,520,(70,90,190),.25);img=over(img,cam(s.base,z));img=over(img,cam(s.rose,z,0,0),1)
+        def pt(c):
+            for i in range(9):
+                a,b,q,o=P[i+60];f=(t-s.ab[0]-i*1.35)/3.4
+                if f<0:continue
+                f=min(1,f);x=600+(1 if i%2 else -1)*(150+300*a)*f+34*math.sin(f*8+i)*(1-f);y=800+(480+50*b)*f**1.25;c.save();c.translate(x,y);c.rotate(math.sin(f*6+i)*(1-f)+(a-.5));c.scale(1,(.45+.55*abs(math.cos(f*7+i))) if f<1 else .42);g=C.LinearGradient(-26,0,26,0);g.add_color_stop_rgba(0,*hexc('d63a48'));g.add_color_stop_rgba(1,*hexc('7a0e1c'));c.set_source(g);c.move_to(-26,0);c.curve_to(-18,-25,18,-25,28,-2);c.curve_to(16,21,-16,21,-26,0);c.fill();c.restore()
+        img=over(img,cam(layer(pt),z));img=over(img,cam(s.dome,z))
+        for i in range(60):
+            a,b,q,o=P[i];glow(img,(a*1200+30*math.sin(t*.5+i))%1200-60,(b*1900-t*(12+22*q))%1900,3+5*o,(190,170,255),.35*(.5+.5*math.sin(t*1.5+i)),1.2)
+        return img
+class Ev: # koy evi, cinar, anne ve baba nuru
+    def __init__(s,p=0):
+        s.p=p;s.sky=grad([(0,'070a1c'),(.35,'20224e'),(.55,'70507c'),(.66,'d08a6a'),(1,'0c0a14')])
+        def bk(c):stars(c,220,800,.9);hill(c,1130,60,4,'3a2f58','151226')
+        s.bk=layer(bk)
+        def fr(c):
+            hill(c,1330,18,3,'17142a','06050c');r=random.Random(8)
+            for q,o in((hexc('f0b080'),(-3,-3)),(hexc('100d18'),(0,0))):
+                c.save();c.translate(*o);c.set_source_rgba(*q);c.rectangle(690,1090,370,260);c.fill();c.move_to(650,1100);c.line_to(760,950);c.line_to(1000,950);c.line_to(1105,1100);c.fill();c.rectangle(940,900,46,90);c.fill();c.restore()
+            c.set_source_rgba(*hexc('1c1624'))
+            for y in range(975,1095,20):c.rectangle(700,y,360,2);c.fill()
+            for x in(730,940):
+                g=C.LinearGradient(0,1150,0,1240);g.add_color_stop_rgba(0,*hexc('ffe09a'));g.add_color_stop_rgba(1,*hexc('e8953c'));c.set_source(g);c.rectangle(x,1150,78,90);c.fill();c.set_source_rgba(*hexc('100d18'));c.rectangle(x+36,1150,6,90);c.rectangle(x,1192,78,6);c.fill()
+            c.set_source_rgba(*hexc('2c1c14'));c.rectangle(842,1170,68,180);c.fill()
+            c.set_source_rgba(*hexc('0a0812'));tree(c,190,1360,240,-1.5,70,9,r)
+            for i in range(560):
+                a=r.random()*6.3;q=r.random()**.55;c.set_source_rgba(*r.choice([(.07,.10,.09,.95),(.10,.14,.11,.95),(.05,.07,.08,.95),(.17,.17,.12,.9)]));ell(c,215+q*330*math.cos(a),640+q*300*math.sin(a),r.uniform(14,30),r.uniform(10,20),r.random()*3)
+        s.fr=layer(fr)
+        s.me=layer(lambda c:fig(c,man_back,470,1470,.92,DK,hexc('ffc890'),(4,-3)))
+        s.gh=layer(lambda c:(fig(c,man_back,800,1392,.60,(1,.92,.75,1)),fig(c,anne,905,1392,.58,(1,.92,.75,1))));g=cv2.GaussianBlur(cv2.resize(s.gh,None,fx=.25,fy=.25),(0,0),7);s.gb=cv2.resize(g,(CW,CH))
+    def draw(s,t,u):
+        z=1.02+.10*u;img=over(cam(s.sky,z),cam(s.bk,1+(z-1)*.5));e=env(t);glow(img,620,1080,650,(110,150,255),.28);fog(img,t,960,340,(150,130,170),.3);img=over(img,cam(s.fr,z));pr=lambda x,y:(W/2+z*(x-CW/2),H/2+z*(y-CH/2));off=1-.9*sm(u,.8,.95) if s.p==2 else 1
+        if off<1:
+            def o(c):c.set_source_rgba(.05,.05,.09,1-off);[c.rectangle(x,1148,80,94) for x in(730,940)];c.fill()
+            img=over(img,cam(layer(o),z))
+        for x in(769,979):X,Y=pr(x,1195);glow(img,X,Y,210,(60,140,240),(.42+.12*e)*off)
+        X,Y=pr(963,890)
+        for i in range(20):f=(t*.13+i/20)%1;glow(img,X+60*f+18*math.sin(f*6+i),Y-300*f,14+46*f,(190,170,170),.13*(1-f)*off)
+        a=sm(u,.10,.3)*off;img=cv2.add(img,cam(cv2.convertScaleAbs(s.gb[:,:,:3],alpha=(.8+.3*e)*a),z));img=over(img,cam(s.gh,z,0,-2*math.sin(t)),a*.7)
+        for i in range(26):
+            A,b,q,o=P[i+200];glow(img,A*W+50*math.sin(t*.6+i),1000+b*420+30*math.sin(t*.9+i*2),7,(90,230,240),max(0,math.sin(t*(1+q)+i*3))*.7,1.2)
+        return over(img,cam(s.me,z,0,-1.4*math.sin(t*1.5)))
+class Kulube: # yagmurda telefon kulubesi
+    def __init__(s,p=0):
+        s.p=p;s.sky=grad([(0,'04070f'),(.45,'122238'),(.62,'29425a'),(1,'05080e')])
+        def bk(c):
+            r=random.Random(18);x=0
+            while x<CW:
+                w=r.randint(70,150);h=r.uniform(170,520);c.set_source_rgba(*hexc('0b1523'));c.rectangle(x,1180-h,w+1,h+20);c.fill()
+                for _ in range(int(h/18)):
+                    if r.random()<.4:c.set_source_rgba(1,.78,.45,r.uniform(.2,.6));c.rectangle(x+r.randint(8,w-16),1190-h+r.random()*h*.85,8,11);c.fill()
+                x+=w
+            g=C.LinearGradient(0,1190,0,1700);g.add_color_stop_rgba(0,*hexc('1a2b3e'));g.add_color_stop_rgba(1,*hexc('05080e'));c.set_source(g);c.rectangle(0,1190,CW,1000);c.fill()
+        s.bk=layer(bk)
+        def bx(c):
+            x,y,w,h=640,770,300,610;c.set_source_rgba(1,.86,.6,.42);c.rectangle(x,y+60,w,h-60);c.fill()
+            for q,o in((hexc('ff8a6a'),-3),(hexc('7d1a18'),0)):
+                c.set_source_rgba(*q);c.rectangle(x-22+o,y+o,w+44,62);c.fill();c.rectangle(x-10+o,y-26+o,w+20,28);c.fill()
+            c.set_source_rgba(*hexc('fff0cc'));c.rectangle(x+16,y+12,w-32,34);c.fill();c.set_source_rgba(*hexc('4a0e0c'));c.select_font_face('Cardo',C.FONT_SLANT_NORMAL,C.FONT_WEIGHT_BOLD);c.set_font_size(32);e=c.text_extents('TELEFON');c.move_to(x+w/2-e[2]/2,y+41);c.show_text('TELEFON')
+            c.set_source_rgba(*hexc('8a1f1c'))
+            for a in(x-16,x+w-6):c.rectangle(a,y+60,22,h-40);c.fill()
+            c.rectangle(x-22,y+h-6,w+44,30);c.fill()
+            for a in(x+w/3,x+2*w/3):c.rectangle(a-3,y+60,6,h-60);c.fill()
+            for b in range(1,5):c.rectangle(x,y+60+b*(h-60)/5-3,w,6);c.fill()
+        s.bx=layer(bx)
+        def ph(c): # telefon ve sarkan ahize
+            c.set_source_rgba(*hexc('15181f'));c.rectangle(800,960,92,150);c.fill();c.set_source_rgba(*hexc('8a93a5'))
+            for i in range(9):c.arc(826+(i%3)*20,1030+(i//3)*20,6,0,7);c.fill()
+        s.ph=layer(ph)
+        s.w1=layer(lambda c:fig(c,man_back,330,1470,.95,DK,hexc('ffc27a'),(4,-3)))
+    def draw(s,t,u):
+        z=1.02+.12*u;dx,dy=34*u,26*u;img=over(cam(s.sky,z,dx,dy),cam(s.bk,z,dx,dy));e=env(t);pr=lambda x,y:(W/2+z*(x-CW/2-dx),H/2+z*(y-CH/2-dy));X,Y=pr(790,1060);fl=1-.3*(random.Random(int(t*12)).random()<.08);glow(img,X,Y,600,(70,130,220),(.36+.1*e)*fl);fog(img,t,940,360,(170,150,120),.3)
+        img=over(img,cam(s.ph,z,dx,dy));a=.32*math.sin(t*2.1)
+        def cord(c):
+            c.set_source_rgba(*hexc('15181f'));c.set_line_width(5);x,y=806+190*math.sin(a),990+190*math.cos(a);c.move_to(806,990);c.curve_to(790,1040,x+20,y-90,x,y);c.stroke();c.save();c.translate(x,y);c.rotate(-a+.3);limb(c,[(0,-6),(0,70)],15);ell(c,8,-6,17,13);ell(c,8,72,17,13);c.restore()
+        img=over(img,cam(layer(cord),z,dx,dy));img=over(img,cam(s.bx,z,dx,dy))
+        def ref(c):
+            g=C.LinearGradient(0,1400,0,1720);g.add_color_stop_rgba(0,1,.6,.3,.42*fl);g.add_color_stop_rgba(1,1,.5,.25,0);c.set_source(g)
+            for i in range(16):
+                y=1406+i*19;w=300-i*9;c.rectangle(790-w/2+9*math.sin(t*2+i*1.4),y,w,9);c.fill()
+        img=over(img,cam(layer(ref),z,dx,dy));k=1-sm(u,.55,.85) if s.p==1 else 1
+        img=over(img,cam(s.w1,z,dx+(1-k)*90,dy-1.3*math.sin(t*1.5)),k);return rain(img,t,200,.34)
+class Kul: # kullerinden dogan adam, atesten kanat
+    def __init__(s,p=0):
+        s.sky=grad([(0,'07050a'),(.45,'26101a'),(.66,'6a2216'),(1,'0c0505')])
+        s.fr=layer(lambda c:(hill(c,1400,12,2,'120709','040203'),fig(c,man_back,600,1420,.95,DK,hexc('ffb060'),(0,-5)))[0])
+        s.f=[]
+        for i in range(260):
+            a,b,q,o=P[i];sd=1 if i%2 else -1;r=a;feather=int(b*7);ang=.80-feather*.24;L=(520-feather*30)*r
+            s.f.append((sd*(40+L*math.cos(ang)),-L*math.sin(ang)-90*math.sin(math.pi*r),q,o,r))
+    def draw(s,t,u):
+        z=1.02+.06*u;img=cam(s.sky,z);e=env(t);glow(img,540,1080,760,(20,60,210),.34+.16*e);k=sm(u,.08,.42);fp=1+.05*math.sin(t*2.2);cy=H/2+z*(1150-CH/2)
+        for i,(x,y,q,o,r) in enumerate(s.f):
+            g=max(0,min(1,(k*1.25-r)*4))
+            if g<=0:continue
+            fk=.6+.4*math.sin(t*(5+4*q)+i);X=540+x*fp*z+6*math.sin(t*3+i);Y=cy+(y*fp+14*math.sin(t*2.2)*r)*z-14*((t*(1+q)+o)%1);glow(img,X,Y,30+26*o,(12,62,225),.28*g*fk);glow(img,X,Y,10+9*q,(70,175,255),.75*g*fk,1.1)
+        embers(img,t,110,60,1020,1450,1200,.9);return over(img,cam(s.fr,z,0,-1.3*math.sin(t*1.5)))
 SC=[(a,b,globals()[k],p) for a,b,k,p in K['sc']]
-XF=.35;_i={}
+XF=.35;_i={};_t={}
 def scene(i,t):
     a,b,k,p=SC[i]
     if i not in _i:_i[i]=k() if p is None else k(p);_i[i].ab=(a,b)
@@ -599,7 +896,6 @@ def text(lines,size,yc,font='Crimson Text',it=C.FONT_SLANT_NORMAL,bold=1,col=(1,
     s,c=cv(W,H);c.set_source_rgba(0,0,0,1);f(c);sh=arr(s);sh=cv2.resize(cv2.GaussianBlur(cv2.resize(sh,None,fx=.25,fy=.25),(0,0),3.2),(W,H));sh=cv2.convertScaleAbs(sh,alpha=1.5)
     s,c=cv(W,H);c.set_source_rgba(*col);f(c);tx=arr(s)
     bg=cv2.multiply(sh,cv2.merge([255-tx[:,:,3]]*4),scale=1/255);return cv2.add(bg,tx)
-_t={}
 def T(key,*a,**k):
     if key not in _t:_t[key]=text(*a,**k)
     return _t[key]
