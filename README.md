@@ -8,3 +8,4 @@
 - Üretim: `isler/` değişince GitHub Actions sesi (Cartesia, klon ses) ve videoyu üretir, `videolar` dalına koyar.
 - Paylaşım: zamanlanmış görev 08.00, 12.00 ve 19.00'da saati gelen işi Instagram'a koyar ve dosyaya işler.
 - TikTok: yeni videolar Instagram ile aynı çalışmada orada da paylaşılır (`tiktok` alanı). Eskilerin sırası `diger-platformlar.json` dosyasındadır. YouTube videolarını Halil İbrahim telefondan kendisi yükler; otomatik yükleme yapılmaz.
+- Şarkılar (`tur: "sarki"`): Halil İbrahim'in kendi şarkılarının klipleri, her gün 10.00 ve 14.00. Video `sarkilar` dalında `<id>.mp4` olarak hazır durur, GitHub Actions üretmez.
