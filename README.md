@@ -10,3 +10,4 @@
 - Paylaşım: zamanlanmış görev 08.00, 12.00 ve 19.00'da saati gelen işi Instagram'a koyar ve dosyaya işler.
 - TikTok: yeni videolar Instagram ile aynı çalışmada orada da paylaşılır (`tiktok` alanı). Eskilerin sırası `diger-platformlar.json` dosyasındadır. YouTube videolarını Halil İbrahim telefondan kendisi yükler; otomatik yükleme yapılmaz.
 - Şarkılar (`tur: "sarki"`): Halil İbrahim'in kendi şarkılarının klipleri, her gün 10.00 ve 14.00. Video `sarkilar` dalında `<id>.mp4` olarak hazır durur, GitHub Actions üretmez.
+- Ayet yazımı (Halil İbrahim, 25.12.2026): "95:1" gibi iki noktalı yazım KULLANILMAZ. Videoda, kaynakta ve açıklamada hep "Tîn Suresi, 1. ayet" ya da "Tîn Suresi, 1-8. ayetler" yazılır.

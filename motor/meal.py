@@ -11,7 +11,7 @@ def hazirla(isx,S,sure):
     """yazı katmanlarını çizer"""
     global D,L,foot
     D=sure;st=[a-.25 for a,_ in S[1:]];en=st[1:]+[D-.5];A=isx['ayetler'];assert len(A)==len(st)
-    items=[(-.6,st[0]-.3,BESMELE,isx['baslik'],'',isx.get('altbaslik',''))]+[(a,b-.3,x['arapca'],x['meal'],x.get('aciklama',''),f"{isx['sure']}:{x['no']}") for a,b,x in zip(st,en,A)]
+    items=[(-.6,st[0]-.3,BESMELE,isx['baslik'],'',isx.get('altbaslik',''))]+[(a,b-.3,x['arapca'],x['meal'],x.get('aciklama',''),f"{isx['baslik']}, {x['no']}. ayet") for a,b,x in zip(st,en,A)]
     L=[]
     dec=lambda pg:cv2.imdecode(np.frombuffer(pg.screenshot(omit_background=True),np.uint8),-1).astype(np.float32)
     with sync_playwright() as p:
