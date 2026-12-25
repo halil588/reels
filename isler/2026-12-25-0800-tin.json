@@ -1,7 +1,7 @@
 {
  "id": "2026-12-25-0800-tin",
  "tur": "meal",
- "durum": "onaylandi",
+ "durum": "paylasildi",
  "yayin": "2026-12-25T08:00",
  "sure": 95,
  "baslik": "Tîn Suresi",
@@ -69,5 +69,7 @@
   }
  ],
  "paylasim": "Kendini değersiz hissediyorsan dinle 🌿\nTîn Suresi, 95:1-8\nElmalılı M. Hamdi Yazır mealinden sadeleştirilmiştir\nKendini değersiz hisseden birine gönder.\n#kuran #tinsuresi #meal #ayet #dua",
- "kontrol": "tamam"
+ "kontrol": "tamam",
+ "paylasildi": "2026-12-25T08:00",
+ "instagram_id": "18135256765879056"
 }
