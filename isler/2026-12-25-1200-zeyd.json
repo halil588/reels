@@ -1,7 +1,7 @@
 {
  "id": "2026-12-25-1200-zeyd",
  "tur": "bilgi",
- "durum": "onaylandi",
+ "durum": "paylasildi",
  "yayin": "2026-12-25T12:00",
  "sahne": "zeyd",
  "hiz": 0.9,
@@ -45,5 +45,7 @@
   }
  ],
  "paylasim": "Adı Kur'an'da geçen tek sahabe kim? 🤔\nHz. Ebu Bekir değil, Hz. Ömer de değil. Cevap videoda.\nAhzâb Suresi 33:37\nBilmeyen birine gönder.\n#sahabe #zeydbinharise #kuran #dinibilgiler #islam",
- "kontrol": "tamam"
+ "kontrol": "tamam",
+ "paylasildi": "2026-12-25T12:00",
+ "instagram_id": "18402318307165417"
 }
