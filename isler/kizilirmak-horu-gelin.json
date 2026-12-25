@@ -1,7 +1,7 @@
 {
  "id": "kizilirmak-horu-gelin",
  "tur": "hikaye",
- "durum": "onaylandi",
+ "durum": "paylasildi",
  "sahne": "kizilirmak_horu_gelin",
  "hiz": 0.8,
  "turku": 20,
@@ -108,5 +108,7 @@
  "yayin": "2026-12-25T17:00",
  "paylasim": "Kızılırmak o gün gelini geri vermedi… 💔\nDüğün alayı köprüye girdi, köprü çöktü. Geriye tek bir soru kaldı: Allı gelini ne yaptın?\n\nKızılırmak türküsünün Şarkışla'da anlatılan hikâyesi: Hörü Gelin.\nSizin orada bu türkü nasıl anlatılır? 👇\n\n#kızılırmak #sivas #şarkışla #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
  "kontrol": "tamam",
- "turku_eklendi": true
+ "turku_eklendi": true,
+ "paylasildi": "2026-12-25T17:02",
+ "instagram_id": "18133836949876259"
 }
