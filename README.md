@@ -15,3 +15,4 @@
 - Ayet yazımı (Halil İbrahim, 25.12.2026): "95:1" gibi iki noktalı yazım KULLANILMAZ. Videoda, kaynakta ve açıklamada hep "Tîn Suresi, 1. ayet" ya da "Tîn Suresi, 1-8. ayetler" yazılır.
 - Çizim kuralı (Halil İbrahim, 26.12.2026): Peygamber Efendimiz yalnızca `nur()`, insan şekli yok. Dört halife ve bütün sahabeler insan bedeniyle, yüzü nur çizilir (`sahabi()`). Yeni sahabe videolarında el, kol, ayak ve kıyafet de görünsün. Diğer insanların yüzü normal görünür.
 - Şehitlerimiz serisi: 1 Süleyman Aydın, 2 Memiş Arıbaş (27.12), 3 Yahya Çavuş (28.12; metinleri 26.12'de onaylandı). Halil İbrahim önce eski şehitleri ve ardından Çanakkale serisini istiyor; Ömer Halisdemir daha sonra. Sahneler `motor/sahne/8d_sehit.js`.
+- İmza (Halil İbrahim, 26.12.2026): her videoda üstte "Alsancak Halil İbrahim", ortada soluk "@alsancakhalilibrahim", sonda "Takip et" yazısı bulunur (`9_oynat.js`). Bu tarihten önce üretilenlere sonradan basıldı.
