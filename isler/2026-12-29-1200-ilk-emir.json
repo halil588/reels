@@ -1,8 +1,7 @@
 {
  "id": "2026-12-29-1200-ilk-emir",
  "tur": "bilgi",
- "durum": "onaylandi",
- "yayin": "2026-12-29T12:00",
+ "durum": "beklemede",
  "sahne": "oku",
  "hiz": 0.9,
  "kanca": "İlk gelen ayetler neyi emretti?",
@@ -51,5 +50,6 @@
   }
  ],
  "paylasim": "İlk gelen ayetler neyi emretti? 📖\nTek bir kelimeyle başladı.\nAlak Suresi, 1-5. ayetler\nBilmeyen birine gönder.\n#kuran #oku #alaksuresi #dinibilgiler #islam",
- "kontrol": "tamam"
+ "kontrol": "tamam",
+ "eski_yayin": "2026-12-29T12:00"
 }
