@@ -1,7 +1,7 @@
 {
  "id": "2026-12-26-1200-karinca",
  "tur": "bilgi",
- "durum": "onaylandi",
+ "durum": "paylasildi",
  "yayin": "2026-12-26T12:00",
  "sahne": "karinca",
  "hiz": 0.9,
@@ -51,5 +51,8 @@
   }
  ],
  "paylasim": "Bir karıncanın sözü Kur'an'a girdi. 🐜\nHz. Süleyman onu duydu ve gülümsedi.\nNeml Suresi, 18-19. ayetler\nBilmeyen birine gönder.\n#kuran #hzsüleyman #nemlsuresi #dinibilgiler #islam",
- "kontrol": "tamam"
+ "kontrol": "tamam",
+ "paylasildi": "2026-12-26T12:01",
+ "instagram_id": "18148376902616382",
+ "tiktok": "2026-12-26T12:01"
 }
