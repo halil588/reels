@@ -1,0 +1,109 @@
+{
+ "id": "iki-keklik",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "keklik",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Kekliklerle konuşuyordu, haber geldi",
+ "ust": "Türkülerin Hikâyeleri · 33",
+ "alt": "İki Keklik",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "paylasim": "Kekliklerle konuşuyordu, haber geldi… 🎶\n\nİki Keklik türküsünün hikâyesi. Halk arasında anlatılan rivayettir, ayrıntılar değişebilir.\nBu türküyü ilk kimden dinledin? 👇\n\n#ikikeklik #balıkesir #şehitanası #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
+ "cumleler": [
+  {
+   "oku": "Zeytin toplarken kekliklerle konuşurdu. Bir gün onlara ağıt yaktı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Anlatılana göre Balıkesir'de Şöhret Hanım adında bir kadın yaşardı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Kocası Mehmet Şevki Bey, varlıklı bir adamdı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Her şeyleri vardı. Ama evin neşesi, asker ocağındaydı. Oğulları.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Şöhret Hanım evde duramaz oldu. Zeytin toplamaya giderdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Kayaların arasında keklikler öterdi. O da onlarla konuşurdu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "İnsan özleyince, kuşa bile derdini anlatır.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Günler böyle geçti. Bir yandan zeytin topladı, bir yandan yol gözledi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bir gün yine zeytinlikteydi. Yine keklikler ötüyordu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Haber oraya geldi. Oğlu şehit olmuştu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Sepeti yere bıraktı. Eve gidemedi, kimseye seslenemedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Olduğu yerde ağıda başladı. Derdini yine kekliklere söyledi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bugün bu türkü düğünlerde bile çalınır. Çoğu kişi içindeki acıyı bilmez.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bundan sonra dinlerken, o zeytin ağacının altındaki anayı hatırlayın.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Bütün şehit analarının ellerinden öperiz.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  }
+ ]
+}

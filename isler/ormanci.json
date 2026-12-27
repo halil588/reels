@@ -1,0 +1,97 @@
+{
+ "id": "ormanci",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "ormanci",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Kurşun, en yakın arkadaşına gitti",
+ "ust": "Türkülerin Hikâyeleri · 35",
+ "alt": "Ormancı",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "paylasim": "Kurşun, en yakın arkadaşına gitti… 🎶\n\nOrmancı türküsünün hikâyesi. Halk arasında anlatılan rivayettir, ayrıntılar değişebilir.\nBu türküyü ilk kimden dinledin? 👇\n\n#ormancı #muğla #gevenes #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
+ "cumleler": [
+  {
+   "oku": "Silahı başkasına çekti. Kurşun en yakın arkadaşına gitti.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Yıl bin dokuz yüz kırk altı. Muğla'nın Gevenes köyünde bir temmuz günü.",
+   "yazi": "Yıl 1946. Muğla'nın Gevenes köyünde bir temmuz günü.",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Mustafa ile köyün muhtarı Tevfik, çok yakın arkadaştı. Her akşam kahvede dama oynarlardı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "O gün yine tahtanın başındaydılar. Anlatılana göre kahveye ormancı geldi. İçkiliydi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bir evrak için bekçiyi istedi. Muhtar, bugün veremem, dedi. Seçim sonuçları ilçeye gidecek.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Ormancı masaya yumruğunu indirdi. Taşlar yere saçıldı. Mustafa ona bir tokat attı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Köylüler ayırdı. Ama iş bitmedi. Ormancı bıçağını çekti, Mustafa kolundan yaralandı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Mustafa tabancasına sarıldı. Tevfik araya girmişti. Kavgayı durdurmaya çalışıyordu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Kurşun ona geldi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Onu tahta bir salla, saatlerce uzaktaki hastaneye taşıdılar. Yetişemediler.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Mustafa hapis yattı. Sonra uzun yıllar yaşadı. Ama en yakın arkadaşı artık yoktu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Türküyü bir değirmenci yaktı. Pisili Tahir Usta.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Bir anlık öfke, bir ömürlük pişmanlık.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  }
+ ]
+}

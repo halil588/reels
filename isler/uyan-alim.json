@@ -1,0 +1,103 @@
+{
+ "id": "uyan-alim",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "uyan",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Gelin, damadı uyudu sandı",
+ "ust": "Türkülerin Hikâyeleri · 34",
+ "alt": "Uyan Alim",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "paylasim": "Gelin, damadı uyudu sandı… 🎶\n\nUyan Alim türküsünün hikâyesi. Halk arasında anlatılan rivayettir, ayrıntılar değişebilir.\nBu türküyü ilk kimden dinledin? 👇\n\n#uyanalim #konya #ağıt #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
+ "cumleler": [
+  {
+   "oku": "Damat secdeye vardı ve kalkmadı. Gelin onu uyudu sandı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Anlatılana göre Konya'da bir düğün vardı. Davullar çaldı, sofralar kuruldu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Ali sevdiği kıza kavuşuyordu. Herkes gülüyordu. Bir kişi hariç.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "O kişi de geline sevdalıydı. Kız Ali'yi seçince içine kin düştü. Konukların arasına karıştı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Âdettendir, damadı gerdeğe sokarken sırtına vururlar.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "O kalabalıkta kin tutan adam, elinde gizlediği çiviyle vurdu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Ali bir sızı duydu ama belli etmedi. Bu gece kimsenin neşesi kaçmasın istedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Odaya girdi. Namaza durdu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Secdeye vardı. Bir daha kalkmadı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Gelin bekledi. Yorgundur, dedi. Uyuyakaldı herhalde.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Yavaşça seslendi. Uyan, dedi. Ses yoktu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Eğilip dokununca anladı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Düğün evi, sabaha yas evi olarak uyandı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "O türküdeki uyan sözü, işte o gecenin sözüdür. Bir gelinin, son umuduyla söylediği söz.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  }
+ ]
+}

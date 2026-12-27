@@ -1,0 +1,97 @@
+{
+ "id": "cayda-cira",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "cayda",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Düğün gecesi ay karardı",
+ "ust": "Türkülerin Hikâyeleri · 36",
+ "alt": "Çayda Çıra",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "paylasim": "Düğün gecesi ay karardı… 🎶\n\nÇayda Çıra türküsünün hikâyesi. Halk arasında anlatılan rivayettir, ayrıntılar değişebilir.\nBu türküyü ilk kimden dinledin? 👇\n\n#çaydaçıra #elazığ #harput #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
+ "cumleler": [
+  {
+   "oku": "Düğün gecesi ay karardı. Herkes uğursuzluk sandı. Bir ana hariç.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Anlatılana göre Harput'ta büyük bir düğün vardı. Ay pırıl pırıldı, meydan gündüz gibiydi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Davul çalıyor, halaylar dönüyordu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Birden ışık azaldı. Başlar göğe kalktı. Ay yavaş yavaş kararıyordu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Davul sustu. Yaşlılar fısıldaştı. Bu hayra alamet değil, dediler.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Gelinin yüzü soldu. Konuklar birer birer kalkmaya hazırlandı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "O anda damadın anası ayağa kalktı. Oğlunun en güzel gecesini karanlığa bırakmayacaktı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Evde ne kadar mum varsa toplattı. Tabaklara dikti, yaktı, konukların eline verdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bir mum, on mum, yüz mum.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Ay gökte yoktu ama meydan yıldız dolmuştu. Davul yeniden vurdu. Ellerinde mumlarla oynadılar.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "O gece uğursuzluk değil, bir gelenek doğdu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bu oyunun başka efsaneleri de var. Ama bugün Elazığ'da her düğünde o mumlar yine yanar.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Karanlığa kızacağına bir mum yakan o anaya selam olsun.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  }
+ ]
+}

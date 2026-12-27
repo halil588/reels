@@ -1,0 +1,103 @@
+{
+ "id": "magusa-limani",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "magusa",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Kaç dediler, kaçmadı",
+ "ust": "Türkülerin Hikâyeleri · 32",
+ "alt": "Mağusa Limanı",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "paylasim": "Kaç dediler, kaçmadı… 🎶\n\nMağusa Limanı türküsünün hikâyesi. Halk arasında anlatılan rivayettir, ayrıntılar değişebilir.\nBu türküyü ilk kimden dinledin? 👇\n\n#mağusalimanı #kıbrıs #ağıt #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
+ "cumleler": [
+  {
+   "oku": "Kaç, dediler. Ben burada doğdum, dedi. Nereye gideyim?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Kıbrıs o yıllarda İngiliz idaresindeydi. Mağusa Limanı'nda Ali adında bir hamal çalışırdı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Evliydi, bir çocuğu vardı. Ekmeğini sırtıyla kazanırdı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Anlatılana göre bir akşam meyhanede, İngilizlerin getirdiği askerlerle tartıştı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Söz büyüdü, kavga çıktı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Arkadaşları telaşlandı. Bu iş burada kalmaz, dediler. Git, saklan.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Ali gitmedi. Suçum yok, memleketim burası, dedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Ertesi gün aynı askerler onu buldu. Yanlarında süngüleri vardı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Ali tek başınaydı. Yedi yara aldı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Onu öyle limana bıraktılar. Herkese gözdağı olsun diye.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Karısı haberi duydu, koşarak geldi. Ali son nefesini onun kollarında verdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "O gün limanda gemiler yine yüklendi, yine boşaldı. Ama bir hamal eksikti.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Ada halkı onu unutmadı. Bir ağıt yaktı, dilden dile söyledi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Gözdağı vermek istemişlerdi. Adını ölümsüz yaptılar.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  }
+ ]
+}
