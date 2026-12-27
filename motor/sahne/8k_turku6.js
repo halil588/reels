@@ -19,7 +19,7 @@ Object.assign(KR,{KRG:{...erk('#7a2c24','#c88a34','',{kasket:0,sac:'#1c120c',sir
  OMH:erk('#3c5a7a','#c88a34','#4a4440',{sirma:1,biyik:0,p:.4}),OHC:kiz('#3c7a5a','#c84a5a','#fbeee0'),OHY:kiz('#3c6a54','#8a4a50','#ece6de',{sac:'#c8c0b8',orgu:0,sirma:0}),OAN:kiz('#5a4a5a','#4a3a44','#e8e4de',{orgu:0,sirma:0,sac:'#c8c0b8',ten:['#e4b490','#c08a68']}),
  GGE:kiz('#c8384c','#2c5a7a','#fbf0e0'),GGD:kiz('#c8384c','#2c5a7a','#fbf0e0',{bas:duvak}),GKO:erk('#4a3a34','#6a4a3a','#3c3836',{p:2}),
  REC:erk('#7a3a2c','#e0a63c','',{kasket:0,bas:fes,sac:'#1e140e',p:.6}),ZEY:kiz('#d0683c','#3a4a7a','#fbf0e0'),ZED:kiz('#d0683c','#3a4a7a','#fbf0e0',{bas:duvak}),ISM:erk('#5a2c5a','#e0c04c','',{kasket:0,bas:fes,sirma:1,sac:'#2a1a12',p:2.2}),AGA:{sakal:'#8a7e74',sac:'#7a6e66',kaftan:k2('#5a2c34'),desen:'#c89a3c',ust:k2('#5a2c34'),sirma:1,kusak:'#c89a3c',kasket:0,bas:fes}});
-const gures=(t,u,a,b,x=540,y=1880)=>{const d=.03*Math.sin(t*3);ki(t,u,a,x-165,1.24,'kz',{egil:.2+d,bak:.8,yr:1,sag:[120,40],yl:-1,sol:[90,60],ter:1},y);ki(t,u,b,x+165,1.24,'kz',{egil:-.2+d,bak:-.8,yl:-1,sol:[-120,40],yr:1,sag:[-90,60],ter:1},y)};
+const gures=(t,u,a,b,x=540,y=1880)=>{const d=.03*Math.sin(t*3);ki(t,u,a,x-165,1.24,'kz',{egil:.09+d,bak:.8,yr:1,sag:[120,40],yl:-1,sol:[90,60],ter:1},y);ki(t,u,b,x+165,1.24,'kz',{egil:-.09+d,bak:-.8,yl:-1,sol:[-120,40],yr:1,sag:[-90,60],ter:1},y)};
 const yere=(w,x,y,s)=>(t,u)=>{g.save();g.translate(x,y);g.rotate(-1.35);ki(t,0,w,0,s,'uz',{golge0:1,bak:.3,yl:-1,yr:1,sol:[-80,80],sag:[80,80]},300*s);g.restore()};
 SC.kizir=dizi([
 Sn('kar',(t,u)=>ki(t,u,'KRG',300,1.4,'!mu',{golge0:1,...sazcal(t)},1950),['KZR',780,1.4,'mu',{golge0:1,bak:-.6},1950]),
@@ -29,8 +29,8 @@ Sn('kar',bin('KZR',[60,980],1760,1.1,'#5a3422','se',{egil:.1}),(t,u)=>{for(let i
 Sn('kar',bin('KRG',250,1790,1,'#8c929c','kz',{},0),bin('KZR',830,1790,1,'#5a3422','kz',{},0,-1)),
 Sn('kar',bin('KZR',[420,820],1660,.85,'#5a3422','se',{egil:.1}),bin('KRG',[100,420],1830,1,'#8c929c','uz',{egil:.1,ter:1})),
 (t,u)=>{cam(1.03+.05*u,540,1300);ZM.kar(t);gures(t,u,'KRG','KZR');for(let i=0;i<8;i++){const v=(t*.5+i/8)%1;g.save();g.globalAlpha=.4*(1-v);el(540+(i-4)*70,1880-40*v,30+30*v,14+16*v,'#d8c8a0');g.restore()}},
-Sn('kar',yere('KRG',360,1690,1.1),['KZR',800,1.3,'se',{bak:-.8,egil:-.05},1890]),
-Sn('kar',yere('KRG',350,1700,1.05),['KZR',720,1.4,'se',{bak:-.8,golge0:1},1920],['e1',120,.75,'se',{goz:1.2},1620],['e2',960,.75,'se',{goz:1.2},1620],krd(.2),vg(.5)),
+Sn('kar',yere('KRG',440,1700,1.05),['KZR',850,1.25,'se',{bak:-.8,egil:-.05},1890]),
+Sn('kar',yere('KRG',430,1710,1),['KZR',800,1.35,'se',{bak:-.8,golge0:1},1920],['e1',330,.7,'se',{goz:1.2},1500],['e2',960,.75,'se',{goz:1.2},1620],krd(.2),vg(.5)),
 Sn('kar',(t,u)=>{ki(t,u,'KRG',320,1.28,u>.5?'mu':'uz',{bak:.7,egil:mix(-.35,0,E(.2,.7,u)),yr:1,sag:[110,60]},1900);ki(t,u,'KZR',740,1.32,'mu',{bak:-.7,yl:-1,sol:[-110,60]},1900)},isk(540,1450,300,.4)),
 Sn('oda',(t,u)=>ki(t,u,'KRG',540,1.5,'!mu',{otur:1,...sazcal(t)},1880),nt(700,1200)),
 Sn('oda',(t,u)=>ki(t,u,'KRG',300,1.25,'!mu',{otur:1,...sazcal(t),ac:soyle(t)},1870),['e1',640,1.1,'mu',{otur:1},1830],['iht',880,1.1,'mu',{otur:1},1850],nt(420,1200)),
