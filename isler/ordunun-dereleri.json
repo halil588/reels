@@ -1,0 +1,103 @@
+{
+ "id": "ordunun-dereleri",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "ordu",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Onları ayıran bir dedikoduydu",
+ "ust": "Türkülerin Hikâyeleri · 40",
+ "alt": "Ordu'nun Dereleri",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "paylasim": "Onları ayıran bir dedikoduydu… 🎶\n\nOrdu'nun Dereleri türküsünün hikâyesi. Halk arasında anlatılan rivayettir, ayrıntılar değişebilir.\nBu türküyü ilk kimden dinledin? 👇\n\n#ordunundereleri #ordu #karadeniz #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
+ "cumleler": [
+  {
+   "oku": "Onları ne savaş ayırdı ne ölüm. Bir dedikodu ayırdı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Anlatılana göre Ordu'nun uzak bir köyünde Mehmet ile Hacer yaşardı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Mehmet zengin ailenin oğluydu. Hacer fakir ailenin kızı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Her hafta aynı gün, bir zerdali ağacının dibinde buluşurlardı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Hacer çok güzeldi. Köyün kızları onu kıskandı. Fısıltı başladı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bir söz, iki söz oldu. Söz büyüdü, kulaktan kulağa gitti. Aslı olmayan şeyler söylendi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Mehmet bu sözlerin altında kaldı. Köyünü de sevdiğini de bıraktı, gurbete çıktı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Geride yatağa bağlı yaşlı anası vardı. Bir de Hacer.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Hacer her gün dereye indi. Çamaşır yıkadı, çitlere astı. Bir yandan türküsünü söyledi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Ben demedim, diyordu. O sözler benim değil.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Komşular araya girdi, olmadı. Mehmet'ten haber gelmedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Yıllar geçti. Hacer o derenin başında yaşlandı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Derler ki ölene kadar aynı türküyü söyledi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Bir söz söylemeden önce iki kere düşünün. O söz birinin ömrü olabilir.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  }
+ ]
+}

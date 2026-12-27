@@ -1,0 +1,103 @@
+{
+ "id": "izmirin-kavaklari",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "kavak",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Babasını vuranın peşine düştü",
+ "ust": "Türkülerin Hikâyeleri · 39",
+ "alt": "İzmir'in Kavakları",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "paylasim": "Babasını vuranın peşine düştü… 🎶\n\nİzmir'in Kavakları türküsünün hikâyesi. Halk arasında anlatılan rivayettir, ayrıntılar değişebilir.\nSizce o bir kahraman mıydı? 👇\n\n#izmirinkavakları #çakırcalı #ödemiş #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
+ "cumleler": [
+  {
+   "oku": "Babasını öldürdüler. O da dağa çıktı. Yıllarca kimse indiremedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Adı Çakırcalı Mehmet Efe'ydi. Ödemişliydi. Halk ona Çakıcı da derdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Babası da efeydi. Bir zaptiye çavuşu onu öldürdü. Mehmet büyüdü ama o günü unutmadı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Tüfeğini aldı, dağa çıktı. Babasını vuranı buldu, intikamını aldı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Ama dağa çıkan, bir daha kolay inemez.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Yıllarca peşine asker düştü. Yoksula yardım ettiğini anlattılar. Çok can yaktığını da.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Anlatılana göre bir gün, eski dostu Kamalı'nın karısını yanlışlıkla kaçırdı. Özür diledi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Ama iş namus meselesi olmuştu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "İki dost düşman oldu. Kamalı bir pusuda can verdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bin dokuz yüz on birde Çakırcalı da vuruldu.",
+   "yazi": "1911'de Çakırcalı da vuruldu.",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Kimliği anlaşılmasın diye kızanlarının, onun başını kesip sakladığı söylenir.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Türkünün aslı Ödemiş'in kavakları diye de bilinir.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "İntikamla çıkılan yolun sonu, yine bir ağıt oldu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Sizce o bir kahraman mıydı?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  }
+ ]
+}

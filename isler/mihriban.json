@@ -1,0 +1,97 @@
+{
+ "id": "mihriban",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "mihriban",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Mihriban onun gerçek adı değildi",
+ "ust": "Türkülerin Hikâyeleri · 38",
+ "alt": "Mihriban",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Şairin kendi anlatımına dayanır",
+ "paylasim": "Mihriban onun gerçek adı değildi… 🎶\n\nMihriban türküsünün hikâyesi. Şairin kendi anlatımına dayanır, ayrıntılar değişebilir.\nHerkesin hayatında bir Mihriban vardır. Sizinki kimdi? 👇\n\n#mihriban #abdurrahimkarakoç #musaeroğlu #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
+ "cumleler": [
+  {
+   "oku": "Bütün Türkiye onun adını ezbere bildi. Ama o ad gerçek değildi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Abdurrahim Karakoç, Maraşlı bir şairdi. Gençliğinde birini sevdi. Kavuşamadı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bin dokuz yüz altmışta kalemi eline aldı, onu yazdı. Şiirde ona Mihriban dedi.",
+   "yazi": "1960'ta kalemi eline aldı, onu yazdı. Şiirde ona Mihriban dedi.",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Yıllar sonra Musa Eroğlu bu şiiri besteledi. Türkü dağı taşı dolaştı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Herkes aynı soruyu sordu. Mihriban kim? Yaşıyor mu? Türküyü duydu mu?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Kimi düğünde görmüştü dedi. Kimi mektuplaştılar dedi. Hikâye üstüne hikâye anlatıldı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Karakoç ise yalnız şunu söyledi. Bu sevda gerçekti, ama adı Mihriban değildi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Gerçek adını açıklamak ayıp olur, dedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Ailesi de anlatılan hikâyelerin çoğuna karşı çıktı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "İki bin on ikide hayata gözlerini yumdu. O adı bize hiç söylemedi.",
+   "yazi": "2012'de hayata gözlerini yumdu. O adı bize hiç söylemedi.",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "İstese söylerdi, daha da meşhur olurdu. O, sevdiğini korumayı seçti.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bazı sevdalar kavuşarak değil, susarak yaşar.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Herkesin hayatında bir Mihriban vardır. Sizinki kimdi?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  }
+ ]
+}

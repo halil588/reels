@@ -1,0 +1,103 @@
+{
+ "id": "kiziroglu",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "kizir",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Köroğlu yenildi, yenene türkü yaktı",
+ "ust": "Türkülerin Hikâyeleri · 37",
+ "alt": "Kiziroğlu Mustafa Bey",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "paylasim": "Köroğlu yenildi, yenene türkü yaktı… 🎶\n\nKiziroğlu Mustafa Bey türküsünün hikâyesi. Halk arasında anlatılan rivayettir, ayrıntılar değişebilir.\nBu türküyü ilk kimden dinledin? 👇\n\n#kiziroğlu #köroğlu #kars #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
+ "cumleler": [
+  {
+   "oku": "Köroğlu yenildi. Sonra kendisini yenen adama türkü yaktı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Köroğlu'nun namı dağları aşmıştı. Karşısında duran yoktu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Ama Kars'ın Susuz tarafında bir yiğit daha vardı. Kiziroğlu Mustafa Bey.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "O da mazlumu korur, zalime boyun eğmezdi. Alapaça adında bir atı vardı, rüzgâr gibiydi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bir dağda iki aslan olur mu? Araya söz girdi, laf taşındı. Sonunda karşı karşıya geldiler.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Önce atlar yarıştı. Köroğlu'nun Kırat'ı ilk kez bir ata yetişmekte zorlandı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Sonra yere indiler, güreşe tutuştular. Uzun süre ikisi de yenilmedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "En sonunda Köroğlu'nun sırtı yere geldi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bütün hayatı o anda Mustafa Bey'in elindeydi. Herkes nefesini tuttu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Mustafa Bey elini uzattı. Onu yerden kaldırdı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Köroğlu evine döndü. Sazını eline aldı. Yenildim demekten utanmadı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Rakibinin yiğitliğini övdü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Derler ki o günden sonra dost oldular.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Yenmek yiğitliktir. Yenileni kaldırmak daha büyük yiğitliktir.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  }
+ ]
+}
