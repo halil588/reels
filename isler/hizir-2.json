@@ -1,0 +1,122 @@
+{
+ "id": "hizir-2",
+ "tur": "hikaye",
+ "durum": "onaylandi",
+ "yayin": "2026-12-28T08:00",
+ "sahne": "hizir2",
+ "hiz": 0.8,
+ "kanca": "Kırk gün doldu, Hızır ortada yoktu",
+ "ust": "Hızır ve Padişah · 2. Bölüm",
+ "alt": "",
+ "bitis": [
+  "Üç vezir ne dedi?",
+  "3. bölüm yarın 08.00'de"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "cumleler": [
+  {
+   "oku": "Kırk gün doldu. Hızır ortada yoktu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Rivayete göre fakir adam, çocukları için padişaha Hızır'ı bulacağına söz vermişti.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Evde artık ekmek vardı, aş vardı. Çocukların yüzü gülüyordu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Ama baba her sabah, bir gün daha eksildi, diye uyanıyordu.",
+   "yazi": "Ama baba her sabah, “Bir gün daha eksildi” diye uyanıyordu.",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Kırkıncı sabah erkenden kalktı. Uyuyan çocuklarını tek tek öptü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Karısına, hakkını helal et, dedi. Ve saraya doğru yürüdü.",
+   "yazi": "Karısına, “Hakkını helal et” dedi. Ve saraya doğru yürüdü.",
+   "ayet": "",
+   "ara": 1.5
+  },
+  {
+   "oku": "Padişah tahtında bekliyordu. Üç veziri de yanındaydı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Söyle bakalım, Hızır nerede?",
+   "yazi": "“Söyle bakalım, Hızır nerede?”",
+   "ayet": "",
+   "ara": 1.4
+  },
+  {
+   "oku": "Adam kaçmadı, bahane de aramadı. Başını eğdi ve gerçeği söyledi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Padişahım, ben Hızır'ı bulamam. Baştan beri de biliyordum.",
+   "yazi": "“Padişahım, ben Hızır'ı bulamam. Baştan beri de biliyordum.”",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Çocuklarım açtı. Onlar doysun diye size yalan söyledim.",
+   "yazi": "“Çocuklarım açtı. Onlar doysun diye size yalan söyledim.”",
+   "ayet": "",
+   "ara": 1.5
+  },
+  {
+   "oku": "Salonda çıt çıkmadı. Padişahın yüzü öfkeden karardı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Bir padişahı kandırmanın cezasını hiç düşünmedin mi?",
+   "yazi": "“Bir padişahı kandırmanın cezasını hiç düşünmedin mi?”",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Düşündüm padişahım, dedi adam. Razı oldum da geldim.",
+   "yazi": "“Düşündüm padişahım” dedi adam. “Razı oldum da geldim.”",
+   "ayet": "",
+   "ara": 1.5
+  },
+  {
+   "oku": "Tam o sırada kapının yanında ak sakallı bir ihtiyar belirdi. Onu kimse içeri girerken görmemişti.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Padişah vezirlerine döndü. Söyleyin, bu adama ne ceza verelim?",
+   "yazi": "Padişah vezirlerine döndü. “Söyleyin, bu adama ne ceza verelim?”",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Vezirlerin cevabı, kendi sırlarını ortaya dökecekti.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  }
+ ],
+ "paylasim": "Kırk gün doldu. Hızır ortada yoktu… 💔\nBaba sarayın yolunu tuttu ve gerçeği söyledi.\n\nHızır ve Padişah, 2. bölüm. Halk arasında anlatılan bir rivayet.\nSen padişah olsan affeder miydin? 👇\n3. bölüm yarın sabah. Kaçırmamak için takip et.\n\n#hızır #padişah #kıssa #osmanlı #osmanlıkıssaları #baba #ibretlikhikayeler",
+ "simge": ""
+}
