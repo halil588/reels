@@ -5,10 +5,11 @@
 - `kontrol: "tamam"`: üretilen video izlenip dinlenerek kontrol edildi. Bu yoksa paylaşılmaz.
 - GÜNLÜK PLAN (Halil İbrahim, 27.12.2026; eski saatlerin yerine): günde 5 video. 08.00 Osmanlı hikâyesi, 12.00 türkü hikâyesi, 16.00 asr-ı saadet, 18.00 Çanakkale hikâyesi (ilk metinler onaylanınca başlar), 20.00 şehit hikâyesi (günün son videosu). Şarkı, meal, dini bilgi ve peygamberler serisi paylaşılmaz.
 - HİKÂYE UZUNLUĞU (Halil İbrahim, 27.12.2026): BÜTÜN yeni hikâyeler 3 veya 4 bölüm, her bölüm 110-120 saniye (0,8 hızda yaklaşık 140-150 kelime), art arda günlerde aynı saatte. Merakla başlar, sır son bölüme saklanır. Kaynakta olmayan olay uydurularak uzatılmaz; kaynak yetmezse Halil İbrahim'e söylenir. Bu tarihten önce üretilen videolar olduğu gibi kalır.
+- TAKVİM (Halil İbrahim 27.12.2026'da 7 metni onayladı, "ilk bölümler bugünden başlasın" dedi): Hızır ve Padişah 1. bölüm 27.12 18.00, 2-4. bölümler 28, 29, 30.12 08.00. Neşe Öğretmen 1-3. bölümler 27, 28, 29.12 20.00. Memiş Arıbaş 30.12 20.00, Yahya Çavuş 28.12 18.00 (Çanakkale kuşağı), çamurlu kaftan 31.12 08.00, Sinan ve nargile 01.01 08.00. Metinler: https://claude.ai/artifact/M63LVqtfGyTPLohBghgo1J
 - SIRADAKİ METİNLER (Halil İbrahim'in istediği hikâyeler; eski görev metinlerindeki "kısa metin" ve 08/12/15/17/19/21 saatlerinin yerine bu geçerli). Metinler onayına sunulmadan üretilmez:
-  - 20.00, 29.12'den (bu saat BOŞ, en acil): şehit hikâyeleri, önce eski şehitler; yalnız kaynaklı bilgi.
+  - 20.00, 31.12'den: şehit hikâyeleri, önce eski şehitler; yalnız kaynaklı bilgi.
   - 18.00, 30.12'den: Çanakkale'den hikâyeler serisi, yalnız kaynaklı bilgi.
-  - 08.00, 30.12'den: Hızır'ı görmek isteyen padişah ("aslı aslına, nesli nesline"; 4 bölüm), Somuncu Baba, "Neme lazım be Sultanım", Aziz Mahmud Hüdayi, Osman Gazi'nin rüyası, Tıkandı Baba, Güneşe yazı yazılmaz, Nalıncı Baba, Yavuz'un Sina Çölü'nü geçişi, Yavuz'un vefatı; sonra 15 bölümlük Behlül Dânâ ile Harun Reşid.
+  - 08.00, 02.01'den: Somuncu Baba, "Neme lazım be Sultanım", Aziz Mahmud Hüdayi, Osman Gazi'nin rüyası, Tıkandı Baba, Güneşe yazı yazılmaz, Nalıncı Baba, Yavuz'un Sina Çölü'nü geçişi, Yavuz'un vefatı; sonra 15 bölümlük Behlül Dânâ ile Harun Reşid.
   - 16.00, 30.12'den: Hz. Ömer ve ahde vefa; sonra sahabe hayatları.
   - Türküler yalnız 12.00'de; yeni türküler 10.01.2027'den itibaren.
 - `durum: "beklemede"`: bu plan yüzünden ertelenen hazır videolar (`eski_yayin` eski saati). Halil İbrahim istemeden paylaşılmaz.
