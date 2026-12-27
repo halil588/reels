@@ -1,0 +1,103 @@
+{
+ "id": "kara-tren",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "kara_tren",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Her düdükte bütün istasyon ayağa kalkardı",
+ "ust": "Türkülerin Hikâyeleri · 30",
+ "alt": "Kara Tren",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "paylasim": "Her düdükte bütün istasyon ayağa kalkardı… 🎶\n\nKara Tren türküsünün hikâyesi. Halk arasında anlatılan rivayettir, ayrıntılar değişebilir.\nSizin ailenizden de o trene binip dönmeyen var mı? 👇\n\n#karatren #seferberlik #hasret #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
+ "cumleler": [
+  {
+   "oku": "Trenin düdüğü duyulunca bütün istasyon ayağa kalkardı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Birinci Dünya Savaşı yıllarıydı. Anadolu'nun delikanlıları cepheye trenle gitti.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Geride analar kaldı, gelinler kaldı, çocuklar kaldı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "O zaman telefon yoktu. Cepheden haber de aynı trenle gelirdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bir mektupla ya da bir yaralının ağzından.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Kadınlar istasyona iner, saatlerce raylara bakardı. Tren gecikirdi. Bazen hiç gelmezdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Sonunda uzaktan bir duman görünürdü. Yürekler ağza gelirdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Kapılar açılır, birkaç kişi inerdi. Bir ana oğluna sarılırdı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Yanındaki on ana, boş vagona bakardı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bazısına mektup çıkardı. Bazısına kara haber.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bazısına ise hiçbir şey. En zoru da buydu. Çünkü ağlayamazdın, bekleyemezdin, unutamazdın.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Ertesi gün yine gelirlerdi. Belki bu trendedir derlerdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "O trenin adı bu yüzden kara kaldı. Dumanından değil, getirdiği haberden.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Sizin ailenizden de o trene binip dönmeyen var mı?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  }
+ ]
+}

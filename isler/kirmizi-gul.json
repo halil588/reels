@@ -1,0 +1,103 @@
+{
+ "id": "kirmizi-gul",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "kirmizi_gul",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Her akşam anasına bir demet gül getirirdi",
+ "ust": "Türkülerin Hikâyeleri · 27",
+ "alt": "Kırmızı Gül Demet Demet",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "paylasim": "Her akşam anasına bir demet gül getirirdi… 🎶\n\nKırmızı Gül Demet Demet türküsünün hikâyesi. Halk arasında anlatılan rivayettir, ayrıntılar değişebilir.\nBu türküyü ilk kimden dinledin? 👇\n\n#kırmızıgüldemetdemet #erzurum #anne #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
+ "cumleler": [
+  {
+   "oku": "Her akşam anasına bir demet kırmızı gül getirirdi. Bir akşam gelmedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Anlatılana göre Erzurum'da bir ana, tek oğlu Mehmet'le yaşardı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Kadının dünyada ondan başka kimsesi yoktu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Mehmet bahçede çalışır, akşam eve elinde güllerle dönerdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Anası o gülleri suya koyar, sabaha kadar koklardı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bir gün Mehmet kervana katıldı. Malını Revan'da satacaktı. Bugünkü Erivan'da.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Anası arkasından su döktü. Çabuk dön, dedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Kervan Revan'a vardı. Ama şehirde bir düşman onlardan önce gelmişti: Veba.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Mehmet hastalandı. Kervandakilerin çoğu gibi o da kurtulamadı. Onu orada toprağa verdiler.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Anası her akşam kapıda bekledi. Sonunda kervandan sağ kalanlar döndü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Mehmet aralarında yoktu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Haberi duyunca aklı bu acıyı taşıyamadı. Eline bir demet kırmızı gül aldı, dağlara düştü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Derler ki o günden sonra dağlarda hep aynı türküyü söyledi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Bu türkü bir sevda türküsü sanılır. Oysa bir ananın ağıdıdır.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  }
+ ]
+}

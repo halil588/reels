@@ -1,0 +1,109 @@
+{
+ "id": "sari-gelin",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "sari_gelin",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "İki taraf da bu sevdaya hayır dedi",
+ "ust": "Türkülerin Hikâyeleri · 28",
+ "alt": "Sarı Gelin",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "paylasim": "İki taraf da bu sevdaya hayır dedi… 🎶\n\nSarı Gelin türküsünün hikâyesi. Halk arasında anlatılan rivayettir, ayrıntılar değişebilir.\nSiz bu türküyü ilk kimden dinlediniz? 👇\n\n#sarıgelin #erzurum #çoruh #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
+ "cumleler": [
+  {
+   "oku": "Sevdiği kız başka bir dindendi. İki taraf da hayır dedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Anlatılana göre Erzurumlu bir delikanlı, Çoruh boyunda bir kız gördü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Saçları güneş gibi sarıydı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Kız, Hristiyan bir Kıpçak beyinin kızıydı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Delikanlı eve döndü ama aklı orada kaldı. Ailesine açıldı. Olmaz, dediler.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "O kız bize gelin gelmez.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Beyin kapısına gitti. Bey de kızını vermedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Günler geçti, sevda geçmedi. Sonunda ikisi bir gece kaçtılar.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Ama dağ yolları uzundu. Beyin adamları peşlerine düştü ve onları buldu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Delikanlıyı orada öldürdüler. Sarı Gelin, gelin olamadan yas tuttu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Türkünün başka anlatımları da var. Bu ezgiyi Ermeniler de söyler, Azerbaycanlılar da.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Herkes ona bizim der.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Kimin olduğu hâlâ konuşulur. Ama derdi herkeste aynıdır: Kavuşamamak.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Belki de bu yüzden, hangi dilde söylenirse söylensin insanı aynı yerinden vurur.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Siz bu türküyü ilk kimden dinlediniz?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  }
+ ]
+}

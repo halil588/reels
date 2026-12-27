@@ -1,0 +1,115 @@
+{
+ "id": "drama-koprusu",
+ "tur": "hikaye",
+ "durum": "test",
+ "sahne": "drama",
+ "hiz": 0.8,
+ "turku": 20,
+ "kanca": "Eşkıya yolunu kesti, ona para verdi",
+ "ust": "Türkülerin Hikâyeleri · 26",
+ "alt": "Drama Köprüsü",
+ "bitis": [
+  "Türkülerin Hikâyeleri",
+  "Takip et, devamı gelecek"
+ ],
+ "kaynak": "Halk arasında anlatılan rivayettir",
+ "paylasim": "Eşkıya yolunu kesti, ona para verdi… 🎶\n\nDrama Köprüsü türküsünün hikâyesi. Halk arasında anlatılan rivayettir, ayrıntılar değişebilir.\nSizce Hasan kahraman mıydı, eşkıya mı? 👇\n\n#dramaköprüsü #debrelihasan #rumeli #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
+ "cumleler": [
+  {
+   "oku": "Eşkıya yolunu kesti. Ama parasını almadı, ona para verdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "O eşkıyanın adı Debreli Hasan'dı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bugün Yunanistan'da kalan Drama, o zaman Osmanlı toprağıydı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Rivayete göre Hasan askerdi. Kendisine ağır hakaret eden komutanıyla kavga etti.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Silah patladı, komutan öldü.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Cezasını biliyordu. O gece kaçtı, dağa çıktı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bir gün dağ yolunda fakir bir delikanlıyla karşılaştı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Genç, düğününü yapabilmek için tek danasını satmaya gidiyordu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Hasan kesesini çıkardı, düğün parasını verdi. Danayı satma, dedi. Git, evlen.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Halk onu bunun için sevdi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Anlatılana göre zenginden aldığı parayla bir de köprü yaptırdı, köylü yolda kalmasın diye.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Kendi sevdiğine ise kavuşamadı. Bir kaçağın karısı olmasını istemedi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Sonunu kimse kesin bilmez. Kimi affedildi der, kimi Türkiye'ye göçtü der.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Mezarı da belli değil.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Bir insan öldürdü, bunu türkü bile silemez. Ama yoksula uzattığı el de unutulmadı.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.2
+  },
+  {
+   "oku": "Sizce Hasan kahraman mıydı, eşkıya mı?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  }
+ ]
+}
