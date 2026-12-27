@@ -3,10 +3,11 @@
 - `isler/<yayın>-<ad>.json`: her video için bir iş dosyası (metin, başlık, açıklama, yayın saati, Europe/Berlin).
 - `durum`: `taslak` → `onaylandi` → `paylasildi`. Videosu yalnızca `onaylandi` ve `test` işlerin üretilir.
 - `kontrol: "tamam"`: üretilen video izlenip dinlenerek kontrol edildi. Bu yoksa paylaşılmaz.
-- GÜNLÜK PLAN (Halil İbrahim, 26.12.2026; 27.12.2026'dan itibaren geçerli, eski saatlerin yerine): günde 4 video. 08.00 Osmanlı hikâyesi, 12.00 türkü hikâyesi, 16.00 asr-ı saadet, 20.00 şehit hikâyesi (günün son videosu). Şarkı, meal, dini bilgi ve peygamberler serisi paylaşılmaz.
+- GÜNLÜK PLAN (Halil İbrahim, 27.12.2026; eski saatlerin yerine): günde 5 video. 08.00 Osmanlı hikâyesi, 12.00 türkü hikâyesi, 16.00 asr-ı saadet, 18.00 Çanakkale hikâyesi (ilk metinler onaylanınca başlar), 20.00 şehit hikâyesi (günün son videosu). Şarkı, meal, dini bilgi ve peygamberler serisi paylaşılmaz.
 - HİKÂYE UZUNLUĞU (Halil İbrahim, 27.12.2026): BÜTÜN yeni hikâyeler 3 veya 4 bölüm, her bölüm 110-120 saniye (0,8 hızda yaklaşık 140-150 kelime), art arda günlerde aynı saatte. Merakla başlar, sır son bölüme saklanır. Kaynakta olmayan olay uydurularak uzatılmaz; kaynak yetmezse Halil İbrahim'e söylenir. Bu tarihten önce üretilen videolar olduğu gibi kalır.
 - SIRADAKİ METİNLER (Halil İbrahim'in istediği hikâyeler; eski görev metinlerindeki "kısa metin" ve 08/12/15/17/19/21 saatlerinin yerine bu geçerli). Metinler onayına sunulmadan üretilmez:
-  - 20.00, 29.12'den (bu saat BOŞ, en acil): Çanakkale'den hikâyeler serisi, yalnız kaynaklı bilgi.
+  - 20.00, 29.12'den (bu saat BOŞ, en acil): şehit hikâyeleri, önce eski şehitler; yalnız kaynaklı bilgi.
+  - 18.00, 30.12'den: Çanakkale'den hikâyeler serisi, yalnız kaynaklı bilgi.
   - 08.00, 30.12'den: Hızır'ı görmek isteyen padişah ("aslı aslına, nesli nesline"; 4 bölüm), Somuncu Baba, "Neme lazım be Sultanım", Aziz Mahmud Hüdayi, Osman Gazi'nin rüyası, Tıkandı Baba, Güneşe yazı yazılmaz, Nalıncı Baba, Yavuz'un Sina Çölü'nü geçişi, Yavuz'un vefatı; sonra 15 bölümlük Behlül Dânâ ile Harun Reşid.
   - 16.00, 30.12'den: Hz. Ömer ve ahde vefa; sonra sahabe hayatları.
   - Türküler yalnız 12.00'de; yeni türküler 10.01.2027'den itibaren.
@@ -15,7 +16,7 @@
 - Dolu günler: Osmanlı ve asr-ı saadet 29.12.2026'ya, türküler 09.01.2027'ye kadar.
 - Ses: bütün videolarda "Halil ibrahim Alsancak" klonu, sonic-3.6, hız 0,8, ses düzeyi 1,2. Yeni işlerde `hiz` 0.8 yazılır.
 - Üretim: `isler/` değişince GitHub Actions sesi (Cartesia, klon ses) ve videoyu üretir, `videolar` dalına koyar.
-- Paylaşım: zamanlanmış görev 08.00, 12.00, 16.00 ve 20.00'de saati gelen işi Instagram ve TikTok'a koyar ve dosyaya işler.
+- Paylaşım: zamanlanmış görev 08.00, 12.00, 16.00, 18.00 ve 20.00'de saati gelen işi Instagram ve TikTok'a koyar ve dosyaya işler.
 - TikTok: yeni videolar Instagram ile aynı çalışmada orada da paylaşılır (`tiktok` alanı). Eskilerin sırası `diger-platformlar.json` dosyasındadır. YouTube videolarını Halil İbrahim telefondan kendisi yükler; otomatik yükleme yapılmaz.
 - Şarkılar (`tur: "sarki"`): Halil İbrahim'in kendi şarkılarının klipleri. 27.12.2026'dan itibaren paylaşılmıyor. Video `sarkilar` dalında `<id>.mp4` olarak hazır durur, GitHub Actions üretmez.
 - Ayet yazımı (Halil İbrahim, 25.12.2026): "95:1" gibi iki noktalı yazım KULLANILMAZ. Videoda, kaynakta ve açıklamada hep "Tîn Suresi, 1. ayet" ya da "Tîn Suresi, 1-8. ayetler" yazılır.
