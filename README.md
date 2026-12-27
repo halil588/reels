@@ -4,6 +4,12 @@
 - `durum`: `taslak` → `onaylandi` → `paylasildi`. Videosu yalnızca `onaylandi` ve `test` işlerin üretilir.
 - `kontrol: "tamam"`: üretilen video izlenip dinlenerek kontrol edildi. Bu yoksa paylaşılmaz.
 - GÜNLÜK PLAN (Halil İbrahim, 26.12.2026; 27.12.2026'dan itibaren geçerli, eski saatlerin yerine): günde 4 video. 08.00 Osmanlı hikâyesi, 12.00 türkü hikâyesi, 16.00 asr-ı saadet, 20.00 şehit hikâyesi (günün son videosu). Şarkı, meal, dini bilgi ve peygamberler serisi paylaşılmaz.
+- HİKÂYE UZUNLUĞU (Halil İbrahim, 27.12.2026): yeni hikâyeler yaklaşık 2 dakika (0,8 hızda yaklaşık 150 kelime). Adını verdiği hikâyeler 2 veya 3 bölüm, her bölüm 2 dakika, art arda günlerde aynı saatte. Merakla başlar, sır son bölüme saklanır. Kaynakta olmayan olay uydurularak uzatılmaz. Bu tarihten önce üretilen videolar olduğu gibi kalır.
+- SIRADAKİ METİNLER (Halil İbrahim'in istediği hikâyeler; eski görev metinlerindeki "kısa metin" ve 08/12/15/17/19/21 saatlerinin yerine bu geçerli). Metinler onayına sunulmadan üretilmez:
+  - 20.00, 29.12'den (bu saat BOŞ, en acil): Çanakkale'den hikâyeler serisi, yalnız kaynaklı bilgi.
+  - 08.00, 30.12'den: Somuncu Baba, "Neme lazım be Sultanım", Aziz Mahmud Hüdayi, Osman Gazi'nin rüyası, Tıkandı Baba, Güneşe yazı yazılmaz, Nalıncı Baba, Yavuz'un Sina Çölü'nü geçişi, Yavuz'un vefatı; sonra 15 bölümlük Behlül Dânâ ile Harun Reşid.
+  - 16.00, 30.12'den: Hz. Ömer ve ahde vefa; sonra sahabe hayatları.
+  - Türküler yalnız 12.00'de; yeni türküler 10.01.2027'den itibaren.
 - `durum: "beklemede"`: bu plan yüzünden ertelenen hazır videolar (`eski_yayin` eski saati). Halil İbrahim istemeden paylaşılmaz.
 - Çarko, Halil İbrahim istediği için türküsüz paylaşılır.
 - Dolu günler: Osmanlı ve asr-ı saadet 29.12.2026'ya, türküler 09.01.2027'ye kadar.
