@@ -1,0 +1,26 @@
+name: YouTube yukle
+on:
+  push:
+    branches: [main]
+    paths: ["youtube-sira.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: youtube
+  cancel-in-progress: false
+jobs:
+  yukle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Siradaki videolari yukle
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          git config user.name "reels-otomasyon"; git config user.email "actions@users.noreply.github.com"
+          python3 motor/youtube.py
