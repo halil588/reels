@@ -1,0 +1,63 @@
+{
+ "id": "hadis-01-ofke",
+ "tur": "bilgi",
+ "durum": "test",
+ "sahne": "h_ofke",
+ "hiz": 0.8,
+ "kanca": "Sence en güçlü insan kim?",
+ "ust": "Bir Hadis",
+ "alt": "",
+ "bitis": [
+  "Önce bir sus",
+  "Her gün bir hadis"
+ ],
+ "kaynak": "Buhârî, Edeb 76 · Müslim, Birr 107",
+ "simge": "cami",
+ "cumleler": [
+  {
+   "oku": "Sence en güçlü insan kim? Herkesi yere seren mi?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Peygamber Efendimiz buyurdu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Güçlü kimse, güreşte rakibini yenen değildir.",
+   "yazi": "“Güçlü kimse, güreşte rakibini yenen değildir.",
+   "ayet": "Buhârî, Edeb 76 · Müslim, Birr 107",
+   "ara": 0.7
+  },
+  {
+   "oku": "Asıl güçlü, öfkelendiğinde kendine hâkim olandır.",
+   "yazi": "",
+   "ayet": "Buhârî, Edeb 76 · Müslim, Birr 107",
+   "ara": 1.2
+  },
+  {
+   "oku": "Yani gerçek güç kolda değil, insanın kendini tutabilmesindedir.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Öfkeyle söylenen bir söz, yılların dostluğunu yıkabilir.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Bugün biri seni kızdırırsa, önce bir sus.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ],
+ "yalniz": "youtube",
+ "youtube_baslik": "Sence en güçlü insan kim? 💪 Bir Hadis",
+ "paylasim": "Sence en güçlü insan kim? 💪\nPeygamber Efendimiz (s.a.v.) cevabını verdi.\n\nBuhârî, Edeb 76 · Müslim, Birr 107\nÖfkene hâkim olduğun bir anı yorumlara yaz 👇\n\n#hadis #peygamberefendimiz #öfke #sabır #islam #dinibilgiler"
+}

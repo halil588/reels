@@ -1,0 +1,63 @@
+{
+ "id": "hadis-03-el-ve-dil",
+ "tur": "bilgi",
+ "durum": "test",
+ "sahne": "h_dil",
+ "hiz": 0.8,
+ "kanca": "İyi Müslüman kimdir?",
+ "ust": "Bir Hadis",
+ "alt": "",
+ "bitis": [
+  "Dilin kimseyi incitmesin",
+  "Her gün bir hadis"
+ ],
+ "kaynak": "Buhârî, Îmân 4-5 · Müslim, Îmân 64-65",
+ "simge": "cami",
+ "cumleler": [
+  {
+   "oku": "İyi Müslüman kimdir?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Peygamber Efendimiz buyurdu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Müslüman, dilinden ve elinden Müslümanların zarar görmediği kimsedir.",
+   "yazi": "“Müslüman, dilinden ve elinden Müslümanların zarar görmediği kimsedir.”",
+   "ayet": "Buhârî, Îmân 4-5 · Müslim, Îmân 64-65",
+   "ara": 1.2
+  },
+  {
+   "oku": "Dikkat et, önce dili söyledi.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Çünkü el yarası iyileşir, dil yarası kolay geçmez.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Gıybet, iftira ve kırıcı söz de zarardır.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Yani güzel Müslümanlık, insanların yanında güvende hissetmesidir.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ],
+ "yalniz": "youtube",
+ "youtube_baslik": "İyi Müslüman kimdir? 🤍 Bir Hadis",
+ "paylasim": "İyi Müslüman kimdir? 🤍\nPeygamber Efendimiz (s.a.v.) önce dili söyledi.\n\nBuhârî, Îmân 4-5 · Müslim, Îmân 64-65\nYanında kendini güvende hissettiğin birine gönder.\n\n#hadis #peygamberefendimiz #gıybet #güzelahlak #islam #dinibilgiler"
+}

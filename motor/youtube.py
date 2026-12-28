@@ -108,7 +108,9 @@ def kaydet(sira, mesaj):
 
 def main():
     sira = json.load(open(DOSYA, encoding="utf-8"))
-    bekleyen = [v for v in sira["videolar"] if v["durum"] == "yukle"][:EN_COK]
+    simdi = datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Berlin")).strftime("%Y-%m-%dT%H:%M")
+    # "zaman" varsa (Europe/Berlin) saati gelmeden yüklenmez
+    bekleyen = [v for v in sira["videolar"] if v["durum"] == "yukle" and v.get("zaman", "") <= simdi][:EN_COK]
     if not bekleyen:
         return print("Bekleyen video yok")
     t, kotu = erisim(), 0

@@ -1,0 +1,57 @@
+{
+ "id": "hadis-05-tebessum",
+ "tur": "bilgi",
+ "durum": "test",
+ "sahne": "h_tebessum",
+ "hiz": 0.8,
+ "kanca": "Paran yokken sadaka verebilir misin?",
+ "ust": "Bir Hadis",
+ "alt": "",
+ "bitis": [
+  "Bugün birine gülümse",
+  "Her gün bir hadis"
+ ],
+ "kaynak": "Tirmizî, Birr 36",
+ "simge": "cami",
+ "cumleler": [
+  {
+   "oku": "Cebinde hiç para yokken sadaka verebilir misin?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Evet. Peygamber Efendimiz buyurdu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Kardeşinin yüzüne gülümsemen sadakadır.",
+   "yazi": "“Kardeşinin yüzüne gülümsemen sadakadır.”",
+   "ayet": "Tirmizî, Birr 36",
+   "ara": 1.2
+  },
+  {
+   "oku": "Yani iyilik sadece parayla olmaz.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Bir tebessüm, bir selam, yoldan kaldırdığın bir taş da iyiliktir.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Bugün yüzü asık birini görürsen ona gülümse.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ],
+ "yalniz": "youtube",
+ "youtube_baslik": "Paran yokken sadaka verebilir misin? 🙂 Bir Hadis",
+ "paylasim": "Cebinde hiç para yokken sadaka verebilir misin? 🙂\nEvet, hem de çok kolay.\n\nTirmizî, Birr 36\nYüzünü güldüren birine gönder.\n\n#hadis #peygamberefendimiz #sadaka #tebessüm #islam #dinibilgiler"
+}

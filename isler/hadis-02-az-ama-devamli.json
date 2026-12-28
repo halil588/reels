@@ -1,0 +1,63 @@
+{
+ "id": "hadis-02-az-ama-devamli",
+ "tur": "bilgi",
+ "durum": "test",
+ "sahne": "h_az",
+ "hiz": 0.8,
+ "kanca": "Çok ibadet edemiyorum diye üzülme",
+ "ust": "Bir Hadis",
+ "alt": "",
+ "bitis": [
+  "Az da olsa, her gün",
+  "Her gün bir hadis"
+ ],
+ "kaynak": "Müslim, Müsâfirîn 218",
+ "simge": "cami",
+ "cumleler": [
+  {
+   "oku": "Çok ibadet edemiyorum diye üzülüyor musun?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Peygamber Efendimiz buyurdu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Amellerin Allah'a en sevimlisi, az da olsa devamlı olanıdır.",
+   "yazi": "“Amellerin Allah'a en sevimlisi, az da olsa devamlı olanıdır.”",
+   "ayet": "Müslim, Müsâfirîn 218",
+   "ara": 1.2
+  },
+  {
+   "oku": "Yani bir gün çok yapıp sonra bırakmak değil, azı sürdürmek kıymetlidir.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Her gün bir sayfa Kur'an, her gün küçük bir iyilik.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Damlaya damlaya göl olur.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Sen bugün hangi küçük iyiliğe başlayacaksın?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ],
+ "yalniz": "youtube",
+ "youtube_baslik": "Çok ibadet edemiyorum diye üzülme 💧 Bir Hadis",
+ "paylasim": "Çok ibadet edemiyorum diye üzülüyor musun? 💧\nAllah'a en sevimli amel hangisi, dinle.\n\nMüslim, Müsâfirîn 218\nBugün başlayacağın küçük iyiliği yorumlara yaz 👇\n\n#hadis #peygamberefendimiz #ibadet #iyilik #islam #dinibilgiler"
+}

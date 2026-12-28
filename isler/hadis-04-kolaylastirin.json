@@ -1,0 +1,63 @@
+{
+ "id": "hadis-04-kolaylastirin",
+ "tur": "bilgi",
+ "durum": "test",
+ "sahne": "h_kolay",
+ "hiz": 0.8,
+ "kanca": "Dini anlatırken nasıl konuşuyorsun?",
+ "ust": "Bir Hadis",
+ "alt": "",
+ "bitis": [
+  "Umut ver, yaklaştır",
+  "Her gün bir hadis"
+ ],
+ "kaynak": "Buhârî, İlim 11 · Müslim, Cihâd 6-7",
+ "simge": "cami",
+ "cumleler": [
+  {
+   "oku": "Birine dini anlatırken nasıl konuşuyorsun?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Peygamber Efendimiz buyurdu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Kolaylaştırınız, zorlaştırmayınız.",
+   "yazi": "“Kolaylaştırınız, zorlaştırmayınız.",
+   "ayet": "Buhârî, İlim 11 · Müslim, Cihâd 6-7",
+   "ara": 0.7
+  },
+  {
+   "oku": "Müjdeleyiniz, nefret ettirmeyiniz.",
+   "yazi": "",
+   "ayet": "Buhârî, İlim 11 · Müslim, Cihâd 6-7",
+   "ara": 1.2
+  },
+  {
+   "oku": "Yani insanı korkutup uzaklaştırma, umut ver ve yaklaştır.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Evladına, eşine, komşuna da böyle davran.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Bir güzel söz, bin azardan daha çok kapı açar.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ],
+ "yalniz": "youtube",
+ "youtube_baslik": "Dini anlatırken nasıl konuşuyorsun? 🌿 Bir Hadis",
+ "paylasim": "Dini anlatırken nasıl konuşuyorsun? 🌿\nKolaylaştırınız, zorlaştırmayınız.\n\nBuhârî, İlim 11 · Müslim, Cihâd 6-7\nSana dini sevdiren kim oldu? Yorumlara yaz 👇\n\n#hadis #peygamberefendimiz #kolaylık #merhamet #islam #dinibilgiler"
+}
