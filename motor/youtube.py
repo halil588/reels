@@ -3,7 +3,7 @@
 Anahtarlar GitHub secret olarak gelir; hiçbir zaman ekrana yazılmaz.
 Her yüklemeden sonra dosya hemen kaydedilir, böylece aynı video iki kez çıkmaz.
 """
-import datetime, json, os, subprocess, sys, tempfile, time, zoneinfo
+import datetime, json, os, re, subprocess, sys, tempfile, time, zoneinfo
 import urllib.error, urllib.parse, urllib.request
 
 DOSYA = "youtube-sira.json"
@@ -39,10 +39,25 @@ def hata_nedeni(e):
     return str(h), d.get("error_description", "")
 
 
+def yenileme():
+    """Refresh token'ı ayıklar; değeri değil, yalnızca biçimini bildirir."""
+    v = os.environ.get("YT_REFRESH_TOKEN", "").strip()
+    if not v:
+        sys.exit("YT_REFRESH_TOKEN secret bulunamadı")
+    m = re.search(r"1//[A-Za-z0-9_-]+", v)
+    tur = ("access token" if v.startswith("ya29") else "tek kullanımlık kod" if v.startswith("4/")
+           else "istemci gizli kodu" if v.startswith("GOCSPX") else "refresh token" if m else "tanınmayan yazı")
+    print(f"YT_REFRESH_TOKEN biçimi: {tur}, uzunluk {len(v)}, ayıklanan {len(m[0]) if m else 0}, "
+          f"boşluk {'var' if re.search(chr(92) + 's', v) else 'yok'}, 1// ile başlıyor: {v.startswith('1//')}")
+    v = m[0] if m else v
+    print(f"::add-mask::{v}")
+    return v
+
+
 def erisim():
     veri = urllib.parse.urlencode({
         "client_id": gizli("YT_CLIENT_ID"), "client_secret": gizli("YT_CLIENT_SECRET"),
-        "refresh_token": gizli("YT_REFRESH_TOKEN"), "grant_type": "refresh_token"}).encode()
+        "refresh_token": yenileme(), "grant_type": "refresh_token"}).encode()
     try:
         t = json.load(istek("https://oauth2.googleapis.com/token", veri))["access_token"]
     except urllib.error.HTTPError as e:
