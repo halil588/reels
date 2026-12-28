@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths: ["youtube-sira.json"]
   workflow_dispatch:
+  schedule:
+    - cron: "2,12,22,32,42,52 5-22 * * *"  # UTC; saati gelen videoyu yükler
 permissions:
   contents: write
 concurrency:

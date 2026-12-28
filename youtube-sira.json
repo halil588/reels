@@ -1,5 +1,5 @@
 {
- "aciklama": "YouTube sırası. durum: bekliyor (yüklenmez) -> yukle -> yuklendi. Dosya değişince GitHub Actions 'yukle' olanları yükler.",
+ "aciklama": "YouTube sırası. durum: bekliyor (yüklenmez) -> yukle -> yuklendi. zaman (Europe/Berlin) gelince GitHub Actions 'yukle' olanı yükler.",
  "videolar": [
   {
    "id": "2026-12-25-2100-kandil",
@@ -95,6 +95,134 @@
    "video_url": "https://raw.githubusercontent.com/halil588/reels/sarkilar/2026-12-26-1400-acimasizsin-zaman.mp4",
    "baslik": "Acımasızsın Zaman ⏳ Halil İbrahim Alsancak",
    "aciklama": "Zaman, hiç mi yorulmadın, hiç mi utanmadın? ⏳\nZamanın elinden aldığı herkes için…\n\nAcımasızsın Zaman · Halil İbrahim Alsancak\nZaman senden en çok kimi aldı? 👇\n\n#acımasızsınzaman #halilibrahimalsancak #arabesk #damar #hasret #şarkı\n\nBu video yapay zekâ ile hazırlanmıştır."
+  },
+  {
+   "id": "2026-12-26-0800-ihlas",
+   "durum": "yukle",
+   "zaman": "2026-12-29T08:00",
+   "video_url": "https://raw.githubusercontent.com/halil588/reels/videolar/2026-12-26-0800-ihlas.mp4",
+   "baslik": "Allah'ı anlatan dört kısa ayet ☝️ İhlâs Suresi",
+   "aciklama": "Allah'ı anlatan dört kısa ayet ☝️\nİhlâs Suresi, 1-4. ayetler\nElmalılı M. Hamdi Yazır mealinden sadeleştirilmiştir\nKaydet, her gün bir kez dinle.\n\n#kuran #ihlassuresi #meal #ayet #dua\n\nBu video yapay zekâ ile hazırlanmıştır."
+  },
+  {
+   "id": "2026-12-27-0800-felak",
+   "durum": "yukle",
+   "zaman": "2026-12-30T08:00",
+   "video_url": "https://raw.githubusercontent.com/halil588/reels/videolar/2026-12-27-0800-felak.mp4",
+   "baslik": "Kötülükten korktuğunda bunu dinle 🌅 Felak Suresi",
+   "aciklama": "Kötülükten korktuğunda bunu dinle 🌅\nFelak Suresi, 1-5. ayetler\nElmalılı M. Hamdi Yazır mealinden sadeleştirilmiştir\nKorunmasını istediğin birine gönder.\n\n#kuran #felaksuresi #meal #ayet #dua\n\nBu video yapay zekâ ile hazırlanmıştır."
+  },
+  {
+   "id": "2026-12-28-0800-nas",
+   "durum": "yukle",
+   "zaman": "2026-12-31T08:00",
+   "video_url": "https://raw.githubusercontent.com/halil588/reels/videolar/2026-12-28-0800-nas.mp4",
+   "baslik": "İçindeki o kötü ses susmuyorsa 🤲 Nâs Suresi",
+   "aciklama": "İçindeki o kötü ses susmuyorsa 🤲\nNâs Suresi, 1-6. ayetler\nElmalılı M. Hamdi Yazır mealinden sadeleştirilmiştir\nBuna ihtiyacı olan birine gönder.\n\n#kuran #nassuresi #meal #ayet #dua\n\nBu video yapay zekâ ile hazırlanmıştır."
+  },
+  {
+   "id": "2026-12-29-0800-kevser",
+   "durum": "yukle",
+   "zaman": "2027-01-01T08:00",
+   "video_url": "https://raw.githubusercontent.com/halil588/reels/videolar/2026-12-29-0800-kevser.mp4",
+   "baslik": "Kur'an'ın en kısa suresi 💧 Kevser Suresi",
+   "aciklama": "Kur'an'ın en kısa suresi 💧\nKevser Suresi, 1-3. ayetler\nElmalılı M. Hamdi Yazır mealinden sadeleştirilmiştir\nBu kısa sureyi bilmeyen birine gönder.\n\n#kuran #kevsersuresi #meal #ayet #dua\n\nBu video yapay zekâ ile hazırlanmıştır."
+  },
+  {
+   "id": "2026-12-27-1900-musa-1",
+   "durum": "yukle",
+   "zaman": "2026-12-29T15:00",
+   "video_url": "https://raw.githubusercontent.com/halil588/reels/videolar/2026-12-27-1900-musa-1.mp4",
+   "baslik": "Bebeğini nehre bırakan anne 💔 Hz. Musa 1. Bölüm",
+   "aciklama": "Bir anne bebeğini neden nehre bırakır? 💔\nHz. Musa, 1. Bölüm: Bebeğini nehre bırakan anne\nKasas Suresi, 4-8. ayetler\n2. bölüm yarın. Kaçırmamak için takip et.\n\n#hzmusa #dinihikayeler #kuran #islam #anne\n\nBu video yapay zekâ ile hazırlanmıştır."
+  },
+  {
+   "id": "2026-12-28-1900-musa-2",
+   "durum": "yukle",
+   "zaman": "2026-12-30T15:00",
+   "video_url": "https://raw.githubusercontent.com/halil588/reels/videolar/2026-12-28-1900-musa-2.mp4",
+   "baslik": "Düşmanının sarayında büyüyen çocuk 👑 Hz. Musa 2. Bölüm",
+   "aciklama": "Onu öldürmek isteyen adamın sarayında büyüdü. 👑\nHz. Musa, 2. Bölüm: Düşmanının sarayında büyüyen çocuk\nKasas Suresi, 9-13. ayetler\n3. bölüm yarın. Kaçırmamak için takip et.\n\n#hzmusa #dinihikayeler #kuran #islam #firavun\n\nBu video yapay zekâ ile hazırlanmıştır."
+  },
+  {
+   "id": "2026-12-29-1900-musa-3",
+   "durum": "yukle",
+   "zaman": "2026-12-31T15:00",
+   "video_url": "https://raw.githubusercontent.com/halil588/reels/videolar/2026-12-29-1900-musa-3.mp4",
+   "baslik": "Vadideki ateş 🔥 Hz. Musa 3. Bölüm",
+   "aciklama": "Uzakta bir ateş gördü. Yanına varınca her şey değişti. 🔥\nHz. Musa, 3. Bölüm: Vadideki ateş\nTâhâ Suresi, 10-24. ayetler\nDevamı için takipte kal.\n\n#hzmusa #dinihikayeler #kuran #islam #mucize\n\nBu video yapay zekâ ile hazırlanmıştır."
+  },
+  {
+   "id": "2026-12-29-2100-musab",
+   "durum": "yukle",
+   "zaman": "2026-12-29T18:00",
+   "video_url": "https://raw.githubusercontent.com/halil588/reels/videolar/2026-12-29-2100-musab.mp4",
+   "baslik": "Kefeni yetmeyen şehit 🤍 Mus'ab bin Umeyr (r.a.)",
+   "aciklama": "Mekke'nin en zengin gençlerindendi, kefeni bile yetmedi… 🤍\nMus'ab bin Umeyr (r.a.)\n\nBuhârî, Müslim · TDV İslâm Ansiklopedisi\nBir Fatiha okur musun?\n\n#musabbinumeyr #uhud #sahabe #şehit #asrısaadet #dinihikayeler\n\nBu video yapay zekâ ile hazırlanmıştır."
+  },
+  {
+   "id": "2026-12-27-2000-memis-aribas",
+   "durum": "yukle",
+   "zaman": "2026-12-29T20:00",
+   "video_url": "https://raw.githubusercontent.com/halil588/reels/videolar/2026-12-27-2000-memis-aribas.mp4",
+   "baslik": "Annesinin son isteği, onu şehitliğe götürdü 🇹🇷 Şehit Memiş Arıbaş",
+   "aciklama": "Annesinin son isteği, onu şehitliğe götürdü. 🇹🇷\nAksaraylı Astsubay Memiş Arıbaş, 15 Ağustos 1984 gecesi Hakkâri'nin Şemdinli ilçesinde ağır yaralandı, beş gün sonra şehit düştü.\n\nRuhu şad olsun. Bir Fatiha okur musun? 🤲\n\nKaynak: Haberler.com, Vatan · Çizimler temsilîdir\n\n#şehit #memişarıbaş #aksaray #şemdinli #hakkari #şehitlerölmez #vatan #türkiye\n\nBu video yapay zekâ ile hazırlanmıştır."
+  },
+  {
+   "id": "2026-12-28-1500-camurlu-kaftan",
+   "durum": "yukle",
+   "zaman": "2026-12-29T22:00",
+   "video_url": "https://raw.githubusercontent.com/halil588/reels/videolar/2026-12-28-1500-camurlu-kaftan.mp4",
+   "baslik": "Çamurlu kaftanı mezarına istedi 🐎 Yavuz Sultan Selim",
+   "aciklama": "Kaftanına çamur sıçradı, kızmadı… 🐎\n“Ölünce bunu sandukamın üstüne örtün” dedi.\n\nYavuz Sultan Selim ile İbn Kemal hakkında anlatılan bir rivayet.\nSana çok şey öğreten hocanın adını yorumlara yaz 👇\n\n#yavuzsultanselim #ibnkemal #ilim #osmanlı #osmanlıkıssaları #kıssa\n\nBu video yapay zekâ ile hazırlanmıştır."
+  },
+  {
+   "id": "2026-12-29-1500-sinan-nargile",
+   "durum": "yukle",
+   "zaman": "2026-12-30T22:00",
+   "video_url": "https://raw.githubusercontent.com/halil588/reels/videolar/2026-12-29-1500-sinan-nargile.mp4",
+   "baslik": "Mimar Sinan camide nargile mi içti? 🤔 Süleymaniye rivayeti",
+   "aciklama": "Mimar Sinan camide nargile mi içti? 🤔\nKanuni öfkeyle geldi, gerçeği görünce sustu.\n\nSüleymaniye Camii hakkında halk arasında anlatılan, belgesi olmayan bir rivayet.\nSüleymaniye'de namaz kıldın mı? Yorumlara yaz 👇\n\n#mimarsinan #süleymaniye #kanunisultansüleyman #osmanlı #osmanlıkıssaları #istanbul\n\nBu video yapay zekâ ile hazırlanmıştır."
+  },
+  {
+   "id": "hadis-01-ofke",
+   "durum": "bekliyor",
+   "zaman": "2026-12-29T11:00",
+   "video_url": "https://raw.githubusercontent.com/halil588/reels/videolar/hadis-01-ofke.mp4",
+   "baslik": "Sence en güçlü insan kim? 💪 Bir Hadis",
+   "aciklama": "Sence en güçlü insan kim? 💪\nPeygamber Efendimiz (s.a.v.) cevabını verdi.\n\nBuhârî, Edeb 76 · Müslim, Birr 107\nÖfkene hâkim olduğun bir anı yorumlara yaz 👇\n\n#hadis #peygamberefendimiz #öfke #sabır #islam #dinibilgiler\n\nBu video yapay zekâ ile hazırlanmıştır."
+  },
+  {
+   "id": "hadis-02-az-ama-devamli",
+   "durum": "bekliyor",
+   "zaman": "2026-12-30T11:00",
+   "video_url": "https://raw.githubusercontent.com/halil588/reels/videolar/hadis-02-az-ama-devamli.mp4",
+   "baslik": "Çok ibadet edemiyorum diye üzülme 💧 Bir Hadis",
+   "aciklama": "Çok ibadet edemiyorum diye üzülüyor musun? 💧\nAllah'a en sevimli amel hangisi, dinle.\n\nMüslim, Müsâfirîn 218\nBugün başlayacağın küçük iyiliği yorumlara yaz 👇\n\n#hadis #peygamberefendimiz #ibadet #iyilik #islam #dinibilgiler\n\nBu video yapay zekâ ile hazırlanmıştır."
+  },
+  {
+   "id": "hadis-03-el-ve-dil",
+   "durum": "bekliyor",
+   "zaman": "2026-12-31T11:00",
+   "video_url": "https://raw.githubusercontent.com/halil588/reels/videolar/hadis-03-el-ve-dil.mp4",
+   "baslik": "İyi Müslüman kimdir? 🤍 Bir Hadis",
+   "aciklama": "İyi Müslüman kimdir? 🤍\nPeygamber Efendimiz (s.a.v.) önce dili söyledi.\n\nBuhârî, Îmân 4-5 · Müslim, Îmân 64-65\nYanında kendini güvende hissettiğin birine gönder.\n\n#hadis #peygamberefendimiz #gıybet #güzelahlak #islam #dinibilgiler\n\nBu video yapay zekâ ile hazırlanmıştır."
+  },
+  {
+   "id": "hadis-04-kolaylastirin",
+   "durum": "bekliyor",
+   "zaman": "2027-01-01T11:00",
+   "video_url": "https://raw.githubusercontent.com/halil588/reels/videolar/hadis-04-kolaylastirin.mp4",
+   "baslik": "Dini anlatırken nasıl konuşuyorsun? 🌿 Bir Hadis",
+   "aciklama": "Dini anlatırken nasıl konuşuyorsun? 🌿\nKolaylaştırınız, zorlaştırmayınız.\n\nBuhârî, İlim 11 · Müslim, Cihâd 6-7\nSana dini sevdiren kim oldu? Yorumlara yaz 👇\n\n#hadis #peygamberefendimiz #kolaylık #merhamet #islam #dinibilgiler\n\nBu video yapay zekâ ile hazırlanmıştır."
+  },
+  {
+   "id": "hadis-05-tebessum",
+   "durum": "bekliyor",
+   "zaman": "2027-01-02T11:00",
+   "video_url": "https://raw.githubusercontent.com/halil588/reels/videolar/hadis-05-tebessum.mp4",
+   "baslik": "Paran yokken sadaka verebilir misin? 🙂 Bir Hadis",
+   "aciklama": "Cebinde hiç para yokken sadaka verebilir misin? 🙂\nEvet, hem de çok kolay.\n\nTirmizî, Birr 36\nYüzünü güldüren birine gönder.\n\n#hadis #peygamberefendimiz #sadaka #tebessüm #islam #dinibilgiler\n\nBu video yapay zekâ ile hazırlanmıştır."
   }
  ]
 }
