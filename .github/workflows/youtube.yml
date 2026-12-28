@@ -2,7 +2,7 @@ name: YouTube yukle
 on:
   push:
     branches: [main]
-    paths: ["youtube-sira.json", "motor/youtube.py"]
+    paths: ["youtube-sira.json"]
   workflow_dispatch:
 permissions:
   contents: write
