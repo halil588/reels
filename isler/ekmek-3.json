@@ -1,7 +1,8 @@
 {
  "id": "ekmek-3",
  "tur": "hikaye",
- "durum": "test",
+ "durum": "onaylandi",
+ "yayin": "2026-12-31T18:00",
  "sahne": "ekmek3",
  "hiz": 0.8,
  "kanca": "Ölümden döndü, yine yalan söyledi",
@@ -123,5 +124,6 @@
   }
  ],
  "paylasim": "Ölümden döndü, yine “iki” dedi. Ama altını görünce… 💰\n\nÜç Ekmek, 3. bölüm. Kıssa kitaplarında anlatılan bir rivayet.\nİnsana doğruyu ne söyletir? Yorumlara yaz 👇\n\n#hzisa #kıssa #dinihikayeler #ibretlikhikayeler #altın",
- "simge": ""
+ "simge": "",
+ "kontrol": "tamam"
 }

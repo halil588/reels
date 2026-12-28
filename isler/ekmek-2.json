@@ -1,7 +1,8 @@
 {
  "id": "ekmek-2",
  "tur": "hikaye",
- "durum": "test",
+ "durum": "onaylandi",
+ "yayin": "2026-12-30T18:00",
  "sahne": "ekmek2",
  "hiz": 0.8,
  "kanca": "Çaldığı asa onu ölüme götürdü",
@@ -123,5 +124,6 @@
   }
  ],
  "paylasim": "Asayı çaldı, sonunu hazırladı… 😱\nValinin hasta kızına “Ben iyileştiririm” dedi. Ama keramet asada değildi.\n\nÜç Ekmek, 2. bölüm. Kıssa kitaplarında anlatılan bir rivayet.\nSence onu kim kurtaracak? 👇\n\n#hzisa #kıssa #dinihikayeler #ibretlikhikayeler #sabır",
- "simge": ""
+ "simge": "",
+ "kontrol": "tamam"
 }

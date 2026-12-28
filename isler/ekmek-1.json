@@ -1,7 +1,8 @@
 {
  "id": "ekmek-1",
  "tur": "hikaye",
- "durum": "test",
+ "durum": "onaylandi",
+ "yayin": "2026-12-29T18:00",
  "sahne": "ekmek1",
  "hiz": 0.8,
  "kanca": "Bir ekmek için yalan, bir cana mal olur mu?",
@@ -123,5 +124,6 @@
   }
  ],
  "paylasim": "Üç ekmeği vardı, “iki” dedi… 🍞\nBir ekmek için söylenen yalan, bir insanın canına mal olur mu?\n\nÜç Ekmek, 1. bölüm. Kıssa kitaplarında anlatılan bir rivayet.\nSen olsan doğruyu söyler miydin? 👇\n\n#hzisa #kıssa #dinihikayeler #ibretlikhikayeler #doğruluk",
- "simge": ""
+ "simge": "",
+ "kontrol": "tamam"
 }
