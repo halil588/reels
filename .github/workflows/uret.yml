@@ -42,7 +42,7 @@ jobs:
         run: |
           git config user.name "reels-otomasyon"; git config user.email "actions@users.noreply.github.com"
           rm -rf /tmp/v; if git rev-parse -q --verify videolar; then git worktree add -q /tmp/v videolar; else git worktree add -q --detach /tmp/v; (cd /tmp/v && git checkout -q --orphan videolar && git rm -rfq .); fi
-          cp cikti/* /tmp/v/; cd /tmp/v
+          cp cikti/* /tmp/v/; python motor/al3b.py /tmp/v; cd /tmp/v
           # gecmisi buyutmemek icin dal her seferinde tek kayit olarak yazilir; 21 gunden eski videolar silinir
           python "$GITHUB_WORKSPACE/motor/temizle.py" /tmp/v
           git add -A; T=$(git write-tree); C=$(git commit-tree "$T" -m "Videolar"); git push -q -f origin "$C:refs/heads/videolar"

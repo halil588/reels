@@ -37,3 +37,5 @@
 - `motor3b/dunya.py` dünya (gece, kar, istasyon, tren), `insan.py` hareketli insanlar, `kur.py` ışık/kar/yazı, `ses3b.py` ses efekti.
 - Deneme: `python motor3b/ciz.py <film> onizle 3,9,16 432 768 8`. Üretim: `isler3b/<id>.json` değişince 16 bilgisayarda çizilir (~1,5 saat), sonuç `videolar-3b` dalında `<id>.mp4`.
 - Çizim kuralları aynıdır: Peygamber Efendimiz yalnızca nur; sahabelerin yüzü nur.
+- Yayın: 3B videonun iş dosyası `isler/<id>.json` içinde `tur: "3b"` olur (metin alanı gerekmez). "Video uret" çalışınca `motor/al3b.py` videoyu `videolar-3b` dalından `videolar` dalına alır; günlük paylaşım oradan paylaşır. Anlatım sesi için ayrı `<id>-ses` işi (`tur: "ses"`, `durum: "test"`).
+- Çöl dünyası: `col.py` (vaha, panayır, Mekke, Kâbe, avlu, ateş), `arap.py` (insanlar, deve, at, `Nur`). Örnek film: `filmler/zeyd1.py`.
