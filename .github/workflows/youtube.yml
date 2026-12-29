@@ -2,7 +2,7 @@ name: YouTube yukle
 on:
   push:
     branches: [main]
-    paths: ["youtube-sira.json"]
+    paths: ["youtube-sira.json", "isler/**", "motor/youtube.py", ".github/workflows/youtube.yml"]
   workflow_dispatch:
   schedule:
     - cron: "2,12,22,32,42,52 5-22 * * *"  # UTC; saati gelen videoyu yükler
@@ -14,7 +14,7 @@ concurrency:
 jobs:
   yukle:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -23,6 +23,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          BEKLE: "300"  # sıradaki video 5 saat içindeyse saatini bekler
         run: |
           git config user.name "reels-otomasyon"; git config user.email "actions@users.noreply.github.com"
           python3 motor/youtube.py

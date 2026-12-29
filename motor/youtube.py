@@ -106,13 +106,15 @@ def kaydet(sira, mesaj):
     sys.exit("Kayıt gönderilemedi, yükleme durduruldu")
 
 
-def main():
+def tur():
+    """Zamanı gelenleri yükler; 0 = sorun yok, 1 = en az bir hata."""
     sira = json.load(open(DOSYA, encoding="utf-8"))
     simdi = datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Berlin")).strftime("%Y-%m-%dT%H:%M")
     # "zaman" varsa (Europe/Berlin) saati gelmeden yüklenmez
     bekleyen = [v for v in sira["videolar"] if v["durum"] == "yukle" and v.get("zaman", "") <= simdi][:EN_COK]
     if not bekleyen:
-        return print("Bekleyen video yok")
+        print("Bekleyen video yok")
+        return 0
     t, kotu = erisim(), 0
     for v in bekleyen:
         # Yükleme yarıda kesilirse video kendiliğinden yeniden denenmez (çift çıkmasın)
@@ -143,6 +145,34 @@ def main():
         v["gorunurluk"] = c["status"]["privacyStatus"]
         kaydet(sira, f"YouTube: {v['id']} yüklendi")
         print(v["id"], v["youtube_url"], v["kanal"], v["gorunurluk"])
+    return kotu
+
+
+def siradaki_dk():
+    """Sıradaki zamanlı videoya kaç dakika var (yoksa None)."""
+    b = zoneinfo.ZoneInfo("Europe/Berlin")
+    simdi = datetime.datetime.now(b)
+    z = [datetime.datetime.fromisoformat(v["zaman"]).replace(tzinfo=b)
+         for v in json.load(open(DOSYA, encoding="utf-8"))["videolar"] if v["durum"] == "yukle" and v.get("zaman")]
+    return min(((t - simdi).total_seconds() / 60 for t in z), default=None)
+
+
+def main():
+    """GitHub'ın saatli çalıştırması güvenilir değil: sıradaki videonun saati yakınsa
+    kapanmayıp bekler, böylece video saatinde çıkar. BEKLE = en çok kaç dakika."""
+    bitis = time.time() + 60 * float(os.environ.get("BEKLE") or 0)
+    kotu = 0
+    while True:
+        if os.environ.get("GITHUB_ACTIONS") == "true":
+            subprocess.run(["git", "pull", "-q", "--rebase", "origin", "main"], check=True)
+        if tur():
+            kotu = 1
+            break  # hata/sınır: hemen yeniden deneme, sonraki çalışma bakar
+        dk = siradaki_dk()
+        if dk is None or time.time() + 60 * dk > bitis:
+            print("Yakında video yok, kapanıyor")
+            break
+        time.sleep(max(20, min(300, 60 * dk + 5)))
     sys.exit(kotu)
 
 
