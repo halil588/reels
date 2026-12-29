@@ -1,7 +1,7 @@
 {
  "id": "2026-12-28-1200-en-uzun-ayet",
  "tur": "bilgi",
- "durum": "beklemede",
+ "durum": "onaylandi",
  "sahne": "borc",
  "hiz": 0.9,
  "kanca": "Kur'an'ın en uzun ayeti neyi anlatır?",
@@ -45,5 +45,6 @@
  ],
  "paylasim": "Kur'an'ın en uzun ayeti neyi anlatır? 🤔\nCenneti değil, kıyameti de değil. Cevap videoda.\nBakara Suresi, 282. ayet\nBilmeyen birine gönder.\n#kuran #bakarasuresi #kulhakkı #dinibilgiler #islam",
  "kontrol": "tamam",
- "eski_yayin": "2026-12-28T12:00"
+ "eski_yayin": "2026-12-28T12:00",
+ "yayin": "2026-12-30T16:00"
 }

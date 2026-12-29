@@ -29,3 +29,11 @@
   - YouTube programı (28.12.2026, kullanıcı kararı): günde 6 video: 08 ayet (meal), 11 hadis, 15 peygamber, 18 sahabe, 20 şehit, 22 Osmanlı. Türkü ve şarkı yok. Instagram/TikTok saatlerinden bağımsızdır; günlük paylaşım görevi bu sıraya video eklemez.
   - Hadis videoları (`hadis-*`) 40-50 sn (en çok 60), yalnızca YouTube içindir; işte `durum: test` kalır, Instagram/TikTok'ta paylaşılmaz. Metni ve kaynağı kullanıcı onaylar.
   - Anahtarlar secret'ta: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN.
+
+## 3B format (29.12.2026, kullanıcı kararı)
+
+- Bundan sonra yapılan BÜTÜN yeni videolar 3B olur (örnek: Kara Tren, `motor3b/filmler/kara_tren.py`). `motor/sahne/*.js` ile yeni çizgi film sahnesi yapılmaz.
+- Daha önce yapılmış çizgi filmler kalır, zamanla boş saatlere konur. Şarkılar paylaşılmaz.
+- `motor3b/dunya.py` dünya (gece, kar, istasyon, tren), `insan.py` hareketli insanlar, `kur.py` ışık/kar/yazı, `ses3b.py` ses efekti.
+- Deneme: `python motor3b/ciz.py <film> onizle 3,9,16 432 768 8`. Üretim: `isler3b/<id>.json` değişince 16 bilgisayarda çizilir (~1,5 saat), sonuç `videolar-3b` dalında `<id>.mp4`.
+- Çizim kuralları aynıdır: Peygamber Efendimiz yalnızca nur; sahabelerin yüzü nur.
