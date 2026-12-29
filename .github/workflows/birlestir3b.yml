@@ -1,0 +1,26 @@
+name: 3B yeniden birlestir
+# isler3b/birlestir/<id>.json {"film","id","calisma"}: çizilmiş parçaları (3 gün saklanır) yeniden çizmeden birleştirir.
+on:
+  push:
+    branches: [main]
+    paths: ["isler3b/birlestir/*.json"]
+permissions: { contents: write, actions: read }
+jobs:
+  birlestir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - id: p
+        run: |
+          python - "$(git diff --name-only HEAD~1 -- 'isler3b/birlestir/*.json' | tail -1)" <<'P'
+          import json,os,re,sys
+          d=json.load(open(sys.argv[1])); assert re.fullmatch(r"[a-z0-9_]+",d["film"]) and re.fullmatch(r"[a-z0-9-]+",d["id"])
+          open(os.environ["GITHUB_ENV"],"a").write(f"FILM={d['film']}\nID={d['id']}\n"); open(os.environ["GITHUB_OUTPUT"],"a").write(f"c={int(d['calisma'])}\n")
+          P
+      - uses: actions/download-artifact@v4
+        with: { path: p, merge-multiple: true, run-id: "${{ steps.p.outputs.c }}", github-token: "${{ github.token }}" }
+      - run: bash motor3b/birlestir.sh
