@@ -17,6 +17,9 @@ for yol in [a for a in sys.argv[1:] if not a.startswith("--")]:
         o, S, D = ses.diz(P, bas=.6, son=x.get("turku", 0) + 3.2, hiz=x.get("hiz", .8))
         if "--onizle" in sys.argv: hikaye.onizleme(x, S, D, c / f"{ad}.jpg"); continue
         hikaye.video(x, S, D, c / "v.mp4")
+    elif x["tur"] == "ses":  # 3B filmler için yalnız anlatım: görüntü küçük siyah kare
+        o, S, D = ses.diz(P := [(a["oku"], a.get("ara", .8)) for a in x["cumleler"]], bas=.6, son=x.get("turku", 0) + 3.6, hiz=x.get("hiz", .8))
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", f"color=black:s=108x192:r=5:d={D}", "-c:v", "libx264", "-pix_fmt", "yuv420p", c / "v.mp4"], check=True)
     else: raise SystemExit("Bilinmeyen tür: " + x["tur"])
     sf.write(c / "ses.wav", o, ses.SR); w, r = ses.ruzgar(S[-1][1] + 1.5 if x.get("turku") else D); sf.write(c / "ruzgar.wav", w, r)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", c / "v.mp4", "-i", c / "ses.wav", "-i", c / "ruzgar.wav", "-filter_complex",

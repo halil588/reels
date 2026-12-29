@@ -1,0 +1,61 @@
+{
+ "id": "zeyd-1-ses",
+ "tur": "ses",
+ "durum": "test",
+ "not": "3B Zeyd bin Hârise 1. bölümün anlatımı (metin 29.12.2026'da onaylandı). Yalnız ses; paylaşılmaz.",
+ "hiz": 0.8,
+ "cumleler": [
+  {
+   "oku": "Bir çocuk düşün. Annesiyle akraba ziyaretine gidiyor.",
+   "ara": 1.0
+  },
+  {
+   "oku": "O gün atlılar baskın yapıyor ve çocuğu annesinden koparıyorlar.",
+   "ara": 1.3
+  },
+  {
+   "oku": "Adı Zeyd. Onu Ukâz Panayırı'na götürdüler.",
+   "ara": 0.9
+  },
+  {
+   "oku": "Kalabalığın ortasında, köle diye sattılar.",
+   "ara": 1.4
+  },
+  {
+   "oku": "Babası Hârise evde duramadı. Yıllarca yollara düştü, oğlu için şiirler söyledi.",
+   "ara": 1.0
+  },
+  {
+   "oku": "Yaşıyor mu, öldü mü, bilmiyordu.",
+   "ara": 1.4
+  },
+  {
+   "oku": "Zeyd ise Mekke'deydi. Önce Hazreti Hatice'nin evine geldi.",
+   "ara": 0.9
+  },
+  {
+   "oku": "Sonra Peygamber Efendimizin yanında büyüdü.",
+   "ara": 1.4
+  },
+  {
+   "oku": "Bir gün kabilesinden hacca gelenler onu tanıdı. Haber babasına ulaştı.",
+   "ara": 1.0
+  },
+  {
+   "oku": "Hârise fidyesini aldı, kardeşiyle Mekke'ye koştu.",
+   "ara": 1.3
+  },
+  {
+   "oku": "Yıllar sonra baba ile oğul karşı karşıyaydı.",
+   "ara": 1.2
+  },
+  {
+   "oku": "Peygamber Efendimiz kararı Zeyd'e bıraktı. İsterse gidecekti, isterse kalacaktı.",
+   "ara": 1.4
+  },
+  {
+   "oku": "Babası kollarını açmış bekliyordu. Peki Zeyd ne dedi?",
+   "ara": 1.0
+  }
+ ]
+}
