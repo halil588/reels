@@ -1,0 +1,72 @@
+name: 3B video uret
+# isler3b/<id>.json değişince o film 16 bilgisayara bölünerek çizilir; sonuç "videolar-3b" dalına konur.
+# Günlük paylaşımlara dokunmaz.
+on:
+  push:
+    branches: [main]
+    paths: ["isler3b/*.json"]
+permissions:
+  contents: write
+concurrency:
+  group: uret3b
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { film: "${{ steps.p.outputs.film }}", id: "${{ steps.p.outputs.id }}", liste: "${{ steps.p.outputs.liste }}", n: "${{ steps.p.outputs.n }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        run: |
+          F=$(git diff --name-only HEAD~1 -- 'isler3b/*.json' | tail -1); [ -n "$F" ] || F=$(ls isler3b/*.json | tail -1)
+          python3 - "$F" >> "$GITHUB_OUTPUT" <<'P'
+          import json,re,sys
+          d=json.load(open(sys.argv[1]))
+          assert re.fullmatch(r"[a-z0-9_]+",d["film"]) and re.fullmatch(r"[a-z0-9-]+",d["id"])
+          n=int(d["parca"]); print(f"film={d['film']}\nid={d['id']}\nn={n}\nliste={json.dumps(list(range(n)))}")
+          P
+  ciz:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix: { i: "${{ fromJSON(needs.plan.outputs.liste) }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: motor3b/gereksinim.txt }
+      - name: Araclar
+        run: |
+          pip install -q -r motor3b/gereksinim.txt
+          mkdir -p "$HOME/bin"; ln -sf "$(python -c 'import imageio_ffmpeg as i; print(i.get_ffmpeg_exe())')" "$HOME/bin/ffmpeg"; echo "$HOME/bin" >> "$GITHUB_PATH"
+          python -c "import bpy" || { sudo apt-get update -q; sudo apt-get install -yq libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libxxf86vm1 libxfixes3 libegl1; python -c "import bpy"; }
+      - name: Ciz
+        shell: bash
+        run: python motor3b/ciz.py ${{ needs.plan.outputs.film }} parca ${{ matrix.i }} ${{ needs.plan.outputs.n }} 720 1280 8 | grep -E "SURE|BITTI"
+      - uses: actions/upload-artifact@v4
+        with: { name: "p${{ matrix.i }}", path: "cikti3b/p_*.mp4", retention-days: 3, if-no-files-found: error }
+  birlestir:
+    needs: [plan, ciz]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { FILM: "${{ needs.plan.outputs.film }}", ID: "${{ needs.plan.outputs.id }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/download-artifact@v4
+        with: { path: p, merge-multiple: true }
+      - run: |
+          pip install -q numpy scipy imageio-ffmpeg; mkdir -p "$HOME/bin"; ln -sf "$(python -c 'import imageio_ffmpeg as i; print(i.get_ffmpeg_exe())')" "$HOME/bin/ffmpeg"; export PATH="$HOME/bin:$PATH"
+          curl -sfL -o a.mp4 "$(python -c 'import json,os; print(json.load(open("motor3b/filmler/"+os.environ["FILM"]+".json"))["anlatim"])')"
+          ffmpeg -v error -y -i a.mp4 -vn -ar 48000 -ac 2 a.wav; python motor3b/ses3b.py "$FILM" a.wav s.wav
+          for f in $(ls p/*.mp4 | sort); do echo "file '$PWD/$f'"; done > l.txt
+          ffmpeg -v error -y -f concat -safe 0 -i l.txt -i s.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart "$ID.mp4"; ls -la "$ID.mp4"
+          git config user.name "reels-otomasyon"; git config user.email "actions@users.noreply.github.com"
+          export GIT_INDEX_FILE=/tmp/dizin
+          if git fetch -q --depth 1 origin videolar-3b; then git read-tree FETCH_HEAD; else git read-tree --empty; fi
+          git update-index --add --cacheinfo "100644,$(git hash-object -w "$ID.mp4"),$ID.mp4"
+          git push -q -f origin "$(git commit-tree "$(git write-tree)" -m "3B videolar"):refs/heads/videolar-3b"
