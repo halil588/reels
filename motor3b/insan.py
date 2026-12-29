@@ -13,7 +13,7 @@ class Kadin:
     def __init__(k,sal,etek,h=1,seed=0):
         E=k.E=woman(0,0,0,sal,etek,h,0,seed);k.h=h;k.s=seed
         k.ayak=[c for c in E.children if c.data.materials[0].name.startswith('black')]
-        sph((0,.05,1.565),.088,SKIN,E,(.9,.95,1.25));sph((0,.135,1.555),.018,SKIN,E,(.9,1.2,1.5))
+        sph((0,.05,1.565),.088,SKIN,E,(.9,.95,1.25));[sph((q*.034,.128,1.585),.010,BLACK,E) for q in(-1,1)] if 'YERLER' in globals() else 0;sph((0,.135,1.555),.018,SKIN,E,(.9,1.2,1.5))
         m=mat('kol',[c*.92 for c in sal],.9,var=.3,vs=7,bump=.5,bs=35);k.kol=[]
         for s in(-1,1):
             a=emp(E,(s*.19,0,1.24));limb(a,.062,.075,.27,m);e=emp(a,(0,0,-.27));limb(e,.045,.058,.23,m);sph((0,0,-.275),.043,SKIN,e,(.85,.45,1.3));k.kol.append((a,e,s))
@@ -39,9 +39,10 @@ class Kadin:
             X,Y,Z=c.T
             if tur=='e':q=np.clip((.95-Z)/.95,0,1)**1.5;ax,ay=.05*q,.07*q
             elif tur=='u':q=np.clip((.98-Z)/.46,0,1);ax,ay=.09*q,.13*q
+            elif tur=='c':q=np.clip((1.36-Z)/1.15,0,1)**1.4;ax,ay=.045*q,.17*q  # aba
             else:q=np.clip((1.15-Z)/.45,0,1);ax,ay=.018*q,.03*q
             ax=ax*ruzgar;ay=ay*ruzgar;ph=6.5*t+i*2-7*Z+3*X
-            on=np.where((Y<0)|(tur=='u'),1,.35)
+            on=np.where((Y<0)|((tur=='u')|(tur=='c')),1,.35)
             n=np.stack([X+ax*np.sin(ph)-ax*.5+.02*math.sin(1.1*t+i*1.7)*np.clip(Z-.3,0,2),Y-ay*(.75+.6*np.sin(ph*.93+1.1+X*6))*on,Z],1)
             if w and tur=='e':  # adım atarken etek öne-arkaya açılır
                 h=np.clip((.9-Z)/.9,0,1)**1.3;n[:,1]+=w*.13*h*np.sin(faz+np.where(X>0,pi,0))*np.clip(np.abs(X)*6,0,1);n[:,2]+=w*.02*h

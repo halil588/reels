@@ -1,0 +1,159 @@
+{
+ "id": "zeyd-1",
+ "sure": 81.9,
+ "zaman": [
+  [
+   0.6,
+   5.009
+  ],
+  [
+   6.009,
+   11.425
+  ],
+  [
+   12.725,
+   17.006
+  ],
+  [
+   17.906,
+   22.059
+  ],
+  [
+   23.459,
+   30.811
+  ],
+  [
+   31.811,
+   35.089
+  ],
+  [
+   36.489,
+   42.329
+  ],
+  [
+   43.229,
+   46.588
+  ],
+  [
+   47.988,
+   53.748
+  ],
+  [
+   54.748,
+   58.746
+  ],
+  [
+   60.046,
+   63.966
+  ],
+  [
+   65.166,
+   72.526
+  ],
+  [
+   73.926,
+   78.326
+  ]
+ ],
+ "metin": [
+  "Bir çocuk düşün. Annesiyle akraba ziyaretine gidiyor.",
+  "O gün atlılar baskın yapıyor ve çocuğu annesinden koparıyorlar.",
+  "Adı Zeyd. Onu Ukâz Panayırı'na götürdüler.",
+  "Kalabalığın ortasında, köle diye sattılar.",
+  "Babası Hârise evde duramadı. Yıllarca yollara düştü, oğlu için şiirler söyledi.",
+  "Yaşıyor mu, öldü mü, bilmiyordu.",
+  "Zeyd ise Mekke'deydi. Önce Hz. Hatice'nin evine geldi.",
+  "Sonra Peygamber Efendimizin yanında büyüdü.",
+  "Bir gün kabilesinden hacca gelenler onu tanıdı. Haber babasına ulaştı.",
+  "Hârise fidyesini aldı, kardeşiyle Mekke'ye koştu.",
+  "Yıllar sonra baba ile oğul karşı karşıyaydı.",
+  "Peygamber Efendimiz kararı Zeyd'e bıraktı. İsterse gidecekti, isterse kalacaktı.",
+  "Babası kollarını açmış bekliyordu. Peki Zeyd ne dedi?"
+ ],
+ "kanca": "Babası onu buldu, o dönmedi",
+ "alt": "Zeyd bin Hârise",
+ "altsatir": "Zeyd bin Hârise · 1. Bölüm",
+ "kapak": "Zeyd bin Hârise",
+ "kapak_boy": 112,
+ "kaynak": "Kaynak: TDV İslâm Ansiklopedisi",
+ "bitis": [
+  "Zeyd’in cevabı 2. bölümde",
+  "Takip et: Alsancak Halil İbrahim"
+ ],
+ "kapanis": 79.0,
+ "hava": "toz",
+ "ust_karart": 0.24,
+ "anlatim": "https://raw.githubusercontent.com/halil588/reels/videolar/zeyd-1-ses.mp4",
+ "efekt": [
+  [
+   "esinti",
+   0,
+   81,
+   0.006
+  ],
+  [
+   "at",
+   5.7,
+   8.7,
+   0.1,
+   0.42
+  ],
+  [
+   "at",
+   8.7,
+   12.3,
+   0.42,
+   0.06
+  ],
+  [
+   "can",
+   12.3,
+   17.4,
+   0.05
+  ],
+  [
+   "kalabalik",
+   17.4,
+   23.0,
+   0.1
+  ],
+  [
+   "esinti",
+   23,
+   27.2,
+   0.022
+  ],
+  [
+   "ates",
+   27.2,
+   31.5,
+   0.03
+  ],
+  [
+   "esinti",
+   31.3,
+   36,
+   0.025
+  ],
+  [
+   "kalabalik",
+   47.5,
+   54.2,
+   0.045
+  ],
+  [
+   "can",
+   54.3,
+   59.5,
+   0.045,
+   0.45
+  ],
+  [
+   "at",
+   54.3,
+   59.5,
+   0.16,
+   0.1
+  ]
+ ]
+}

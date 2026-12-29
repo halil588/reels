@@ -124,5 +124,10 @@ def m3(u,tau,t):
     ist(False);ty=60-7*tau;kam((-4.3,ty+17.5,2.75),(-1.2,ty+23.3+.6*u,2.85),30,t);tren(ty,7,t=t)
 def m4(u,tau,t):
     kam(lerp((-6.86,1.62,1.62),(-6.86,1.2,1.9),ez(u)),lerp((-5.75,9,.35),(-4.25,9,2.0),ez(u)),30,t,1.35+4*sm(1.2,3.5,tau),1.8);tren(600,0);zarf((-6.68,3.0,PZ+.492),(0,0,.35))
+def sifirla(ad):
+    for p in KD+AS+[CO,PO,YA]:p.gizle()
+    for o in _z+PS+PB:o.hide_render=True
+    ist(True);IBRE[0].rotation_euler=(0,math.radians(-52),0);IBRE[1].rotation_euler=(0,pi/2,0)
+    if ad!='c13':hava('gece')
 CEKIM=[(0,c1),(6.4,c2),(13.45,c3),(19.4,c4),(25.6,c5),(30.0,c6),(34.0,c7),(38.9,c8),(45.4,c9),(51.75,c10),(56.2,c11),(61.45,c12),(70.95,c13),(76.75,c14),(83.9,c15),(89.0,m1),(94.6,m2),(100.0,m3),(105.2,m4)]
 SURE=111.2
