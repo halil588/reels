@@ -1,0 +1,174 @@
+{
+ "id": "yunus-1",
+ "sure": 109.8,
+ "zaman": [
+  [
+   0.6,
+   7.195
+  ],
+  [
+   8.195,
+   12.849
+  ],
+  [
+   14.149,
+   18.424
+  ],
+  [
+   19.324,
+   25.164
+  ],
+  [
+   26.364,
+   32.84
+  ],
+  [
+   33.74,
+   40.187
+  ],
+  [
+   41.387,
+   49.737
+  ],
+  [
+   50.837,
+   56.674
+  ],
+  [
+   57.774,
+   61.854
+  ],
+  [
+   62.754,
+   67.624
+  ],
+  [
+   68.824,
+   74.195
+  ],
+  [
+   75.095,
+   77.816
+  ],
+  [
+   79.116,
+   85.756
+  ],
+  [
+   86.756,
+   92.224
+  ],
+  [
+   93.424,
+   99.375
+  ],
+  [
+   100.675,
+   106.159
+  ]
+ ],
+ "metin": [
+  "Yunus Emre'yi dizide kadı olarak tanıdın. Peki eski kitaplar ne diyor, biliyor musun?",
+  "Orada kadı değil, bir çuval buğdayın peşinde fakir bir çiftçi var.",
+  "Adı Yunus'tu. Sarıköy'de yaşayan fakir bir çiftçiydi.",
+  "Rivayet edilir ki o yıl kıtlık vardı. Tarla kuru, ambar boştu.",
+  "Yunus, Hacı Bektaş Veli'nin kapısını duymuştu. Oradan kimse boş dönmezmiş.",
+  "Ama eli boş gitmeye utandı. Dağdan alıç topladı, öküzüne yükledi, yola düştü.",
+  "Dergâhta onu güzelce ağırladılar. Günler geçti, Yunus'un aklı köydeydi. Dönmek istedi.",
+  "Hacı Bektaş haber gönderdi: “Sorun bakalım, buğday mı ister, nefes mi?”",
+  "Nefes, bir erenin duasıydı, himmetiydi.",
+  "Yunus boynunu büktü: “Ben nefesi ne yapayım? Bana buğday gerek.”",
+  "Hacı Bektaş bir daha sordurdu: “Getirdiği her alıç için bir nefes verelim.”",
+  "Yunus yine buğday dedi.",
+  "Çuvallarını doldurdular, onu uğurladılar. Yunus sevinçle yola koyuldu.",
+  "Ama köyüne yaklaşınca adımları ağırlaştı. İçine bir ateş düştü.",
+  "“Ben ne yaptım? Bu buğday bir gün bitecek. O nefes hiç bitmezdi.”",
+  "Öküzünü geri çevirdi. Peki o kapı ona bir daha açılacak mıydı?"
+ ],
+ "kanca": "Buğday mı, nefes mi?",
+ "alt": "Yunus Emre",
+ "altsatir": "Yunus Emre · 1. Bölüm",
+ "kapak": "Yunus Emre",
+ "kapak_boy": 140,
+ "kaynak": "Kaynak: TDV İslâm Ansiklopedisi; Köprülü (menkıbe)",
+ "bitis": [
+  "O kapı açılacak mı? 2. bölümde",
+  "Takip et: Alsancak Halil İbrahim"
+ ],
+ "kapanis": 106.8,
+ "hava": "toz",
+ "ust_karart": 0.24,
+ "anlatim": "https://raw.githubusercontent.com/halil588/reels/videolar/yunus-1-ses.mp4",
+ "efekt": [
+  [
+   "esinti",
+   7.8,
+   27,
+   0.02
+  ],
+  [
+   "can",
+   7.8,
+   13.8,
+   0.035,
+   1.4
+  ],
+  [
+   "kalabalik",
+   26,
+   33.3,
+   0.035
+  ],
+  [
+   "esinti",
+   33.3,
+   41,
+   0.018
+  ],
+  [
+   "can",
+   37.2,
+   41,
+   0.035,
+   1.4
+  ],
+  [
+   "kalabalik",
+   41,
+   44.7,
+   0.04
+  ],
+  [
+   "ates",
+   44.7,
+   50.4,
+   0.03
+  ],
+  [
+   "kalabalik",
+   78.6,
+   82.6,
+   0.04
+  ],
+  [
+   "can",
+   82.6,
+   92,
+   0.035,
+   1.4
+  ],
+  [
+   "esinti",
+   82.6,
+   109,
+   0.02
+  ],
+  [
+   "can",
+   100.2,
+   103.2,
+   0.05,
+   0.7
+  ]
+ ]
+}

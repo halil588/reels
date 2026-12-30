@@ -39,3 +39,5 @@
 - Çizim kuralları aynıdır: Peygamber Efendimiz yalnızca nur; sahabelerin yüzü nur.
 - Yayın: 3B videonun iş dosyası `isler/<id>.json` içinde `tur: "3b"` olur (metin alanı gerekmez). "Video uret" çalışınca `motor/al3b.py` videoyu `videolar-3b` dalından `videolar` dalına alır; günlük paylaşım oradan paylaşır. Anlatım sesi için ayrı `<id>-ses` işi (`tur: "ses"`, `durum: "test"`).
 - Çöl dünyası: `col.py` (vaha, panayır, Mekke, Kâbe, avlu, ateş), `arap.py` (insanlar, deve, at, `Nur`). Örnek film: `filmler/zeyd1.py`.
+- Anadolu dünyası (Yunus Emre, 30.12.2026): `anadolu.py` (bozkır, Sarıköy, kuru tarla, alıç ağacı, dergâh, oda, kitap, `Okuz`, `Derv`, `Koylu`, parmaklı eller). `yunus1`-`yunus6` filmleri bu dünyayı otomatik kullanır.
+- Yunus Emre serisi (Halil İbrahim, 30.12.2026): 6 bölüm, dik kısa video; ileride bölümler birleştirilip YouTube uzun videosu yapılacak. Sıra: 1 Buğday mı, nefes mi; 2 Kilit Tapduk'ta; 3 Kırk yıl odun; 4 Dergâhtan kaçış; 5 Bizim Yunus mu; 6 "Söyle Yunus", Molla Kasım, vefatı. Yunus çiftçidir (kadılık TRT dizisinden, kaynakta yok). Metinler onayına sunulur.
