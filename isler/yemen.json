@@ -1,7 +1,7 @@
 {
  "id": "yemen",
  "tur": "hikaye",
- "durum": "test",
+ "durum": "onaylandi",
  "sahne": "yemen",
  "hiz": 0.8,
  "turku": 20,
@@ -13,7 +13,7 @@
   "Takip et, devamı gelecek"
  ],
  "kaynak": "Halk arasında anlatılan rivayettir",
- "paylasim": "Gidenlerden neredeyse hiç haber gelmedi… 🎶\n\nYemen Türküsü türküsünün hikâyesi. Halk arasında anlatılan rivayettir, ayrıntılar değişebilir.\nBu türküyü ilk kimden dinledin? 👇\n\n#yementürküsü #muş #elazığ #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
+ "paylasim": "Gidenlerden neredeyse hiç haber gelmedi… 🎶\n\nYemen Türküsü'nün hikâyesi. Halk arasında anlatılan rivayettir, ayrıntılar değişebilir.\nBu türküyü ilk kimden dinledin? 👇\n\n#yementürküsü #muş #elazığ #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
  "cumleler": [
   {
    "oku": "Bir alay asker yola çıktı. Analar yıllarca aynı yola baktı.",
@@ -99,5 +99,8 @@
    "ayet": "",
    "ara": 1.0
   }
- ]
+ ],
+ "yayin": "2027-01-16T12:00",
+ "kontrol": "tamam",
+ "turku_eklendi": true
 }

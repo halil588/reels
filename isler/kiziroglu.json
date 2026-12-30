@@ -1,7 +1,7 @@
 {
  "id": "kiziroglu",
  "tur": "hikaye",
- "durum": "test",
+ "durum": "onaylandi",
  "sahne": "kizir",
  "hiz": 0.8,
  "turku": 20,
@@ -100,5 +100,8 @@
    "ara": 1.0
   }
  ],
- "surum": 2
+ "surum": 2,
+ "yayin": "2027-01-24T12:00",
+ "kontrol": "tamam",
+ "turku_eklendi": true
 }

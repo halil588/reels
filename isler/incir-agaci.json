@@ -1,7 +1,7 @@
 {
  "id": "incir-agaci",
  "tur": "hikaye",
- "durum": "test",
+ "durum": "onaylandi",
  "sahne": "incir_agaci",
  "hiz": 0.8,
  "turku": 20,
@@ -123,5 +123,8 @@
    "ayet": "",
    "ara": 0.8
   }
- ]
+ ],
+ "yayin": "2027-01-11T12:00",
+ "kontrol": "tamam",
+ "turku_eklendi": true
 }

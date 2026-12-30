@@ -1,7 +1,7 @@
 {
  "id": "uyan-alim",
  "tur": "hikaye",
- "durum": "test",
+ "durum": "onaylandi",
  "sahne": "uyan",
  "hiz": 0.8,
  "turku": 20,
@@ -99,5 +99,8 @@
    "ayet": "",
    "ara": 1.0
   }
- ]
+ ],
+ "yayin": "2027-01-21T12:00",
+ "kontrol": "tamam",
+ "turku_eklendi": true
 }

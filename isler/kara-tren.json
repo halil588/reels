@@ -1,7 +1,7 @@
 {
  "id": "kara-tren",
  "tur": "hikaye",
- "durum": "test",
+ "durum": "onaylandi",
  "sahne": "kara_tren",
  "hiz": 0.8,
  "turku": 20,
@@ -99,5 +99,8 @@
    "ayet": "",
    "ara": 1.0
   }
- ]
+ ],
+ "yayin": "2027-01-17T12:00",
+ "kontrol": "tamam",
+ "turku_eklendi": true
 }
