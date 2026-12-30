@@ -1,0 +1,35 @@
+{
+ "id": "deneme-gercek-yunus",
+ "sure": 6.0,
+ "zaman": [
+  [
+   0.6,
+   5.6
+  ]
+ ],
+ "metin": [
+  "Gerçekçi Yunus denemesi"
+ ],
+ "kanca": "Gerçekçi Yunus denemesi",
+ "alt": "Yunus Emre",
+ "altsatir": "yayınlanmaz",
+ "kapak": "Yunus Emre",
+ "kapak_boy": 140,
+ "kaynak": "Kaynak: TDV İslâm Ansiklopedisi; Köprülü (menkıbe)",
+ "bitis": [
+  "O kapı açılacak mı? 2. bölümde",
+  "Takip et: Alsancak Halil İbrahim"
+ ],
+ "kapanis": 99,
+ "hava": "toz",
+ "ust_karart": 0.24,
+ "anlatim": "https://raw.githubusercontent.com/halil588/reels/videolar/yunus-1-ses.mp4",
+ "efekt": [
+  [
+   "esinti",
+   0,
+   6,
+   0.02
+  ]
+ ]
+}

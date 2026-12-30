@@ -1,6 +1,6 @@
 """python ciz.py <film> onizle t1,t2,.. EN BOY ORNEK  |  python ciz.py <film> parca i n EN BOY ORNEK"""
 import sys,os,pathlib
-DUNYA={'kara_tren':('dunya.py','insan.py'),**{f'yunus{i}':('temel.py','col.py','insan.py','arap.py','anadolu.py') for i in range(1,7)}}  # filmin kullandığı dünya dosyaları
+DUNYA={'kara_tren':('dunya.py','insan.py'),**{f'yunus{i}':('temel.py','col.py','insan.py','arap.py','anadolu.py') for i in range(1,8)}}  # filmin kullandığı dünya dosyaları
 KOK=pathlib.Path(__file__).resolve().parent
 for d in(*DUNYA.get(sys.argv[1],('temel.py','col.py','insan.py','arap.py')),f'filmler/{sys.argv[1]}.py'):exec(compile((KOK/d).read_text(encoding='utf8'),d,'exec'))
 en,boy,orn=map(int,sys.argv[-3:]);rset(en,boy,orn);S.render.threads_mode='AUTO';FPS=30;C_=pathlib.Path(os.environ.get('CIKTI3B') or KOK.parent/'cikti3b');C_.mkdir(exist_ok=True)
