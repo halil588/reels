@@ -1,0 +1,73 @@
+{
+ "id": "yunus-1-ses",
+ "tur": "ses",
+ "durum": "test",
+ "not": "3B Yunus Emre 1. bölümün anlatımı (metin 30.12.2026'da onaylandı). Yalnız ses; paylaşılmaz.",
+ "hiz": 0.8,
+ "cumleler": [
+  {
+   "oku": "Yunus Emre'yi dizide kadı olarak tanıdın. Peki eski kitaplar ne diyor, biliyor musun?",
+   "ara": 1.0
+  },
+  {
+   "oku": "Orada kadı değil, bir çuval buğdayın peşinde fakir bir çiftçi var.",
+   "ara": 1.3
+  },
+  {
+   "oku": "Adı Yunus'tu. Sarıköy'de yaşayan fakir bir çiftçiydi.",
+   "ara": 0.9
+  },
+  {
+   "oku": "Rivayet edilir ki o yıl kıtlık vardı. Tarla kuru, ambar boştu.",
+   "ara": 1.2
+  },
+  {
+   "oku": "Yunus, Hacı Bektaş Veli'nin kapısını duymuştu. Oradan kimse boş dönmezmiş.",
+   "ara": 0.9
+  },
+  {
+   "oku": "Ama eli boş gitmeye utandı. Dağdan alıç topladı, öküzüne yükledi, yola düştü.",
+   "ara": 1.2
+  },
+  {
+   "oku": "Dergâhta onu güzelce ağırladılar. Günler geçti, Yunus'un aklı köydeydi. Dönmek istedi.",
+   "ara": 1.1
+  },
+  {
+   "oku": "Hacı Bektaş haber gönderdi: Sorun bakalım, buğday mı ister, nefes mi?",
+   "ara": 1.1
+  },
+  {
+   "oku": "Nefes, bir erenin duasıydı, himmetiydi.",
+   "ara": 0.9
+  },
+  {
+   "oku": "Yunus boynunu büktü: Ben nefesi ne yapayım? Bana buğday gerek.",
+   "ara": 1.2
+  },
+  {
+   "oku": "Hacı Bektaş bir daha sordurdu: Getirdiği her alıç için bir nefes verelim.",
+   "ara": 0.9
+  },
+  {
+   "oku": "Yunus yine buğday dedi.",
+   "ara": 1.3
+  },
+  {
+   "oku": "Çuvallarını doldurdular, onu uğurladılar. Yunus sevinçle yola koyuldu.",
+   "ara": 1.0
+  },
+  {
+   "oku": "Ama köyüne yaklaşınca adımları ağırlaştı. İçine bir ateş düştü.",
+   "ara": 1.2
+  },
+  {
+   "oku": "Ben ne yaptım? Bu buğday bir gün bitecek. O nefes hiç bitmezdi.",
+   "ara": 1.3
+  },
+  {
+   "oku": "Öküzünü geri çevirdi. Peki o kapı ona bir daha açılacak mıydı?",
+   "ara": 1.0
+  }
+ ]
+}
