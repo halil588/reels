@@ -1,7 +1,7 @@
 {
  "id": "mihriban",
  "tur": "hikaye",
- "durum": "test",
+ "durum": "onaylandi",
  "sahne": "mihriban",
  "hiz": 0.8,
  "turku": 20,
@@ -93,5 +93,8 @@
    "ayet": "",
    "ara": 1.0
   }
- ]
+ ],
+ "yayin": "2027-01-25T12:00",
+ "kontrol": "tamam",
+ "turku_eklendi": true
 }

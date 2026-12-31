@@ -1,7 +1,7 @@
 {
  "id": "ordunun-dereleri",
  "tur": "hikaye",
- "durum": "test",
+ "durum": "onaylandi",
  "sahne": "ordu",
  "hiz": 0.8,
  "turku": 20,
@@ -99,5 +99,8 @@
    "ayet": "",
    "ara": 1.0
   }
- ]
+ ],
+ "yayin": "2027-01-27T12:00",
+ "kontrol": "tamam",
+ "turku_eklendi": true
 }
