@@ -1,7 +1,7 @@
 {
  "id": "ezo-gelin",
  "tur": "hikaye",
- "durum": "onaylandi",
+ "durum": "paylasildi",
  "sahne": "ezo_gelin",
  "hiz": 0.8,
  "turku": 20,
@@ -108,5 +108,8 @@
  "yayin": "2026-12-31T12:00",
  "paylasim": "Gurbete bir çuval toprakla gitti… 💔\nEzo Gelin köyünü sınırın öte yanından yıllarca seyretti. Son isteği de memleketini gören bir tepeydi.\n\nEzo Gelin'in gerçek hikâyesi.\nSen gurbete giderken yanına ne aldın? 👇\n\n#ezogelin #gaziantep #oğuzeli #gurbet #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
  "kontrol": "tamam",
- "turku_eklendi": true
+ "turku_eklendi": true,
+ "paylasildi": "2026-12-31 12:01",
+ "instagram_id": "18109466444466187",
+ "tiktok": "2026-12-31 12:01"
 }
