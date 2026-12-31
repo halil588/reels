@@ -14,7 +14,7 @@
   - Türküler yalnız 12.00'de; yeni türküler 10.01.2027'den itibaren.
 - `durum: "beklemede"`: bu plan yüzünden ertelenen hazır videolar (`eski_yayin` eski saati). Halil İbrahim istemeden paylaşılmaz.
 - Çarko, Halil İbrahim istediği için türküsüz paylaşılır.
-- Dolu günler: Osmanlı ve asr-ı saadet 29.12.2026'ya, türküler 29.01.2027'ye kadar.
+- Dolu günler: Osmanlı ve asr-ı saadet 29.12.2026'ya, türküler 26.01.2027'ye kadar.
 - Ses: bütün videolarda "Halil ibrahim Alsancak" klonu, sonic-3.6, hız 0,8, ses düzeyi 1,2. Yeni işlerde `hiz` 0.8 yazılır.
 - Üretim: `isler/` değişince GitHub Actions sesi (Cartesia, klon ses) ve videoyu üretir, `videolar` dalına koyar.
 - Paylaşım: zamanlanmış görev 08.00, 12.00, 16.00, 18.00 ve 20.00'de saati gelen işi Instagram ve TikTok'a koyar ve dosyaya işler.
@@ -25,7 +25,7 @@
 - Şehitlerimiz serisi: 1 Süleyman Aydın, 2 Memiş Arıbaş (27.12), 3 Yahya Çavuş (28.12; metinleri 26.12'de onaylandı). Halil İbrahim önce eski şehitleri ve ardından Çanakkale serisini istiyor; Ömer Halisdemir daha sonra. Sahneler `motor/sahne/8d_sehit.js`.
 - İmza (Halil İbrahim, 26.12.2026): her videoda üstte "Alsancak Halil İbrahim", ortada soluk "@alsancakhalilibrahim", sonda "Takip et" yazısı bulunur (`9_oynat.js`). Bu tarihten önce üretilenlere sonradan basıldı.
 - Türkü 2. dizi (Halil İbrahim, 27.12.2026): 23-42 numaralı 20 türkü TEK bölüm, yaklaşık 2 dakika anlatım ve sonda 20 saniye müzik boşluğu. 20 metnin hepsi onaylandı: https://claude.ai/artifact/RXXXut9n3uJx5tXq7saNmA . Sahneler `8h`-`8k`. İşler `test` durur; Halil İbrahim müziği ekleyip videoyu geri gönderince `onaylandi` yapılır, 10.01.2027'den itibaren her gün 12.00. Müziksiz paylaşılmaz.
-  - 30.12.2026: 23-37 türkülü hâliyle (`<id>-turkulu.mp4`) 10-24.01.2027 12.00'ye kondu. 38-42 (Mihriban, İzmir'in Kavakları, Ordu'nun Dereleri, Gesi Bağları, Arda Boyları) 31.12.2026'da 25-29.01.2027 12.00'ye kondu.
+  - 30.12.2026: 23-37 türkülü hâliyle (`<id>-turkulu.mp4`) 10-24.01.2027 12.00'ye kondu. 38-42 (Mihriban, İzmir'in Kavakları, Ordu'nun Dereleri, Gesi Bağları, Arda Boyları) 22-26.01.2027 12.00'ye kondu (Ormancı, Çayda Çıra ve Kiziroğlu 2-3 Ocak'a alındığı için öne çekildi).
 - YouTube (Halil İbrahim, 28.12.2026): `youtube-sira.json` içinde `durum: "yukle"` olan videoları "YouTube yukle" iş akışı (`motor/youtube.py`) kanala herkese açık yükler. Durumlar: `bekliyor` (yüklenmez, kararı bekler) → `yukle` → `yukleniyor` → `yuklendi` ya da `hata`. `zaman` (Europe/Berlin) varsa video o saat gelince yüklenir; iş akışı 10 dakikada bir bakar.
   - YouTube programı (28.12.2026, kullanıcı kararı): günde 6 video: 08 ayet (meal), 11 hadis, 15 peygamber, 18 sahabe, 20 şehit, 22 Osmanlı. Türkü ve şarkı yok. Instagram/TikTok saatlerinden bağımsızdır; günlük paylaşım görevi bu sıraya video eklemez.
   - Hadis videoları (`hadis-*`) 40-50 sn (en çok 60), yalnızca YouTube içindir; işte `durum: test` kalır, Instagram/TikTok'ta paylaşılmaz. Metni ve kaynağı kullanıcı onaylar.
