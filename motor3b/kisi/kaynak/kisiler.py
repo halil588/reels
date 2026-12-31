@@ -1,0 +1,37 @@
+_yz=[('nose/nose-hump-incr',.45),('nose/nose-scale-vert-incr',.25),('cheek/*-cheek-bones-incr',.4),('cheek/*-cheek-volume-decr',.40),('eyebrows/eyebrows-trans-down',.25),('head/head-oval',.4),('eyes/*-eye-bag-incr',.4)]
+KA_=dict(kl=(.30,-.10,-1),kr=(.30,-.10,-1),al=(.22,-1,-.10),ar=(.22,-1,-.10),hl=(.35,-1,.15),hr=(.35,-1,.15),pl=.12,pr=.12) # avuçlar açık, çaresiz
+KALP=dict(kr=(.34,-.30,-1),ar=(-.95,-.62,.42),hr=(-1,-.18,.30),pr=.10)
+KAVUS=dict(kl=(.26,-.22,-1),kr=(.26,-.22,-1),al=(-.80,-.80,.02),ar=(-.80,-.80,.02),hl=(-1,-.40,-.02),hr=(-1,-.40,-.02),pl=.2,pr=.2)
+O=dict(ot=1.,kl=(.42,-.42,-.80),kr=(.42,-.42,-.80),al=(-.10,-1,-.18),ar=(-.10,-1,-.18),hl=(-.1,-1,-.35),hr=(-.1,-1,-.35),pl=.25,pr=.25,eg=.02)
+DUA=dict(bl=1.35,br=1.35,kl=(.22,-.50,-.84),kr=(.22,-.50,-.84),al=(-.34,-.92,.40),ar=(-.34,-.92,.40),hl=(-.10,-.85,.55),hr=(-.10,-.85,.55),pl=.14,pr=.14)
+def _o(**a):return {**O,**a}
+OTUR={'otur':dict(dongu=1,kare=[(0,O),(3.6,O)]),
+ 'anlat':dict(kare=[(0,O),(.8,_o(by=.05,be=-.04,kr=(.34,-.62,-.70),ar=(.12,-1,.35),hr=(.15,-1,.45),pr=.12)),(1.9,_o(by=.10,be=.03,kr=(.36,-.60,-.70),ar=(.40,-1,.28),hr=(.5,-1,.35),pr=.10)),(3.0,_o(by=.02,be=.06,kr=(.34,-.62,-.70),ar=(.05,-1,.42),hr=(.05,-1,.5),pr=.35)),(4.2,_o(by=.08,be=-.02,kr=(.36,-.60,-.70),ar=(.35,-1,.25),hr=(.45,-1,.30),pr=.10)),(5.6,_o(by=.05)),(6.4,_o(by=.05))]),
+ 'dua':dict(kare=[(0,O),(1.2,_o(be=.14,**DUA)),(2.8,_o(be=.20,by=.03,**DUA)),(4.2,_o(be=-.08,**DUA)),(5.2,_o(be=-.04,**DUA))]),
+ 'uzan':dict(kare=[(0,_o(be=.15)),(1.3,_o(be=.34,eg=.16,kr=(.10,-.88,-.42),ar=(-.05,-.85,-.42),hr=(-.05,-.8,-.55),pr=.12)),(2.4,_o(be=.36,eg=.17,kr=(.10,-.86,-.44),ar=(-.05,-.85,-.44),hr=(-.05,-.8,-.55),pr=.62)),(3.8,_o(be=.05,eg=.05,kr=(.22,-.55,-.72),ar=(-.05,-1,.30),hr=(-.05,-1,.32),pr=.45)),(5.2,_o(be=-.02,by=.05,kr=(.24,-.55,-.72),ar=(.10,-1,.34),hr=(.10,-1,.40),pr=.42)),(6.5,_o(be=.02,kr=(.24,-.55,-.72),ar=(.05,-1,.30),hr=(.05,-1,.36),pr=.42))])}
+DERV={'yuru':'yuru','dur':dict(dongu=1,kare=[(0,KAVUS),(3.6,KAVUS)]),
+ 'buyur':dict(kare=[(0,{}),(1.1,dict(eg=.10,be=.08,kr=(.45,-.55,-.75),ar=(.55,-1,.02),hr=(.65,-1,.10),pr=.08,kl=KALP['kr'],al=KALP['ar'],hl=KALP['hr'],pl=.1)),(2.4,dict(eg=.13,be=.10,by=-.14,kr=(.50,-.50,-.75),ar=(.90,-.85,.05),hr=(1,-.8,.12),pr=.08,kl=KALP['kr'],al=KALP['ar'],hl=KALP['hr'],pl=.1)),(4.0,dict(eg=.06,be=.04,**KALP))]),
+ 'dinle':dict(kare=[(0,dict(eg=.10,be=.18,**KAVUS)),(3.8,dict(eg=.12,be=.22,**KAVUS)),(4.8,dict(eg=.30,be=.30,**KALP)),(6.6,dict(eg=.14,be=.16,**KALP))]),
+ 'otur':dict(dongu=1,kare=[(0,O),(3.6,O)]),
+ 'sallar':dict(dongu=1,kare=[(0,dict(kr=(.55,-.35,.35),ar=(.25,-.30,1),hr=(.35,-.25,1),pr=.10)),(.45,dict(kr=(.55,-.35,.35),ar=(-.20,-.30,1),hr=(-.25,-.25,1),pr=.10)),(.9,dict(kr=(.55,-.35,.35),ar=(.25,-.30,1),hr=(.35,-.25,1),pr=.10))])}
+KISI=dict(
+ yunus=dict(tip='koylu',yas=.40,yuz=_yz,kil=(.012,.0065,.004),renk=dict(entari=(.46,.38,.27),yelek=(.15,.07,.036),kusak=(.27,.045,.028),salvar=(.13,.095,.065),sarik=(.50,.42,.30)),
+  klip={'yuru':'yuru',
+   'dur':dict(dongu=1,kare=[(0,{}),(3.6,{})]),
+   'bak':dict(kare=[(0,{}),(1.1,dict(be=.42,eg=.10)),(2.0,dict(be=.48,eg=.12,**KA_)),(3.2,dict(be=.40,eg=.10,by=.22,**KA_)),(4.4,dict(be=.46,eg=.12,by=-.10,**{**KA_,'al':(.18,-1,-.35),'ar':(.18,-1,-.35)}))]),
+   'topla':dict(dongu=1,kare=[(0,dict(be=-.42,eg=-.05,kr=(.10,-.70,.72),ar=(.02,-.55,.85),hr=(.0,-.75,.65),pr=.35,kl=(.22,-.25,-1),al=(-.25,-1,.05),hl=(-.3,-1,.25),pl=.25)),(1.2,dict(be=-.46,eg=-.07,by=.06,kr=(.05,-.62,.80),ar=(.0,-.30,1),hr=(.0,-.5,.85),pr=.10,kl=(.22,-.25,-1),al=(-.25,-1,.05),hl=(-.3,-1,.25),pl=.25)),(1.9,dict(be=-.40,eg=-.04,kr=(.05,-.62,.74),ar=(.0,-.36,1),hr=(.0,-.6,.8),pr=.70,kl=(.22,-.25,-1),al=(-.25,-1,.05),hl=(-.3,-1,.25),pl=.25)),(3.2,dict(be=-.42,eg=-.05,kr=(.10,-.70,.72),ar=(.02,-.55,.85),hr=(.0,-.75,.65),pr=.35,kl=(.22,-.25,-1),al=(-.25,-1,.05),hl=(-.3,-1,.25),pl=.25))]),
+   'selam':dict(kare=[(0,{}),(1.0,dict(eg=.10,be=.10,**KALP)),(1.9,dict(eg=.30,be=.30,**KALP)),(3.0,dict(eg=.12,be=.12,**KALP)),(4.2,dict(eg=.06,be=.06,**KALP))]),
+   'boyun':dict(kare=[(0,{}),(1.2,dict(be=.46,eg=.10,**KAVUS)),(2.6,dict(be=.42,eg=.10,**KAVUS)),(3.5,dict(be=.10,eg=.04,**{**KA_,'al':(.10,-1,.10),'ar':(.10,-1,.10)})),(4.7,dict(be=.06,by=-.18,eg=.04,**{**KA_,'al':(.22,-1,-.05),'ar':(.22,-1,-.05)})),(6.2,dict(be=.16,eg=.05,**{**KA_,'al':(.12,-1,-.15),'ar':(.12,-1,-.15)}))]),
+   'hayir':dict(canli=0,kare=[(0,dict(be=.06)),(.5,dict(by=.34,be=.06)),(.95,dict(by=-.34,be=.06)),(1.4,dict(by=.28,be=.05,kr=(.30,-.35,-1),ar=(.10,-1,.45),hr=(.05,-.55,1),pr=.05)),(1.9,dict(by=-.18,kr=(.30,-.35,-1),ar=(.35,-1,.45),hr=(.25,-.5,1),pr=.05)),(2.5,dict(kr=(.30,-.35,-1),ar=(.10,-1,.42),hr=(.05,-.55,1),pr=.05)),(4.2,dict(be=.12))]),
+   'yuz':dict(canli=0,kare=[(0,dict(be=.12)),(.9,dict(be=.42,eg=.12,kl=(.30,-.85,-.52),kr=(.30,-.85,-.52),al=(-.44,-.02,1),ar=(-.44,-.02,1),hl=(-.18,.30,1),hr=(-.18,.30,1),pl=.10,pr=.10)),(2.6,dict(be=.50,eg=.16,by=.05,kl=(.30,-.85,-.52),kr=(.30,-.85,-.52),al=(-.44,-.02,1),ar=(-.44,-.02,1),hl=(-.18,.30,1),hr=(-.18,.30,1),pl=.10,pr=.10)),(4.0,dict(be=.40,eg=.14,by=-.05,kl=(.28,-.60,-.80),kr=(.28,-.60,-.80),al=(-.35,-.60,.75),ar=(-.35,-.60,.75),hl=(-.12,-.20,1),hr=(-.12,-.20,1),pl=.15,pr=.15))]),
+   'kapi':dict(kare=[(0,dict(be=-.10)),(1.0,dict(be=-.06,kr=(.14,-.95,-.25),ar=(-.05,-.75,.75),hr=(-.05,-.95,.55),pr=1.0)),(2.6,dict(be=-.10,kr=(.14,-.95,-.20),ar=(-.05,-.80,.72),hr=(-.05,-.95,.50),pr=1.0)),(4.2,dict(be=.22,eg=.05))]),
+  }),
+ dervis=dict(tip='uzun',yas=.22,yuz=[('nose/nose-scale-vert-incr',.35),('nose/nose-point-down',.3),('head/head-rectangular',.45),('cheek/*-cheek-bones-incr',.25),('chin/chin-width-incr',.3),('eyes/*-eye-corner2-down',.4)],kil=(.020,.010,.005),sayi=22000,goz=(.13,.07,.03),ten=(.55,.31,.20),
+  renk=dict(entari=(.40,.35,.27),yelek=(.12,.09,.06),kusak=(.10,.07,.045),sarik=(.5,.42,.3),kulah=(.42,.34,.24),salvar=(.25,.21,.15)),kulah=.145,klip=dict(DERV)),
+ pir=dict(tip='uzun',yas=.62,yuz=[('nose/nose-hump-incr',.7),('nose/nose-scale-vert-incr',.3),('nose/nose-width1-incr',.3),('head/head-oval',.7),('cheek/*-cheek-volume-decr',.6),('eyes/*-eye-bag-incr',.7),('forehead/forehead-scale-vert-incr',.3)],kil=(.17,.15,.13),sayi=22000,uzunsakal=1.7,goz=(.08,.05,.03),ten=(.46,.26,.165),
+  renk=dict(entari=(.27,.20,.13),yelek=(.07,.085,.06),kusak=(.20,.15,.09),sarik=(.5,.42,.3),kulah=(.36,.28,.19),salvar=(.16,.12,.08)),kulah=.15,klip=dict(DERV)),
+ hacibektas=dict(tip='koylu',yas=.92,yuz=[('nose/nose-hump-incr',.35),('nose/nose-scale-vert-incr',.25),('head/head-oval',.6),('cheek/*-cheek-volume-decr',.35),('eyes/*-eye-bag-incr',.5),('mouth/mouth-angles-up',.35),('eyes/*-eye-corner2-down',.35)],kil=(.78,.75,.70),sayi=40000,uzunsakal=3.3,goz=(.09,.06,.04),ten=(.55,.33,.225),
+  renk=dict(entari=(.60,.56,.47),yelek=(.040,.058,.034),kusak=(.16,.12,.07),sarik=(.045,.085,.04),kulah=(.50,.43,.32),salvar=(.40,.35,.26)),kulah=.165,dilim=.05,salbol=.045,sarikbicim=(4,.006,.007,.011,.011),klip=dict(OTUR)),
+ kadi=dict(tip='koylu',salbol=.045,yas=.66,yuz=[('nose/nose-hump-incr',.6),('head/head-square',.5),('head/head-fat-incr',.35),('eyebrows/eyebrows-trans-down',.3)],kil=(.10,.085,.075),sayi=26000,uzunsakal=1.9,goz=(.08,.045,.02),ten=(.52,.30,.19),
+  renk=dict(entari=(.20,.035,.028),yelek=(.035,.045,.075),kusak=(.42,.30,.11),salvar=(.11,.03,.025),sarik=(.72,.69,.62)),sarikbicim=(15,.016,.050,.020,.0085),klip={'otur':OTUR['otur'],'anlat':OTUR['anlat']}),
+)

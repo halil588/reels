@@ -1,6 +1,7 @@
 """Anadolu bozkırı (13. yy): yol, ot, köy, kuru tarla, alıç ağacı, dergâh, oda, kitap; öküz, derviş, çuval. arap.py'den sonra yüklenir."""
 for _o in S.objects:
     if 'g' not in _o:_o['g']='DIS'
+HAVA['ikindi']=((.58,.40,.26),(.34,.31,.33),(.09,.16,.30),1.05,(1,.67,.40),4.7,70,-50)
 def yolx(y):return 1.1*math.sin(y*.045)*min(1,max(0,(y-6)/20))
 def zb(x,y):
     r=math.hypot(x,y-20);k=min(1,max(0,(r-42)/70));k=k*k*(3-2*k)

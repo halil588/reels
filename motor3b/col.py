@@ -192,7 +192,7 @@ def hava(h):
                     for l in x.inputs[2].links:
                         if l.from_node.type=='EMISSION':l.from_node.inputs[0].default_value=(*f,1)
     for x in TOZE:x.inputs[0].default_value=(*[c*.85 for c in f],1)
-    S.view_settings.exposure={'sabah':-.15,'gun':-.1,'aksam':0.,'gece':1.}[h];D={'sabah':.0075,'gun':.0055,'aksam':.009,'gece':.010}[h]
+    S.view_settings.exposure={'sabah':-.15,'gun':-.1,'aksam':0.,'gece':1.}.get(h,-.05);D={'sabah':.0075,'gun':.0055,'aksam':.009,'gece':.010}.get(h,.0065)
     for m in bpy.data.materials:
         if m.use_nodes:
             for x in m.node_tree.nodes:
