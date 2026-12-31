@@ -1,7 +1,7 @@
 {
  "id": "mihriban",
  "tur": "hikaye",
- "durum": "onaylandi",
+ "durum": "beklemede",
  "sahne": "mihriban",
  "hiz": 0.8,
  "turku": 20,
@@ -94,7 +94,8 @@
    "ara": 1.0
   }
  ],
- "yayin": "2027-01-22T12:00",
  "kontrol": "tamam",
- "turku_eklendi": true
+ "turku_eklendi": true,
+ "eski_yayin": "2027-01-22T12:00",
+ "not": "31.12.2026: Eserin sahibi belli, kayıt izni yok; Halil İbrahim yerine başka türkü konmasını istedi. İzin olmadan paylaşılmaz."
 }
