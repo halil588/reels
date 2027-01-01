@@ -13,7 +13,7 @@ concurrency:
 jobs:
   plan:
     runs-on: ubuntu-latest
-    outputs: { film: "${{ steps.p.outputs.film }}", id: "${{ steps.p.outputs.id }}", liste: "${{ steps.p.outputs.liste }}", n: "${{ steps.p.outputs.n }}" }
+    outputs: { film: "${{ steps.p.outputs.film }}", id: "${{ steps.p.outputs.id }}", liste: "${{ steps.p.outputs.liste }}", n: "${{ steps.p.outputs.n }}", boyut: "${{ steps.p.outputs.boyut }}" }
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2 }
@@ -24,7 +24,7 @@ jobs:
           import json,re,sys
           d=json.load(open(sys.argv[1]))
           assert re.fullmatch(r"[a-z0-9_]+",d["film"]) and re.fullmatch(r"[a-z0-9-]+",d["id"])
-          n=int(d["parca"]); print(f"film={d['film']}\nid={d['id']}\nn={n}\nliste={json.dumps(list(range(n)))}")
+          n=int(d["parca"]); print(f"film={d['film']}\nid={d['id']}\nboyut={'1280 720' if d.get('yatay') else '720 1280'}\nn={n}\nliste={json.dumps(list(range(n)))}")
           P
   ciz:
     needs: plan
@@ -45,7 +45,7 @@ jobs:
           python -c "import bpy" || { sudo apt-get update -q; sudo apt-get install -yq libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libxxf86vm1 libxfixes3 libegl1; python -c "import bpy"; }
       - name: Ciz
         shell: bash
-        run: python motor3b/ciz.py ${{ needs.plan.outputs.film }} parca ${{ matrix.i }} ${{ needs.plan.outputs.n }} 720 1280 8 | grep -E "SURE|BITTI"
+        run: python motor3b/ciz.py ${{ needs.plan.outputs.film }} parca ${{ matrix.i }} ${{ needs.plan.outputs.n }} ${{ needs.plan.outputs.boyut }} 8 | grep -E "SURE|BITTI"
       - uses: actions/upload-artifact@v4
         with: { name: "p${{ matrix.i }}", path: "cikti3b/p_*.mp4", retention-days: 3, if-no-files-found: error }
   birlestir:
