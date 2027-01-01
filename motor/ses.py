@@ -2,7 +2,8 @@
 import os, io, time, json, urllib.request, urllib.parse, urllib.error
 import numpy as np, soundfile as sf
 API = "https://api.cartesia.ai"; SR = 44100
-AD = os.environ.get("CARTESIA_SES_ADI", "Halil ibrahim Alsancak")  # 24 Aralık 2026'da seçilen yeni klon ses
+AD = os.environ.get("CARTESIA_SES_ADI", "Halil ibrahim Alsancak")  # 24 Aralık 2026'da seçilen klon ses (kısa videolar)
+MASAL = "18bb61bb-1bae-4f37-9d8b-aadf3be8678c"  # 1 Ocak 2027 masal sesi: aynı adı taşır, yalnız uzun anlatılarda kimliğiyle kullanılır
 
 def _istek(yol, govde=None):
     h = {"Authorization": "Bearer " + os.environ["CARTESIA_API_KEY"].strip(), "Cartesia-Version": "2026-08-14",
@@ -18,6 +19,7 @@ def _istek(yol, govde=None):
 
 def ses_bul():
     v = json.loads(_istek("/voices?is_owner=true&limit=100"))["data"]
+    v = [x for x in v if x["id"] != MASAL]
     if not v: raise SystemExit("Bu Cartesia hesabında klon ses bulunamadı.")
     sade = lambda a: "".join(c for c in a.lower().replace("i̇", "i").replace("ı", "i") if c.isalnum())
     u = [x for x in v if sade(AD) in sade(x["name"])]; u.sort(key=lambda x: x.get("created_at") or "", reverse=True)  # aynı adda en yenisi

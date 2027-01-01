@@ -10,4 +10,5 @@ def yaz(ad, sid, hiz):
     y = np.clip(np.concatenate(o), -1, 1); sf.write(f"{cik}/{ad}.wav", y, ses.SR, subtype="PCM_16"); print(ad, round(len(y) / ses.SR, 1), "sn")
 n = os.path.splitext(os.path.basename(sys.argv[1]))[0]
 for h in d["hizlar"]: yaz(f"{n}-hiz{int(h * 100)}", d["ses"], h)
+for x in json.loads(ses._istek("/voices?is_owner=true&limit=100"))["data"]: print("-", x["name"], x["id"][:8], x.get("created_at"))
 if d.get("eski_ses"): yaz(f"{n}-eski", ses.ses_bul(), .8)
