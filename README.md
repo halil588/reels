@@ -47,3 +47,4 @@
 - Kişi üretimi güncel (31.12.2026): `kisi/kaynak/kisi_yap.py <ad>` (tanımlar `kisiler.py`, kıyafet `giy2.py`, hızlı bakış `sahne.py`). Hazır kişiler: `yunus`, `dervis`, `pir`, `hacibektas`, `kadi`. Klipler `Gercek.oyna(klip,saniye,x,y,rz)`, yürüyüş `Gercek.yuru(...)`, geçiş `karis=`. Gerçekçi öküz: `okuz2.py` (`Okuz2`). Halil İbrahim dik/düz yürüyüş istedi (`NORM`, `poz`).
 - Yatay uzun video: `isler3b/<id>.json` içine `"yatay": true`; görüntü `motor3b/kur_yatay.py`, sobalı oda ve boş yeryüzü `motor3b/filmler/masal0.py` (deneme, yayınlanmaz).
 - Uzun anlatılarda ses her zaman önde: rüzgâr yok denecek kadar az (`taban` 0, esinti en çok 0,002), soba çıtırtısı en çok 0,010. Kullanıcı ilk denemede rüzgârı fazla buldu (1 Ocak 2027).
+- Anlatan dede peygamber sanılmasın: dedenin göründüğü karede üstüne tek başına peygamber adı yazılmaz; "Dede anlatıyor" yazılır.

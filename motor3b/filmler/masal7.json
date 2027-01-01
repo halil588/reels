@@ -1,0 +1,98 @@
+{
+ "id": "masal-baslangic",
+ "sure": 44.0,
+ "zaman": [
+  [
+   0.46,
+   2.54
+  ],
+  [
+   3.26,
+   5.7
+  ],
+  [
+   6.76,
+   10.22
+  ],
+  [
+   11.28,
+   13.64
+  ],
+  [
+   13.92,
+   16.4
+  ],
+  [
+   17.44,
+   19.66
+  ],
+  [
+   20.4,
+   23.88
+  ],
+  [
+   24.86,
+   26.14
+  ],
+  [
+   26.96,
+   32.22
+  ],
+  [
+   33.42,
+   36.68
+  ],
+  [
+   37.46,
+   40.58
+  ]
+ ],
+ "metin": [
+  "Gel, sobaya biraz yaklaş.",
+  "Dışarısı soğuk, gece uzun.",
+  "Bu gece sana en eski hikâyeyi anlatacağım.",
+  "Ondan önce anlatılacak hikâye yoktu.",
+  "Çünkü dinleyecek insan yoktu.",
+  "Ne köy vardı, ne yol.",
+  "Ne bir baca tüterdi, ne bir çocuk gülerdi.",
+  "Sonra bir şey oldu.",
+  "Ve o gün olanın izi, bugün senin de benim de içimizde duruyor.",
+  "Hani gece yatakta “keşke” dersin ya.",
+  "İşte o duygunun ilk sahibini anlatacağım."
+ ],
+ "kanca": "İlk insanın ilk gözyaşı",
+ "alt": "Hz. Âdem",
+ "altsatir": "Dede anlatıyor · Hz. Âdem kıssası",
+ "kapak": "Başlıyoruz",
+ "kapak_boy": 140,
+ "kaynak": "Kaynak: Kur'an-ı Kerim, Bakara Suresi, 30-38. ayetler",
+ "bitis": [
+  "Hz. Âdem kıssası yakında YouTube'da",
+  "Takip et: Alsancak Halil İbrahim"
+ ],
+ "kapanis": 41.2,
+ "hava": "yok",
+ "ust_karart": 0.3,
+ "taban": 0,
+ "anlatim": "https://raw.githubusercontent.com/halil588/reels/main/sesdeneme/masal0-ses.m4a",
+ "efekt": [
+  [
+   "ates",
+   0,
+   10.9,
+   0.01
+  ],
+  [
+   "ates",
+   32.7,
+   43.8,
+   0.01
+  ],
+  [
+   "esinti",
+   10.5,
+   33.2,
+   0.002
+  ]
+ ]
+}

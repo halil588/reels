@@ -38,7 +38,7 @@ yy,xx=np.mgrid[:H,:W].astype('f4');VIG=(1-.38*np.clip((((xx/W-.5)/.75)**2+((yy/H
 gn=[R.normal(0,1.5,(H//2,W//2)).astype('f4') for _ in range(6)]
 class Film:
     def __init__(f,ad,sure):
-        x=json.load(open(KOK/f'motor3b/filmler/{ad}.json',encoding='utf8'));f.sure=sure;Z=x['zaman'];n=len(Z);f.toz=x.get('hava')=='toz';f.us=x.get('ust_karart',0);f.ad=txt([('Alsancak Halil İbrahim',262,36,(235,235,235),FR)]);f.Y=[]
+        x=json.load(open(KOK/f'motor3b/filmler/{ad}.json',encoding='utf8'));f.sure=sure;Z=x['zaman'];n=len(Z);f.toz=x.get('hava') in('toz','yok');f.tane=x.get('hava')!='yok';f.us=x.get('ust_karart',0);f.ad=txt([('Alsancak Halil İbrahim',262,36,(235,235,235),FR)]);f.Y=[]
         for i,(m,(a,b)) in enumerate(zip(x['metin'],Z)):
             bit=min(b+.6,Z[i+1][0]-.1 if i+1<n else 1e9)
             if i==0:l=bol(x['kanca'],92,960);it=[(s,360+98*j,92,G,FN) for j,s in enumerate(l)]+[(x.get('altsatir') or x['alt']+' türküsünün hikâyesi',345+98*len(l),44,BY,FR)];a=.35
@@ -56,7 +56,7 @@ class Film:
         x=255*(np.clip(x,0,255)/255)**.90*(VIG**.55 if f.toz else VIG)
         if f.toz:g=x.mean(2,keepdims=True);x=g+(x-g)*1.16
         x*=1-f.us*np.clip(1-np.abs(yy[...,None]/H-.21)/.24,0,1)
-        q=kar(t,f.toz)[...,None]*(.42 if f.toz else .8);x=x*(1-q)+np.array([190,222,245] if f.toz else [245,238,230],'f4')*q+cv2.resize(gn[int(t*30)%6],(W,H))[...,None]
+        q=kar(t,f.toz)[...,None]*(.42 if f.toz else .8)*f.tane;x=x*(1-q)+np.array([190,222,245] if f.toz else [245,238,230],'f4')*q+cv2.resize(gn[int(t*30)%6],(W,H))[...,None]
         f.yaz(x,f.ad,.9)
         for a,b,T in f.Y:
             if a<=t<=b:f.yaz(x,T,min(1,(t-a)/.35,(b-t)/.3))
