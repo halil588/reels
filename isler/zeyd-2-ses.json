@@ -1,0 +1,61 @@
+{
+ "id": "zeyd-2-ses",
+ "tur": "ses",
+ "durum": "test",
+ "not": "3B Zeyd bin Hârise 2. bölümün anlatımı (metni Halil İbrahim 1-2 Ocak 2027 gecesi onayladı). Yalnız ses; paylaşılmaz.",
+ "hiz": 0.8,
+ "cumleler": [
+  {
+   "oku": "Babası kollarını açmış bekliyordu. Zeyd gidebilirdi, artık serbestti.",
+   "ara": 1.2
+  },
+  {
+   "oku": "Ama Zeyd gitmedi. Peygamber Efendimizin yanında kalmayı seçti.",
+   "ara": 1.4
+  },
+  {
+   "oku": "Bunun üzerine Peygamber Efendimiz onu Kâbe'nin yanına götürdü.",
+   "ara": 1.0
+  },
+  {
+   "oku": "Oradakilere seslendi. Şahit olun, Zeyd benim oğlumdur.",
+   "ara": 1.0
+  },
+  {
+   "oku": "O benim mirasçım, ben de onun mirasçısıyım.",
+   "ara": 1.4
+  },
+  {
+   "oku": "Panayırda köle diye satılan çocuk, artık hürdü.",
+   "ara": 1.4
+  },
+  {
+   "oku": "Peygamberlik gelince, ilk iman edenlerden biri Zeyd oldu.",
+   "ara": 1.3
+  },
+  {
+   "oku": "Sonra zor günler geldi. Taif'te Peygamber Efendimizi taşa tuttular.",
+   "ara": 1.1
+  },
+  {
+   "oku": "Yanında Zeyd vardı. Kendi vücudunu ona siper etti.",
+   "ara": 1.1
+  },
+  {
+   "oku": "Taşlar Zeyd'e geldi, yaralandı. Ama önünden çekilmedi.",
+   "ara": 1.4
+  },
+  {
+   "oku": "Ve adı Kur'an'da geçen tek sahabe o oldu.",
+   "ara": 1.4
+  },
+  {
+   "oku": "Bir gün Peygamber Efendimiz ona bir sancak verdi.",
+   "ara": 1.1
+  },
+  {
+   "oku": "Zeyd şehit olursa sancağı Cafer alsın, dedi. Peki o gün ne oldu?",
+   "ara": 1.0
+  }
+ ]
+}
