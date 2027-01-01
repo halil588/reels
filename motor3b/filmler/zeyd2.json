@@ -1,0 +1,144 @@
+{
+ "id": "zeyd-2",
+ "sure": 88.3,
+ "zaman": [
+  [
+   0.6,
+   7.16
+  ],
+  [
+   8.36,
+   13.677
+  ],
+  [
+   15.077,
+   20.484
+  ],
+  [
+   21.484,
+   27.609
+  ],
+  [
+   28.609,
+   32.951
+  ],
+  [
+   34.351,
+   38.313
+  ],
+  [
+   39.713,
+   45.11
+  ],
+  [
+   46.41,
+   53.359
+  ],
+  [
+   54.459,
+   58.959
+  ],
+  [
+   60.059,
+   65.386
+  ],
+  [
+   66.786,
+   70.999
+  ],
+  [
+   72.399,
+   77.094
+  ],
+  [
+   78.194,
+   84.731
+  ]
+ ],
+ "metin": [
+  "Babası kollarını açmış bekliyordu. Zeyd gidebilirdi, artık serbestti.",
+  "Ama Zeyd gitmedi. Peygamber Efendimizin yanında kalmayı seçti.",
+  "Bunun üzerine Peygamber Efendimiz onu Kâbe’nin yanına götürdü.",
+  "Oradakilere seslendi: “Şahit olun, Zeyd benim oğlumdur.”",
+  "“O benim mirasçım, ben de onun mirasçısıyım.”",
+  "Panayırda köle diye satılan çocuk, artık hürdü.",
+  "Peygamberlik gelince, ilk iman edenlerden biri Zeyd oldu.",
+  "Sonra zor günler geldi. Tâif’te Peygamber Efendimizi taşa tuttular.",
+  "Yanında Zeyd vardı. Kendi vücudunu ona siper etti.",
+  "Taşlar Zeyd’e geldi, yaralandı. Ama önünden çekilmedi.",
+  "Ve adı Kur’an’da geçen tek sahabe o oldu.",
+  "Bir gün Peygamber Efendimiz ona bir sancak verdi.",
+  "“Zeyd şehit olursa sancağı Cafer alsın” dedi. Peki o gün ne oldu?"
+ ],
+ "kanca": "Babasına döndü mü?",
+ "alt": "Zeyd bin Hârise",
+ "altsatir": "Zeyd bin Hârise · 2. Bölüm",
+ "kapak": "Zeyd bin Hârise",
+ "kapak_boy": 112,
+ "kaynak": "Kaynak: TDV İslâm Ansiklopedisi",
+ "bitis": [
+  "Mûte günü 3. bölümde",
+  "Takip et: Alsancak Halil İbrahim"
+ ],
+ "kapanis": 85.2,
+ "hava": "toz",
+ "ust_karart": 0.24,
+ "anlatim": "https://raw.githubusercontent.com/halil588/reels/videolar/zeyd-2-ses.mp4",
+ "efekt": [
+  [
+   "esinti",
+   0,
+   87,
+   0.005
+  ],
+  [
+   "kalabalik",
+   21.0,
+   28.2,
+   0.03
+  ],
+  [
+   "esinti",
+   34,
+   39.5,
+   0.014
+  ],
+  [
+   "kalabalik",
+   46,
+   53.8,
+   0.05
+  ],
+  [
+   "esinti",
+   54,
+   66,
+   0.018
+  ],
+  [
+   "esinti",
+   66.4,
+   72,
+   0.01
+  ],
+  [
+   "esinti",
+   72,
+   82,
+   0.014
+  ],
+  [
+   "can",
+   82,
+   87,
+   0.03
+  ],
+  [
+   "at",
+   82.3,
+   87,
+   0.05,
+   0.02
+  ]
+ ]
+}
