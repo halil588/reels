@@ -11,4 +11,6 @@ def yaz(ad, sid, hiz):
 n = os.path.splitext(os.path.basename(sys.argv[1]))[0]
 for h in d["hizlar"]: yaz(f"{n}-hiz{int(h * 100)}", d["ses"], h)
 for x in json.loads(ses._istek("/voices?is_owner=true&limit=100"))["data"]: print("-", x["name"], x["id"][:8], x.get("created_at"))
+for on in d.get("digerleri", []):
+    x = next(x for x in json.loads(ses._istek("/voices?is_owner=true&limit=100"))["data"] if x["id"].startswith(on)); yaz(f"{n}-diger-{on}", x["id"], .8)
 if d.get("eski_ses"): yaz(f"{n}-eski", ses.ses_bul(), .8)

@@ -1,4 +1,4 @@
-{"ses": "18bb61bb-1bae-4f37-9d8b-aadf3be8678c", "hizlar": [0.8, 0.72], "eski_ses": true, "tur": 2,
+{"ses": "18bb61bb-1bae-4f37-9d8b-aadf3be8678c", "hizlar": [0.8, 0.72], "eski_ses": true, "tur": 3, "digerleri": ["1d6d0b64"],
  "parcalar": [["Gel, sobaya biraz yaklaş. Dışarısı soğuk, gece uzun.", 0.9],
  ["Bu gece sana en eski hikâyeyi anlatacağım. Ondan önce anlatılacak hikâye yoktu. Çünkü dinleyecek insan yoktu.", 0.9],
  ["Ne köy vardı, ne yol. Ne bir baca tüterdi, ne bir çocuk gülerdi.", 0.9],
