@@ -3,7 +3,7 @@ import sys,json,pathlib,numpy as np,scipy.io.wavfile as w
 from scipy.signal import butter,sosfilt,fftconvolve
 x=json.load(open(pathlib.Path(__file__).parent/f'filmler/{sys.argv[1]}.json',encoding='utf8'));r,a=w.read(sys.argv[2]);a=a/32768;n=len(a);t=np.arange(n)/r;R=np.random.default_rng(1);fx=np.zeros((n,2))
 def bp(x,l,h):return sosfilt(butter(2,[l,h],'band',fs=r,output='sos'),x,axis=0)
-z=bp(R.normal(size=(n,2)),90,600);fx+=z/z.std()*(.008*(1+.5*np.sin(.7*t)+.3*np.sin(1.9*t+1)))[:,None]
+z=bp(R.normal(size=(n,2)),90,600);fx+=z/z.std()*(x.get('taban',.008)*(1+.5*np.sin(.7*t)+.3*np.sin(1.9*t+1)))[:,None]
 def koy(y,p,g,pan=.3):
     i=int(p*r);y=y[:max(0,n-i)];fx[i:i+len(y),0]+=y*g*(1-pan*.5);fx[i:i+len(y),1]+=y*g*(1+pan*.5)
 def duduk(p,d,g,uzak=.6):
