@@ -1,0 +1,27 @@
+name: Ses denemesi
+on:
+  push:
+    branches: [main]
+    paths: ["sesdeneme/*.json"]
+permissions:
+  contents: write
+jobs:
+  dene:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q numpy soundfile
+      - name: Oku
+        env:
+          CARTESIA_API_KEY: ${{ secrets.CARTESIA_API_KEY }}
+        run: |
+          mkdir -p /tmp/c; : > /tmp/c/rapor.txt
+          for f in sesdeneme/*.json; do python motor/sesdeneme.py "$f" /tmp/c 2>&1 | tail -n 12 | tee -a /tmp/c/rapor.txt; done
+      - name: Kaydet
+        run: |
+          git config user.name "reels-otomasyon"; git config user.email "actions@users.noreply.github.com"
+          git checkout -q --orphan ses-deneme; git rm -rfq . ; cp /tmp/c/* .; git add *.wav *.txt 2>/dev/null || git add rapor.txt
+          git commit -qm "Ses denemesi"; git push -q -f origin ses-deneme
