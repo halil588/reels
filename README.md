@@ -15,8 +15,8 @@
 - `durum: "beklemede"`: bu plan yüzünden ertelenen hazır videolar (`eski_yayin` eski saati). Halil İbrahim istemeden paylaşılmaz.
 - Çarko, Halil İbrahim istediği için türküsüz paylaşılır.
 - Dolu günler: Osmanlı ve asr-ı saadet 29.12.2026'ya, türküler 24.01.2027'ye kadar.
-- Ses: bütün videolarda "Halil ibrahim Alsancak" klonu, sonic-3.6, hız 0,8, ses düzeyi 1,2. Yeni işlerde `hiz` 0.8 yazılır.
-- Masal sesi (1 Ocak 2027): uzun YouTube anlatıları için ayrı klon, kimliği `motor/ses.py` içinde `MASAL`. Kısa videolarda kullanılmaz. Kullanıcı 1 Ocak 2027'de "normal" örneği seçti: hız 0,8, kalınlaştırma ve yavaşlatma yok.
+- Ses: 1 Ocak 2027'den sonra üretilen BÜTÜN videolarda (kısa ve uzun) kullanıcının yeni kalın sesi; kimliği `motor/ses.py` içinde `SES`. sonic-3.6, hız 0,8, ses düzeyi 1,2, kalınlaştırma yok. Önceki videolar eski sesle kalır.
+- Uzun YouTube anlatıları (yatay, ~10 dk, büyüklere): 1. metin Hz. Âdem kullanıcı tarafından 1 Ocak 2027'de onaylandı; metin https://claude.ai/artifact/6Uy69kR9mouzsT8DhsvKHK. Video kota yenilenip kullanıcı "başla" deyince.
 - Üretim: `isler/` değişince GitHub Actions sesi (Cartesia, klon ses) ve videoyu üretir, `videolar` dalına koyar.
 - Paylaşım: zamanlanmış görev 08.00, 12.00, 16.00, 18.00 ve 20.00'de saati gelen işi Instagram ve TikTok'a koyar ve dosyaya işler.
 - TikTok: yeni videolar Instagram ile aynı çalışmada orada da paylaşılır (`tiktok` alanı). Eskilerin sırası `diger-platformlar.json` dosyasındadır. 

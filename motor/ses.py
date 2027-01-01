@@ -2,8 +2,7 @@
 import os, io, time, json, urllib.request, urllib.parse, urllib.error
 import numpy as np, soundfile as sf
 API = "https://api.cartesia.ai"; SR = 44100
-AD = os.environ.get("CARTESIA_SES_ADI", "Halil ibrahim Alsancak")  # 24 Aralık 2026'da seçilen klon ses (kısa videolar)
-MASAL = "18bb61bb-1bae-4f37-9d8b-aadf3be8678c"  # 1 Ocak 2027 masal sesi: aynı adı taşır, yalnız uzun anlatılarda kimliğiyle kullanılır
+SES = "18bb61bb-1bae-4f37-9d8b-aadf3be8678c"  # 1 Ocak 2027: bütün videolarda bu ses. Eskisi (24 Aralık 2026): 60766956 ile başlar
 
 def _istek(yol, govde=None):
     h = {"Authorization": "Bearer " + os.environ["CARTESIA_API_KEY"].strip(), "Cartesia-Version": "2026-08-14",
@@ -18,14 +17,8 @@ def _istek(yol, govde=None):
             raise SystemExit(f"Cartesia hatası {e.code}: {ayrinti}")
 
 def ses_bul():
-    v = json.loads(_istek("/voices?is_owner=true&limit=100"))["data"]
-    v = [x for x in v if (x.get("created_at") or "")[:10] < "2027-01-01"]  # 1 Ocak 2027 ve sonrası masal sesleri; kısa videolar 24 Aralık sesinde kalır
-    if not v: raise SystemExit("Bu Cartesia hesabında klon ses bulunamadı.")
-    sade = lambda a: "".join(c for c in a.lower().replace("i̇", "i").replace("ı", "i") if c.isalnum())
-    u = [x for x in v if sade(AD) in sade(x["name"])]; u.sort(key=lambda x: x.get("created_at") or "", reverse=True)  # aynı adda en yenisi
-    if not u: u = [x for x in v if "alsancak" in sade(x["name"])]  # yeni ad bulunamazsa yayın aksamasın
-    if not u and len(v) > 1: raise SystemExit(f"Adında '{AD}' geçen klon ses yok; hesapta {len(v)} ses var.")
-    print("Klon ses bulundu:", (u or v)[0]["name"], (u or v)[0]["id"][:8]); return (u or v)[0]["id"]
+    """Bütün videoların sesi: 1 Ocak 2027'de kullanıcının seçtiği klon (kimlikle, çünkü hesapta aynı adı taşıyan başka sesler var)."""
+    x = json.loads(_istek("/voices/" + SES)); print("Klon ses bulundu:", x["name"], SES[:8]); return SES
 
 def oku(metin, sesid, hiz=0.8):
     b = _istek("/tts/bytes", {"model_id": "sonic-3.6", "transcript": metin, "voice": {"id": sesid}, "language": "tr",
