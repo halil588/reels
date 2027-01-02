@@ -1,0 +1,63 @@
+{
+ "id": "gunah-02-giybet",
+ "tur": "bilgi",
+ "durum": "test",
+ "sahne": "h_giybet",
+ "hiz": 0.8,
+ "kanca": "“Ama doğru söylüyorum” deme",
+ "ust": "Küçük görünen büyük günahlar · 2",
+ "alt": "",
+ "bitis": [
+  "Birini anacaksan hayırla an",
+  "Devamı gelecek"
+ ],
+ "kaynak": "Müslim, Birr 70",
+ "simge": "cami",
+ "cumleler": [
+  {
+   "oku": "Birini arkasından çekiştirdin.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.6
+  },
+  {
+   "oku": "Sonra, ama doğru söylüyorum, dedin.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Peygamber Efendimize de bu soruldu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "Buyurdu ki, dediğin onda varsa gıybet ettin.",
+   "yazi": "“Dediğin onda varsa gıybet ettin,",
+   "ayet": "Müslim, Birr 70",
+   "ara": 0.7
+  },
+  {
+   "oku": "Yoksa, iftira ettin.",
+   "yazi": "yoksa iftira ettin.”",
+   "ayet": "Müslim, Birr 70",
+   "ara": 1.2
+  },
+  {
+   "oku": "Yani doğru olması seni kurtarmaz.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Bugün birini anacaksan, hayırla an.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ],
+ "yalniz": "youtube",
+ "youtube_baslik": "“Ama doğru söylüyorum” deme 🗣️ Gıybet",
+ "paylasim": "“Ama doğru söylüyorum” demek seni kurtarır mı? 🗣️\nKüçük görünen büyük günahlar, 2. bölüm\n\nMüslim, Birr 70\nSence en zor bırakılan alışkanlık bu mu? Yorumlara yaz 👇\n\n#hadis #gıybet #günah #dedikodu #islam #dinibilgiler"
+}

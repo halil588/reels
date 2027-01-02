@@ -1,0 +1,63 @@
+{
+ "id": "hadis-06-tas",
+ "tur": "bilgi",
+ "durum": "test",
+ "sahne": "h_tas",
+ "hiz": 0.8,
+ "kanca": "İmanın en kolay işi nedir?",
+ "ust": "Bir Hadis",
+ "alt": "",
+ "bitis": [
+  "Bugün bir taş da sen kaldır",
+  "Her gün bir hadis"
+ ],
+ "kaynak": "Buhârî, Îmân 3 · Müslim, Îmân 58",
+ "simge": "cami",
+ "cumleler": [
+  {
+   "oku": "İmanın en kolay işi nedir, biliyor musun?",
+   "yazi": "",
+   "ayet": "",
+   "ara": 1.0
+  },
+  {
+   "oku": "Peygamber Efendimiz buyurdu.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  },
+  {
+   "oku": "İman yetmiş küsur şubedir.",
+   "yazi": "“İman yetmiş küsur şubedir.",
+   "ayet": "Buhârî, Îmân 3 · Müslim, Îmân 58",
+   "ara": 0.7
+  },
+  {
+   "oku": "En aşağısı, eziyet veren şeyi yoldan kaldırmaktır.",
+   "yazi": "En aşağısı, eziyet veren şeyi yoldan kaldırmaktır.”",
+   "ayet": "Buhârî, Îmân 3 · Müslim, Îmân 58",
+   "ara": 1.2
+  },
+  {
+   "oku": "Yani yerdeki bir taşı kenara çekmen bile imandandır.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Küçük deyip geçme.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.9
+  },
+  {
+   "oku": "Bugün yolda bir cam, bir diken görürsen, birinin canı yanmadan kaldır.",
+   "yazi": "",
+   "ayet": "",
+   "ara": 0.8
+  }
+ ],
+ "yalniz": "youtube",
+ "youtube_baslik": "İmanın en kolay işi nedir? 🪨 Bir Hadis",
+ "paylasim": "İmanın en kolay işi nedir, biliyor musun? 🪨\nBelki bugün yanından geçip gittin.\n\nBuhârî, Îmân 3 · Müslim, Îmân 58\nYoldan bir şey kaldırdığın oldu mu? Yorumlara yaz 👇\n\n#hadis #peygamberefendimiz #iman #iyilik #islam #dinibilgiler"
+}
