@@ -1,7 +1,7 @@
 {
  "id": "hekimoglu",
  "tur": "hikaye",
- "durum": "onaylandi",
+ "durum": "paylasildi",
  "sahne": "hekimoglu",
  "hiz": 0.8,
  "turku": 20,
@@ -102,5 +102,8 @@
  "yayin": "2027-01-02T12:00",
  "paylasim": "Onu yıllarca aynalı tüfeği korudu… 🏔️\nHekimoğlu dağa çıktı, her defasında çemberden kurtuldu. Son pusu hariç.\n\nHekimoğlu türküsünün hikâyesi. Ayrıntılar kaynaktan kaynağa değişir.\nSizin orada nasıl anlatılır? 👇\n\n#hekimoğlu #ordu #fatsa #karadeniz #türkü #türkühikayeleri #türkülerinhikayeleri #halkmüziği",
  "kontrol": "tamam",
- "turku_eklendi": true
+ "turku_eklendi": true,
+ "paylasildi": "2027-01-02 12:01",
+ "instagram_id": "17983774812168660",
+ "tiktok": "2027-01-02 12:01"
 }
