@@ -1,7 +1,7 @@
 {
  "id": "hadis-04-kolaylastirin",
  "tur": "bilgi",
- "durum": "test",
+ "durum": "onaylandi",
  "sahne": "h_kolay",
  "hiz": 0.8,
  "kanca": "Dini anlatırken nasıl konuşuyorsun?",
@@ -57,7 +57,8 @@
    "ara": 0.8
   }
  ],
- "yalniz": "youtube",
  "youtube_baslik": "Dini anlatırken nasıl konuşuyorsun? 🌿 Bir Hadis",
- "paylasim": "Dini anlatırken nasıl konuşuyorsun? 🌿\nKolaylaştırınız, zorlaştırmayınız.\n\nBuhârî, İlim 11 · Müslim, Cihâd 6-7\nSana dini sevdiren kim oldu? Yorumlara yaz 👇\n\n#hadis #peygamberefendimiz #kolaylık #merhamet #islam #dinibilgiler"
+ "paylasim": "Dini anlatırken nasıl konuşuyorsun? 🌿\nKolaylaştırınız, zorlaştırmayınız.\n\nBuhârî, İlim 11 · Müslim, Cihâd 6-7\nSana dini sevdiren kim oldu? Yorumlara yaz 👇\n\n#hadis #peygamberefendimiz #kolaylık #merhamet #islam #dinibilgiler",
+ "kontrol": "tamam",
+ "yayin": "2027-01-04T08:00"
 }

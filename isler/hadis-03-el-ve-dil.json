@@ -1,7 +1,7 @@
 {
  "id": "hadis-03-el-ve-dil",
  "tur": "bilgi",
- "durum": "test",
+ "durum": "onaylandi",
  "sahne": "h_dil",
  "hiz": 0.8,
  "kanca": "İyi Müslüman kimdir?",
@@ -57,7 +57,8 @@
    "ara": 0.8
   }
  ],
- "yalniz": "youtube",
  "youtube_baslik": "İyi Müslüman kimdir? 🤍 Bir Hadis",
- "paylasim": "İyi Müslüman kimdir? 🤍\nPeygamber Efendimiz (s.a.v.) önce dili söyledi.\n\nBuhârî, Îmân 4-5 · Müslim, Îmân 64-65\nYanında kendini güvende hissettiğin birine gönder.\n\n#hadis #peygamberefendimiz #gıybet #güzelahlak #islam #dinibilgiler"
+ "paylasim": "İyi Müslüman kimdir? 🤍\nPeygamber Efendimiz (s.a.v.) önce dili söyledi.\n\nBuhârî, Îmân 4-5 · Müslim, Îmân 64-65\nYanında kendini güvende hissettiğin birine gönder.\n\n#hadis #peygamberefendimiz #gıybet #güzelahlak #islam #dinibilgiler",
+ "kontrol": "tamam",
+ "yayin": "2027-01-03T20:00"
 }

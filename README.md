@@ -13,6 +13,7 @@
   - 16.00, 30.12'den: Hz. Ömer ve ahde vefa; sonra sahabe hayatları.
   - Türküler yalnız 12.00'de; yeni türküler 10.01.2027'den itibaren.
   - 02.01.2027, Halil İbrahim: günde YALNIZ BİR türkü (12.00), diğer saatlere başka şeyler. Kiziroğlu 25.01, Ormancı 26.01 12.00'ye alındı.
+  - 02.01.2027: boş kalan 08, 16, 18 ve 20 saatlerine YouTube için yapılmış 8 kısa video (hadis 1-6, günah 1-2) 3-4 Ocak'ta Instagram ve TikTok'a da kondu. 5 Ocak'tan sonra bu saatler boş.
 - `durum: "beklemede"`: bu plan yüzünden ertelenen hazır videolar (`eski_yayin` eski saati). Halil İbrahim istemeden paylaşılmaz.
 - Çarko, Halil İbrahim istediği için türküsüz paylaşılır.
 - Dolu günler: Osmanlı ve asr-ı saadet 29.12.2026'ya, türküler 26.01.2027'ye kadar.

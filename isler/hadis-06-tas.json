@@ -1,7 +1,7 @@
 {
  "id": "hadis-06-tas",
  "tur": "bilgi",
- "durum": "test",
+ "durum": "onaylandi",
  "sahne": "h_tas",
  "hiz": 0.8,
  "kanca": "İmanın en kolay işi nedir?",
@@ -57,7 +57,8 @@
    "ara": 0.8
   }
  ],
- "yalniz": "youtube",
  "youtube_baslik": "İmanın en kolay işi nedir? 🪨 Bir Hadis",
- "paylasim": "İmanın en kolay işi nedir, biliyor musun? 🪨\nBelki bugün yanından geçip gittin.\n\nBuhârî, Îmân 3 · Müslim, Îmân 58\nYoldan bir şey kaldırdığın oldu mu? Yorumlara yaz 👇\n\n#hadis #peygamberefendimiz #iman #iyilik #islam #dinibilgiler"
+ "paylasim": "İmanın en kolay işi nedir, biliyor musun? 🪨\nBelki bugün yanından geçip gittin.\n\nBuhârî, Îmân 3 · Müslim, Îmân 58\nYoldan bir şey kaldırdığın oldu mu? Yorumlara yaz 👇\n\n#hadis #peygamberefendimiz #iman #iyilik #islam #dinibilgiler",
+ "kontrol": "tamam",
+ "yayin": "2027-01-04T20:00"
 }

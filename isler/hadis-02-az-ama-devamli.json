@@ -1,7 +1,7 @@
 {
  "id": "hadis-02-az-ama-devamli",
  "tur": "bilgi",
- "durum": "test",
+ "durum": "onaylandi",
  "sahne": "h_az",
  "hiz": 0.8,
  "kanca": "Çok ibadet edemiyorum diye üzülme",
@@ -57,7 +57,8 @@
    "ara": 0.8
   }
  ],
- "yalniz": "youtube",
  "youtube_baslik": "Çok ibadet edemiyorum diye üzülme 💧 Bir Hadis",
- "paylasim": "Çok ibadet edemiyorum diye üzülüyor musun? 💧\nAllah'a en sevimli amel hangisi, dinle.\n\nMüslim, Müsâfirîn 218\nBugün başlayacağın küçük iyiliği yorumlara yaz 👇\n\n#hadis #peygamberefendimiz #ibadet #iyilik #islam #dinibilgiler"
+ "paylasim": "Çok ibadet edemiyorum diye üzülüyor musun? 💧\nAllah'a en sevimli amel hangisi, dinle.\n\nMüslim, Müsâfirîn 218\nBugün başlayacağın küçük iyiliği yorumlara yaz 👇\n\n#hadis #peygamberefendimiz #ibadet #iyilik #islam #dinibilgiler",
+ "kontrol": "tamam",
+ "yayin": "2027-01-03T16:00"
 }

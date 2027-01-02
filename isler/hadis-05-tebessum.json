@@ -1,7 +1,7 @@
 {
  "id": "hadis-05-tebessum",
  "tur": "bilgi",
- "durum": "test",
+ "durum": "onaylandi",
  "sahne": "h_tebessum",
  "hiz": 0.8,
  "kanca": "Paran yokken sadaka verebilir misin?",
@@ -51,7 +51,8 @@
    "ara": 0.8
   }
  ],
- "yalniz": "youtube",
  "youtube_baslik": "Paran yokken sadaka verebilir misin? 🙂 Bir Hadis",
- "paylasim": "Cebinde hiç para yokken sadaka verebilir misin? 🙂\nEvet, hem de çok kolay.\n\nTirmizî, Birr 36\nYüzünü güldüren birine gönder.\n\n#hadis #peygamberefendimiz #sadaka #tebessüm #islam #dinibilgiler"
+ "paylasim": "Cebinde hiç para yokken sadaka verebilir misin? 🙂\nEvet, hem de çok kolay.\n\nTirmizî, Birr 36\nYüzünü güldüren birine gönder.\n\n#hadis #peygamberefendimiz #sadaka #tebessüm #islam #dinibilgiler",
+ "kontrol": "tamam",
+ "yayin": "2027-01-04T16:00"
 }
