@@ -12,9 +12,10 @@
   - 08.00, 02.01'den: Somuncu Baba, "Neme lazım be Sultanım", Aziz Mahmud Hüdayi, Osman Gazi'nin rüyası, Tıkandı Baba, Güneşe yazı yazılmaz, Nalıncı Baba, Yavuz'un Sina Çölü'nü geçişi, Yavuz'un vefatı; sonra 15 bölümlük Behlül Dânâ ile Harun Reşid.
   - 16.00, 30.12'den: Hz. Ömer ve ahde vefa; sonra sahabe hayatları.
   - Türküler yalnız 12.00'de; yeni türküler 10.01.2027'den itibaren.
+  - 02.01.2027, Halil İbrahim: günde YALNIZ BİR türkü (12.00), diğer saatlere başka şeyler. Kiziroğlu 25.01, Ormancı 26.01 12.00'ye alındı.
 - `durum: "beklemede"`: bu plan yüzünden ertelenen hazır videolar (`eski_yayin` eski saati). Halil İbrahim istemeden paylaşılmaz.
 - Çarko, Halil İbrahim istediği için türküsüz paylaşılır.
-- Dolu günler: Osmanlı ve asr-ı saadet 29.12.2026'ya, türküler 24.01.2027'ye kadar.
+- Dolu günler: Osmanlı ve asr-ı saadet 29.12.2026'ya, türküler 26.01.2027'ye kadar.
 - Ses: 1 Ocak 2027'den sonra üretilen BÜTÜN videolarda (kısa ve uzun) kullanıcının yeni kalın sesi; kimliği `motor/ses.py` içinde `SES`. sonic-3.6, hız 0,8, ses düzeyi 1,2, kalınlaştırma yok. Önceki videolar eski sesle kalır.
 - Uzun YouTube anlatıları (yatay, ~10 dk, büyüklere): 1. metin Hz. Âdem kullanıcı tarafından 1 Ocak 2027'de onaylandı; metin https://claude.ai/artifact/6Uy69kR9mouzsT8DhsvKHK. Video kota yenilenip kullanıcı "başla" deyince.
 - Üretim: `isler/` değişince GitHub Actions sesi (Cartesia, klon ses) ve videoyu üretir, `videolar` dalına koyar.
