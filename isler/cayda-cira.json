@@ -1,7 +1,7 @@
 {
  "id": "cayda-cira",
  "tur": "hikaye",
- "durum": "onaylandi",
+ "durum": "paylasildi",
  "sahne": "cayda",
  "hiz": 0.8,
  "turku": 20,
@@ -96,5 +96,8 @@
  ],
  "yayin": "2027-01-02T16:00",
  "kontrol": "tamam",
- "turku_eklendi": true
+ "turku_eklendi": true,
+ "paylasildi": "2027-01-02 16:03",
+ "instagram_id": "18121405928165554",
+ "tiktok": "2027-01-02 16:03"
 }
